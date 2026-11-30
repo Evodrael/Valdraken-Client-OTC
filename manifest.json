@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.21",
-    "generated":  "2026-11-30T11:34:10-03:00",
-    "count":  13348,
+    "version":  "15.30.22",
+    "generated":  "2026-11-30T12:39:25-03:00",
+    "count":  13351,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64029,6 +64029,21 @@
                       "size":  3358
                   },
                   {
+                      "path":  "mods/game_mybonus/mybonus.lua",
+                      "sha256":  "d48e006336a1778dbc3e3e463a94ca3b5f37daabc2d6c2434a5493983c655d01",
+                      "size":  7787
+                  },
+                  {
+                      "path":  "mods/game_mybonus/mybonus.otmod",
+                      "sha256":  "374187087c099287a595bb202ac8438a37d5b7817fcd6579bf4bd32f09c317a5",
+                      "size":  246
+                  },
+                  {
+                      "path":  "mods/game_mybonus/mybonus.otui",
+                      "sha256":  "164bcdbce6741e5ba8e15d945ba8c5a6cc377768673e78c452a8fed5aefb88b5",
+                      "size":  5103
+                  },
+                  {
                       "path":  "mods/game_novidades1530/echo.lua",
                       "sha256":  "cad290da38acf83958f730bcac54ddf14913462972ef103b59646a9cf0346128",
                       "size":  1999
@@ -65485,8 +65500,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "432166292497b154f6f47b8ddd7050fd36f90aac929b37275affcb250910479d",
-                      "size":  1792
+                      "sha256":  "a0dd8b55a0febcca3993674f09beb0bb590df2728297da612f9ee7496c9b9708",
+                      "size":  1811
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -66730,7 +66745,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "e19789ad8c128af0b9886d213e2b29b685344890ce609210fac29ff150659605",
+                      "sha256":  "dc8c8bbba0f8bfad238e98c39daa19c574dfee4e0a30ac651ee2af6845ea9089",
                       "size":  8
                   },
                   {
