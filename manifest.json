@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.20",
-    "generated":  "2026-11-26T21:19:35-03:00",
+    "version":  "15.30.21",
+    "generated":  "2026-11-30T11:34:10-03:00",
     "count":  13348,
     "files":  [
                   {
@@ -62550,8 +62550,8 @@
                   },
                   {
                       "path":  "mods/game_cyclopedia/classes/items.lua",
-                      "sha256":  "5cbc007fb76b6bd9531b5a3216cc8adb10526c3acf9e270f401dd979774dae5a",
-                      "size":  41654
+                      "sha256":  "b4fdf122653f3e9118e1c10f4c50ccd51f837d86d920cfbef458d4f736c0a79d",
+                      "size":  41919
                   },
                   {
                       "path":  "mods/game_cyclopedia/classes/magical_archive/magical_archive.lua",
@@ -64700,8 +64700,8 @@
                   },
                   {
                       "path":  "modules/client_entergame/classes/login.lua",
-                      "sha256":  "0bbc01c643982361a46de793f63ee0d16f129e97ea0683325e1be8189ca56f5b",
-                      "size":  6437
+                      "sha256":  "fc2a7ccf51b708cfd51277127fa9314c0da3fb65fd404d51f4d591f2dbd4c0a0",
+                      "size":  6627
                   },
                   {
                       "path":  "modules/client_entergame/classes/proxy.lua",
@@ -64825,8 +64825,8 @@
                   },
                   {
                       "path":  "modules/client_options/options.lua",
-                      "sha256":  "7529f9db81883d0518f270f04121b3f27a50a54f150261dfcc9debd9315d79cc",
-                      "size":  16592
+                      "sha256":  "2125493878c34ab02885b927ab0b8667f6a2d0a9ee9f2d8d3e4183354e464a94",
+                      "size":  19128
                   },
                   {
                       "path":  "modules/client_options/options.otmod",
@@ -65340,8 +65340,8 @@
                   },
                   {
                       "path":  "modules/game_console/classes/Chat.lua",
-                      "sha256":  "340a609bba11ce77cb97ff3ebc53c387b93efdf995ca8f0026e417106217142b",
-                      "size":  29755
+                      "sha256":  "150cd43c29aa2ec8121fe1986cb2112e14aaa4896e33ab468b0faf22ec2ec2b1",
+                      "size":  30650
                   },
                   {
                       "path":  "modules/game_console/classes/Communication.lua",
@@ -65355,8 +65355,8 @@
                   },
                   {
                       "path":  "modules/game_console/classes/TabMessages.lua",
-                      "sha256":  "d64437756959c4733f04f0e46c7da34ecaa32453a439c314d9430f9af8879fde",
-                      "size":  14993
+                      "sha256":  "6942fdcf296a7ad8a124212d3f3115275b6dfbd9b7530d21576b640662afdc50",
+                      "size":  15117
                   },
                   {
                       "path":  "modules/game_console/communicationwindow.otui",
@@ -65760,8 +65760,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/zerobot_scripts.lua",
-                      "sha256":  "c39ca69430d269a5a70fa0bc1068c0d3f740654afecbdc5716c466564a9bf2d7",
-                      "size":  10377
+                      "sha256":  "cf6adeae665ae3af06239b405741b94dd5ac53814574c14367ea5e431128f2de",
+                      "size":  11393
                   },
                   {
                       "path":  "modules/game_minibot/pages/zerobot_scripts.otui",
@@ -66510,8 +66510,8 @@
                   },
                   {
                       "path":  "modules/game_zerobot_compat/zerobot_compat.lua",
-                      "sha256":  "d24761432bded1558bdf0571e24ff9a51ade6459699fc6de378fbc3649d6faf1",
-                      "size":  30990
+                      "sha256":  "5bcab35b884366936c8144c28df56f3fc893c90fa26df9692de6afff2dbe7caa",
+                      "size":  34186
                   },
                   {
                       "path":  "modules/game_zerobot_compat/zerobot_compat.otmod",
@@ -66575,8 +66575,8 @@
                   },
                   {
                       "path":  "modules/gamelib/game.lua",
-                      "sha256":  "09fbc8bde997d409ed0d88f54169480c6d2c9d328a5fcc2b4db55096b3f577e3",
-                      "size":  7419
+                      "sha256":  "a204185fe9f6b4b62b4c5cf946dca48b894bf420f22841d63afda762845d93f0",
+                      "size":  7830
                   },
                   {
                       "path":  "modules/gamelib/gamelib.otmod",
@@ -66730,7 +66730,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "8b36376324b39a6d630f16623cb3452b4a0e89365f132d30482962bb5e00523d",
+                      "sha256":  "e19789ad8c128af0b9886d213e2b29b685344890ce609210fac29ff150659605",
                       "size":  8
                   },
                   {
