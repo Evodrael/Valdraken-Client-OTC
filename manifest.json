@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.23",
-    "generated":  "2026-12-01T08:42:53-03:00",
-    "count":  13351,
+    "version":  "15.30.24",
+    "generated":  "2026-12-01T14:05:47-03:00",
+    "count":  13352,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -19235,7 +19235,7 @@
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "d8f1dbbda1c8ad62cdfe386ae8f27d05e4afe26fb451410742482faee88e886a",
+                      "sha256":  "dcde777f93f9a825b5b79c9add943c02f2c1cf1bef77f8150ec9aea4f53f30cd",
                       "size":  1507416
                   },
                   {
@@ -60914,6 +60914,11 @@
                       "size":  7275
                   },
                   {
+                      "path":  "data/things/1530/staticdata-1463716ee5f497fb93e87ee2f0e27720ff53ad107b0e9b0bfc835e029696ca7b.dat",
+                      "sha256":  "1463716ee5f497fb93e87ee2f0e27720ff53ad107b0e9b0bfc835e029696ca7b",
+                      "size":  180016
+                  },
+                  {
                       "path":  "data/things/1530/staticdata-316e80138fe5880698f2fdb1022f87c42c24716648ec1ebdfc2e0af50c8bcd2b.dat",
                       "sha256":  "316e80138fe5880698f2fdb1022f87c42c24716648ec1ebdfc2e0af50c8bcd2b",
                       "size":  179943
@@ -66745,7 +66750,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "30040e23057c4cb5e071f2ab43d38e7b167d660cc9dc86da3c0ab6c306e30646",
+                      "sha256":  "cc53d2ac560dfed33a7fc388154f12d39e065939215a39006d15220223115830",
                       "size":  8
                   },
                   {
