@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.26",
-    "generated":  "2026-12-02T16:01:19-03:00",
-    "count":  13758,
+    "version":  "15.30.27",
+    "generated":  "2026-12-02T20:58:57-03:00",
+    "count":  13774,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -12602,6 +12602,11 @@
                       "path":  "data/images/topbuttons/button_minibot.png",
                       "sha256":  "870b0d81d1cbf2f5f46aec0b1f31c88da0f09843869072a6b42030eadb973339",
                       "size":  868
+                  },
+                  {
+                      "path":  "data/images/topbuttons/button_ressonancia.png",
+                      "sha256":  "0ec4c2d2dfe85555d443dacf133f05d2124560ca2681a9bc89b9603bf897dadb",
+                      "size":  1340
                   },
                   {
                       "path":  "data/images/topbuttons/button_stones.png",
@@ -66324,6 +66329,81 @@
                       "size":  23412
                   },
                   {
+                      "path":  "mods/game_ressonancia/images/bastiao.png",
+                      "sha256":  "52936b070f306c35c9e9110e6d0bec8f47eac603e28bb834ff48b1f687af8a10",
+                      "size":  10812
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/bloqueado.png",
+                      "sha256":  "fd682769fb7a277905900ccd34758c4f5f6986007ec72fa7938009d884caa7e4",
+                      "size":  10957
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/despertar.png",
+                      "sha256":  "e696e0cbdb2d33c4c20c0d344da35e86dc067ff4528a97c45cdd5de78d63101e",
+                      "size":  10977
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/eco.png",
+                      "sha256":  "08811a1e364e1d258aafcda93b0eff7a16b9aadea24f0116210627ce38a92e80",
+                      "size":  11067
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/eco_corrompido.png",
+                      "sha256":  "5f3ef1e27dfa7fc27af523058ef307edef4d159daa0358efed1003b339f00dfa",
+                      "size":  11071
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/furia.png",
+                      "sha256":  "f9d1591b4b7bb8e7a3002f33794531431cdfa53971a1728d9c32e24e4b072139",
+                      "size":  10837
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/resetar.png",
+                      "sha256":  "559b9854be919d734b168230ac84e0e5ea3b8b2be6a79059cfd833027c52ef01",
+                      "size":  10808
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/ressonancia.png",
+                      "sha256":  "24bafe60d22a112457ca1517ed11737a38c689ba809fb1bd64f6ad9a10f73f93",
+                      "size":  11099
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/selo_bastiao.png",
+                      "sha256":  "eee322c9079210bc138679214ff4e067968648ff22f92081f165ce73a11f8c0c",
+                      "size":  10900
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/selo_eco.png",
+                      "sha256":  "3641f0c492ecec07bfa0fa42ac0470eeda29443561751c809987c3bebccb5d15",
+                      "size":  11226
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/selo_furia.png",
+                      "sha256":  "03e64df08445da2bcf1213d789aa1eca6fa68fbe651a434beee1307c50bfe978",
+                      "size":  10753
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trocar.png",
+                      "sha256":  "5214c1122871ccd92e4b347256bee078495ab00030969af0c4f2ddedb1d0f32c",
+                      "size":  10580
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/ressonancia.lua",
+                      "sha256":  "c71421282d9deac0765852f51d86792e0ba61b15f0c6250e52e7f1762beeef81",
+                      "size":  20395
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/ressonancia.otmod",
+                      "sha256":  "462cd23b3d0f8e0ecdb4452674299ab06a1fa819f897f16e59b2a222a7126dba",
+                      "size":  235
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/ressonancia.otui",
+                      "sha256":  "cc4a032c0a757f936842150f2bb315d9dcbaba605320a0d1ebd5a54dcb480496",
+                      "size":  12080
+                  },
+                  {
                       "path":  "mods/game_schedule/schedule.lua",
                       "sha256":  "0f9e1a1394f0d845a7cde83d1ebc08e6f0cc52f0efcd1654d2997c41a243cb23",
                       "size":  6066
@@ -67535,8 +67615,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "e90278f2a7d2a054857d2c8332239351ff41e69623afbd695c17f4ac74225e8b",
-                      "size":  1833
+                      "sha256":  "f9e5faa35c05e1f5a85c8d1d0bb13f4cc8cc1790b05b208890d0b1a1b4e24472",
+                      "size":  1856
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -68310,8 +68390,8 @@
                   },
                   {
                       "path":  "modules/game_sidebuttons/sidebuttons.lua",
-                      "sha256":  "5b46a8791a9d2f77fcc551cf1f9f8b709cc0e753627b43fae65e2dfdfbf4748f",
-                      "size":  27933
+                      "sha256":  "d681c032ea5a0e3a0c71c64b81e9ac28e6b432238f171cbf074e580492238abf",
+                      "size":  28553
                   },
                   {
                       "path":  "modules/game_sidebuttons/sidebuttons.otmod",
@@ -68580,8 +68660,8 @@
                   },
                   {
                       "path":  "modules/gamelib/const.lua",
-                      "sha256":  "59b6d18e06953b2400edca43677aa1d825f5fd4018ea5b580412e2c2a7f5ca75",
-                      "size":  26777
+                      "sha256":  "bf0a318717b949f31defddd50a95f4ceb3cdbfbd7d45c41b4a8a469b043e8a10",
+                      "size":  26895
                   },
                   {
                       "path":  "modules/gamelib/core/markers.lua",
@@ -68780,7 +68860,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "af6df29e44ea6db4b0bae378e118b9dca030b88e1cc328f1143d294663f2b2ec",
+                      "sha256":  "69301fda5f263ebfb52c4babc4717e2de63a97b09e9d69d4d9006543ed90ef71",
                       "size":  8
                   },
                   {
