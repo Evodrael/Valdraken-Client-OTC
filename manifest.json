@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.24",
-    "generated":  "2026-12-01T14:05:47-03:00",
+    "version":  "15.30.25",
+    "generated":  "2026-12-02T15:28:23-03:00",
     "count":  13352,
     "files":  [
                   {
@@ -62065,8 +62065,8 @@
                   },
                   {
                       "path":  "mods/client_settings/classes/import-config.lua",
-                      "sha256":  "55027e6152692b58c3111503dbce7e6225bc4a0da79610716ce826d0e478ee3a",
-                      "size":  17098
+                      "sha256":  "d25b4499cd80670b238fda5f8a3356ecb32dca872d7bf1b61e6b2e2262993777",
+                      "size":  17355
                   },
                   {
                       "path":  "mods/client_settings/classes/ScreenShot.lua",
@@ -64690,8 +64690,8 @@
                   },
                   {
                       "path":  "modules/client_background/background.lua",
-                      "sha256":  "ea58dac98e4613966d04c86a502c8a4216a569fe5103dd3a31b978acc59204cb",
-                      "size":  8636
+                      "sha256":  "a1b26d14cb8716bb447807ebab58385742a142cc5c8ddf06b5d1df4b33c5db59",
+                      "size":  8930
                   },
                   {
                       "path":  "modules/client_background/background.otmod",
@@ -66750,7 +66750,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "cc53d2ac560dfed33a7fc388154f12d39e065939215a39006d15220223115830",
+                      "sha256":  "eeb296b474d796fa7da15176ca34badb6251b4ef9bb86647e2ba918a46facb9d",
                       "size":  8
                   },
                   {
