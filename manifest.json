@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.33",
-    "generated":  "2026-12-03T14:44:55-03:00",
-    "count":  13775,
+    "version":  "15.30.34",
+    "generated":  "2026-12-03T16:03:24-03:00",
+    "count":  13787,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -63920,8 +63920,8 @@
                   },
                   {
                       "path":  "mods/client_settings/classes/dataset.lua",
-                      "sha256":  "f2ae19e9b928006f85796df284da53a8831fdfd6b1ca590b7f4470bdb261e541",
-                      "size":  76249
+                      "sha256":  "3facc4b5f1df5d976108f7c3d4232422474b1e79a71ef80ea54cd3a0888fd0c9",
+                      "size":  77538
                   },
                   {
                       "path":  "mods/client_settings/classes/GameOptions.lua",
@@ -63942,6 +63942,11 @@
                       "path":  "mods/client_settings/classes/TempOptions.lua",
                       "sha256":  "b901bb7011f580ceb50b70cb45930035d36e5ef86cb9838991ae5f90e4797433",
                       "size":  778
+                  },
+                  {
+                      "path":  "mods/client_settings/classes/tooltips_ptbr.lua",
+                      "sha256":  "5544788863cf78709800610cbfde3eec1472daf03980b79134fef9cb87e5a254",
+                      "size":  30122
                   },
                   {
                       "path":  "mods/client_settings/options/actionsBars.otui",
@@ -63980,8 +63985,8 @@
                   },
                   {
                       "path":  "mods/client_settings/options/effects.otui",
-                      "sha256":  "557ae5958d7458ed3a7929e554b4c9c4c69577a82f7ab04f1a9bcf38e731c16b",
-                      "size":  17288
+                      "sha256":  "a1b7ccbb1ab1d52f71ecff5913ee9ed0f0503c98cdc875d406d8c554be7f5bf2",
+                      "size":  19509
                   },
                   {
                       "path":  "mods/client_settings/options/gameplay.otui",
@@ -64050,13 +64055,13 @@
                   },
                   {
                       "path":  "mods/client_settings/settings.lua",
-                      "sha256":  "b3b6fa11ee7f70a09318dac6423dac6e9b9dee22f77d9275441bb90440049c9e",
-                      "size":  87544
+                      "sha256":  "0225d338b0e4fed0a007f51d0c6a06010d0635dbcae79802ae2fcdfc82fcf78c",
+                      "size":  87717
                   },
                   {
                       "path":  "mods/client_settings/settings.otmod",
-                      "sha256":  "7c9b85a3e58520cbd732801581d02520b308bd0715add921cea9bd0bfccf00df",
-                      "size":  467
+                      "sha256":  "efe9d133efa64cc0dc9b518296a2da352a11c69632867bf4119da085bfc5b68b",
+                      "size":  490
                   },
                   {
                       "path":  "mods/client_settings/settings.otui",
@@ -64362,6 +64367,51 @@
                       "path":  "mods/game_bonusativo/bonusativo.otui",
                       "sha256":  "dd0f44ecdf6d18e8167ae201037cf877d80827de46d063536ad61714ddd3c5df",
                       "size":  2678
+                  },
+                  {
+                      "path":  "mods/game_bossbar/bossbar.lua",
+                      "sha256":  "81c2937e823d8e6fcbdc36e9ce813d6415c9cb9ff38afec68cfec63d31df64bd",
+                      "size":  10202
+                  },
+                  {
+                      "path":  "mods/game_bossbar/bossbar.otmod",
+                      "sha256":  "70f52a635980e3d798614007a47f36347687586adef6c6fca16cd545e76ea39a",
+                      "size":  249
+                  },
+                  {
+                      "path":  "mods/game_bossbar/bossbar.otui",
+                      "sha256":  "e0800cf646d4409d0e1aafc073c38562418746c1b714d5366cb2a6bdd8a4e73f",
+                      "size":  2521
+                  },
+                  {
+                      "path":  "mods/game_bossbar/images/caveira.png",
+                      "sha256":  "646a29f329981bce5f2fdd6dcb91486b31b830e5307bf1662057cc7ff9db9689",
+                      "size":  5740
+                  },
+                  {
+                      "path":  "mods/game_bossbar/images/fundo_barra.png",
+                      "sha256":  "fdc72ad42246a66cc8e9af9c31c0693e4738191a58dd5069a2be0cbd067d0302",
+                      "size":  133
+                  },
+                  {
+                      "path":  "mods/game_bossbar/images/moldura.png",
+                      "sha256":  "bca30190f4cb30533f2159646db0753d61834cb272910cb57dece710915be470",
+                      "size":  257
+                  },
+                  {
+                      "path":  "mods/game_bossbar/images/rastro.png",
+                      "sha256":  "466b107f0dc6eaa916f9e09036384ce14f10e3d7de408dd679c43dfccd551ece",
+                      "size":  133
+                  },
+                  {
+                      "path":  "mods/game_bossbar/images/vida.png",
+                      "sha256":  "4bc40cabda827096ba8e5698787c79247561ad07128a592aa0cc7eca62f2a2f8",
+                      "size":  150
+                  },
+                  {
+                      "path":  "mods/game_bossbar/images/vida_furia.png",
+                      "sha256":  "e07a0bb01dd3469996dca247fa6d99e8de41d7f5b610bf1ef32d74d1018f8bbe",
+                      "size":  153
                   },
                   {
                       "path":  "mods/game_cartografo/cartografo.lua",
@@ -65757,6 +65807,16 @@
                       "path":  "mods/game_dailyreward/selectreward.otui",
                       "sha256":  "269e584d60e90db2a501c9edb0abfc4c29ea3234c1f6f47d3eeecb5163da1170",
                       "size":  3878
+                  },
+                  {
+                      "path":  "mods/game_dano64/dano64.lua",
+                      "sha256":  "e9342ac27e2d54be2af35d3b885a000ff3651202e657f693264c1b355ef43e8c",
+                      "size":  1217
+                  },
+                  {
+                      "path":  "mods/game_dano64/dano64.otmod",
+                      "sha256":  "e97fcacd7e9d1f39c683f174fd5fdb75c3542829df9cb64da167dc3052a6e4c9",
+                      "size":  260
                   },
                   {
                       "path":  "mods/game_exiva_options/exiva_option.lua",
@@ -67620,8 +67680,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "f9e5faa35c05e1f5a85c8d1d0bb13f4cc8cc1790b05b208890d0b1a1b4e24472",
-                      "size":  1856
+                      "sha256":  "dd4e5512df4ac52b616b220eb3aa8b8a06bb513aee5a359170a854cf8c42baa2",
+                      "size":  1893
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -67755,8 +67815,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/equipment_rings.lua",
-                      "sha256":  "7b723fef48e906d98b78f9f9576f9fc369d4dec334babfa2f0457faecfbd31b8",
-                      "size":  40035
+                      "sha256":  "c6dd8015fba6397ef99d2d7f53fe8e476f88e86dc7e80637da5ea7a8f921e93b",
+                      "size":  40117
                   },
                   {
                       "path":  "modules/game_minibot/pages/equipment_rings.otui",
@@ -68850,13 +68910,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "209ab194a8780da39a8a93df57d4b13303ecde30ff695c21304769a7de60f1d9",
-                      "size":  37185536
+                      "sha256":  "427394bc49a1a343a7be9376b5c462f53e26abbd10f3f5a76ade60d60e7fad0e",
+                      "size":  37216256
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "e03005c4dab5461a5025983cacb309b99ed737bd168f15386afee4bc760123f0",
-                      "size":  29334528
+                      "sha256":  "d553efac3eb904de2a9607afd9c6de9529a086171e350997ad93b15c5de5ae30",
+                      "size":  29365248
                   },
                   {
                       "path":  "resources/banner.png",
@@ -68865,7 +68925,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "122c317958e35b4a8ab7fe8c50f9ce671559cd539c3792b18ade781ff40761e9",
+                      "sha256":  "f1a1c1de13a02ba0880c4a7f7a3168256a1346e75dda3c4acaf58232ce7c63c4",
                       "size":  8
                   },
                   {
