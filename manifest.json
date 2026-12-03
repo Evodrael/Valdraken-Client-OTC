@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.27",
-    "generated":  "2026-12-02T20:58:57-03:00",
+    "version":  "15.30.28",
+    "generated":  "2026-12-03T00:32:38-03:00",
     "count":  13774,
     "files":  [
                   {
@@ -66625,8 +66625,8 @@
                   },
                   {
                       "path":  "mods/game_tibia_market/t_market.lua",
-                      "sha256":  "615a0cc16257e50f7bfec5c81d2006c4ab59d1a9c70cdc0725da803ea87d29a1",
-                      "size":  77240
+                      "sha256":  "37388ecb28afb38e13d00c470d08e138fe9f1cc2de2e94785c6710d1b9920b55",
+                      "size":  77580
                   },
                   {
                       "path":  "mods/game_tibia_market/t_market.otmod",
@@ -68860,7 +68860,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "69301fda5f263ebfb52c4babc4717e2de63a97b09e9d69d4d9006543ed90ef71",
+                      "sha256":  "fc87c32be484245597cef52d18261fce1d31d961a25c2dfc841bcdf3b7e46a91",
                       "size":  8
                   },
                   {
