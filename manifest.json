@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.32",
-    "generated":  "2026-12-03T14:15:03-03:00",
+    "version":  "15.30.33",
+    "generated":  "2026-12-03T14:44:55-03:00",
     "count":  13775,
     "files":  [
                   {
@@ -67670,8 +67670,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/cavebot.lua",
-                      "sha256":  "487974926afed02a0000653d507de2a12ab35963cd6044c5eeb3daef33cae108",
-                      "size":  81464
+                      "sha256":  "b7dadc998241a89aa1dbe1ec031705d6178470d2b31e05f60a79ac2534be4b0a",
+                      "size":  81643
                   },
                   {
                       "path":  "modules/game_minibot/cavebot_files.lua",
@@ -67815,8 +67815,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/hunting_recorder.lua",
-                      "sha256":  "91bd8803fd3c2f0586d3174a4c64cb38064dde12eccaae2f4a2e2382fb4d9d81",
-                      "size":  155516
+                      "sha256":  "1946fa215bad01104c06a8105c46d746abf7698a668587dddd603ee9d1b6529e",
+                      "size":  155512
                   },
                   {
                       "path":  "modules/game_minibot/pages/hunting_recorder.otui",
@@ -68160,8 +68160,8 @@
                   },
                   {
                       "path":  "modules/game_npctrade/npctrade.lua",
-                      "sha256":  "5fec1daefcf091e7ea99de0ef8f40d41e3991fc8947afb645708fe083bc0f73e",
-                      "size":  47883
+                      "sha256":  "8383e9e62c3a7fdcfc957577622129f099ab737f073f81e2f5527dd1df0307c2",
+                      "size":  48952
                   },
                   {
                       "path":  "modules/game_npctrade/npctrade.otmod",
@@ -68865,7 +68865,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "4552a56420466933fc2780ec0b12135e6c6c55fae29cd92f84b54368fefa4ef0",
+                      "sha256":  "122c317958e35b4a8ab7fe8c50f9ce671559cd539c3792b18ade781ff40761e9",
                       "size":  8
                   },
                   {
