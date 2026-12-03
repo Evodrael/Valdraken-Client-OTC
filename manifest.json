@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.29",
-    "generated":  "2026-12-03T00:43:47-03:00",
+    "version":  "15.30.30",
+    "generated":  "2026-12-03T00:45:32-03:00",
     "count":  13774,
     "files":  [
                   {
@@ -67720,13 +67720,13 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/combat_shooter.lua",
-                      "sha256":  "3e5dc2a586bad977feb8f7cda2765b09e1843666ab67ab01b1e706ed5522e2a0",
-                      "size":  118664
+                      "sha256":  "f015108496a3f6d6389c9c83a32d01340ed1d21f9cc2535d6d22278c0ca02f06",
+                      "size":  130814
                   },
                   {
                       "path":  "modules/game_minibot/pages/combat_shooter.otui",
-                      "sha256":  "c278bc9d0259d36c5bb84f53c778b76b31a80638af7b9a1b51d2ca186084707e",
-                      "size":  34307
+                      "sha256":  "fb5bf284bb48b40c7f58c5175fe1690332d083fcf700a1ad48211ca7539c8ecd",
+                      "size":  36979
                   },
                   {
                       "path":  "modules/game_minibot/pages/combat_timers.lua",
@@ -68860,7 +68860,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "4c8e11761786dc3eaf9d42f6f2a865f58f26485e9914f71c895b4d023e244c04",
+                      "sha256":  "f8064696ebb0ac3ddaa0ea1700d2130945a0636e37a4c5171d7a62c435db8485",
                       "size":  8
                   },
                   {
