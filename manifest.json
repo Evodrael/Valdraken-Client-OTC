@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.37",
-    "generated":  "2026-12-03T20:55:50-03:00",
+    "version":  "15.30.38",
+    "generated":  "2026-12-03T22:26:00-03:00",
     "count":  13787,
     "files":  [
                   {
@@ -66455,8 +66455,8 @@
                   },
                   {
                       "path":  "mods/game_ressonancia/ressonancia.lua",
-                      "sha256":  "c71421282d9deac0765852f51d86792e0ba61b15f0c6250e52e7f1762beeef81",
-                      "size":  20395
+                      "sha256":  "205951d9acef4ebf305ef6dc71d29d1ed2e38ae2a40fa42beaf97e3f6cd477fc",
+                      "size":  25081
                   },
                   {
                       "path":  "mods/game_ressonancia/ressonancia.otmod",
@@ -66465,8 +66465,8 @@
                   },
                   {
                       "path":  "mods/game_ressonancia/ressonancia.otui",
-                      "sha256":  "cc4a032c0a757f936842150f2bb315d9dcbaba605320a0d1ebd5a54dcb480496",
-                      "size":  12080
+                      "sha256":  "a90e401fede5dca2547206e94d9a77d45139b0733f87ad51c6ac581538563dfb",
+                      "size":  13212
                   },
                   {
                       "path":  "mods/game_schedule/schedule.lua",
@@ -68925,7 +68925,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "c40e935bb62ce71ed46470904b041e112d12a75357a6b7c391a0dcd087ebc354",
+                      "sha256":  "3fb97860e56127fb3e0e7632e3ab2db3891b919804d2abd4f56f73086ba7514d",
                       "size":  8
                   },
                   {
