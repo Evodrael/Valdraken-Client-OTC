@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.28",
-    "generated":  "2026-12-03T00:32:38-03:00",
+    "version":  "15.30.29",
+    "generated":  "2026-12-03T00:43:47-03:00",
     "count":  13774,
     "files":  [
                   {
@@ -68845,13 +68845,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "80270319caaba7ffef7aff936ecdf171a3aaf1839c98893328563b97d611bba6",
-                      "size":  37181952
+                      "sha256":  "209ab194a8780da39a8a93df57d4b13303ecde30ff695c21304769a7de60f1d9",
+                      "size":  37185536
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "795ec9d705c27fdad39c0c047bdf89716b13869e90e4e7542e203a637913e165",
-                      "size":  29322752
+                      "sha256":  "e03005c4dab5461a5025983cacb309b99ed737bd168f15386afee4bc760123f0",
+                      "size":  29334528
                   },
                   {
                       "path":  "resources/banner.png",
@@ -68860,7 +68860,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "fc87c32be484245597cef52d18261fce1d31d961a25c2dfc841bcdf3b7e46a91",
+                      "sha256":  "4c8e11761786dc3eaf9d42f6f2a865f58f26485e9914f71c895b4d023e244c04",
                       "size":  8
                   },
                   {
