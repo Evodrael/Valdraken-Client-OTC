@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.38",
-    "generated":  "2026-12-03T22:26:00-03:00",
-    "count":  13787,
+    "version":  "15.30.39",
+    "generated":  "2026-12-04T09:52:03-03:00",
+    "count":  13791,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64604,6 +64604,26 @@
                       "size":  9114
                   },
                   {
+                      "path":  "mods/game_craft/craft.lua",
+                      "sha256":  "bab7b2f6284e9f91a2c9261832c1917e0a956c97ef954078155c7663750214e8",
+                      "size":  18283
+                  },
+                  {
+                      "path":  "mods/game_craft/craft.otmod",
+                      "sha256":  "c59c5d0797bb1772070ab2dc0149b10f1776c426adb879e1af2a96ddddd169b6",
+                      "size":  207
+                  },
+                  {
+                      "path":  "mods/game_craft/craft.otui",
+                      "sha256":  "dcd2f1f792c351c488b75a912545a017b61b0d69bfc466b42706794b4b660413",
+                      "size":  12451
+                  },
+                  {
+                      "path":  "mods/game_craft/images/button_craft.png",
+                      "sha256":  "c2dfa409e67f6342de4f5553d90d2352a1f7de4724dbdb9abccfaf4c58bd25a0",
+                      "size":  1304
+                  },
+                  {
                       "path":  "mods/game_cyclopedia/classes/backbutton.lua",
                       "sha256":  "2dd252312285e6bb11f7c0f6b0297a5347ef5ab48c602eef5148c195ab5bd198",
                       "size":  738
@@ -67680,8 +67700,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "dd4e5512df4ac52b616b220eb3aa8b8a06bb513aee5a359170a854cf8c42baa2",
-                      "size":  1893
+                      "sha256":  "9f4cbee13f47202346fe39f93def95c837ce531ee7c10cf6496a9856004fb2a2",
+                      "size":  1910
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -68925,7 +68945,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "3fb97860e56127fb3e0e7632e3ab2db3891b919804d2abd4f56f73086ba7514d",
+                      "sha256":  "5f1200fb104d32e674fead2f5dcefc39f0442c4fe37b890eb8da6c78cb2477d9",
                       "size":  8
                   },
                   {
