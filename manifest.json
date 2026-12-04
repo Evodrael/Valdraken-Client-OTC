@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.39",
-    "generated":  "2026-12-04T09:52:03-03:00",
+    "version":  "15.30.40",
+    "generated":  "2026-12-04T11:35:53-03:00",
     "count":  13791,
     "files":  [
                   {
@@ -66075,8 +66075,8 @@
                   },
                   {
                       "path":  "mods/game_huntfinder/huntfinder.lua",
-                      "sha256":  "d47d57b677bf5766eae587a0e1ff47895664dd319aff7043a6c57f747fb84304",
-                      "size":  30513
+                      "sha256":  "85217ebac76897c2cf7c46b979c16835a24212ebc1b993a8ae43b70fb75dfdf8",
+                      "size":  35013
                   },
                   {
                       "path":  "mods/game_huntfinder/huntfinder.otmod",
@@ -66085,8 +66085,8 @@
                   },
                   {
                       "path":  "mods/game_huntfinder/huntfinder.otui",
-                      "sha256":  "a00c5a575abd29041e9c956a7e1cb46b0913abc73bd8a1070d340780cd1b72f5",
-                      "size":  13087
+                      "sha256":  "00b7b24bfa548b6484c81f29455a03daba9db7a8c11d740c132287be8d2fa960",
+                      "size":  13759
                   },
                   {
                       "path":  "mods/game_inspect/inspect.lua",
@@ -68945,7 +68945,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "5f1200fb104d32e674fead2f5dcefc39f0442c4fe37b890eb8da6c78cb2477d9",
+                      "sha256":  "1796e9fdaa4dec51f8a6fc34d4cde2a0e6ec35cd4e746b7d57c1b8773303271c",
                       "size":  8
                   },
                   {
