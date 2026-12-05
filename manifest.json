@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.40",
-    "generated":  "2026-12-04T11:35:53-03:00",
+    "version":  "15.30.41",
+    "generated":  "2026-12-05T15:18:55-03:00",
     "count":  13791,
     "files":  [
                   {
@@ -64605,8 +64605,8 @@
                   },
                   {
                       "path":  "mods/game_craft/craft.lua",
-                      "sha256":  "bab7b2f6284e9f91a2c9261832c1917e0a956c97ef954078155c7663750214e8",
-                      "size":  18283
+                      "sha256":  "1cb7e0c9a78d1c56b6575ce091454a0adf47987d0d7381108b0b1b447b274246",
+                      "size":  19879
                   },
                   {
                       "path":  "mods/game_craft/craft.otmod",
@@ -64615,8 +64615,8 @@
                   },
                   {
                       "path":  "mods/game_craft/craft.otui",
-                      "sha256":  "dcd2f1f792c351c488b75a912545a017b61b0d69bfc466b42706794b4b660413",
-                      "size":  12451
+                      "sha256":  "0d2d251015ac3d38a3211327bd1cdaf2fef06d80e609e21a4e933a7864b08bd7",
+                      "size":  13397
                   },
                   {
                       "path":  "mods/game_craft/images/button_craft.png",
@@ -68945,7 +68945,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "1796e9fdaa4dec51f8a6fc34d4cde2a0e6ec35cd4e746b7d57c1b8773303271c",
+                      "sha256":  "84806fd7d36715921f752cf3aca699a6ad6345248f6bc4ecdfc86ec5c8e09ee8",
                       "size":  8
                   },
                   {
