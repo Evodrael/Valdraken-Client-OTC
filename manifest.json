@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.43",
-    "generated":  "2026-12-06T13:58:40-03:00",
-    "count":  13795,
+    "version":  "15.30.44",
+    "generated":  "2026-12-06T15:13:26-03:00",
+    "count":  13798,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64315,8 +64315,8 @@
                   },
                   {
                       "path":  "mods/game_battlepass/battlepass.lua",
-                      "sha256":  "ccf0e8189813c5c694491da36e1529fd17e7a50f9fecada384ffe43bc0cab588",
-                      "size":  37720
+                      "sha256":  "bb6a166c33d9b8aec3d1ac318be67e4ab3f89cfd2fc9c7fb0acb5d33b980de9f",
+                      "size":  41145
                   },
                   {
                       "path":  "mods/game_battlepass/battlepass.otmod",
@@ -64325,8 +64325,8 @@
                   },
                   {
                       "path":  "mods/game_battlepass/battlepass.otui",
-                      "sha256":  "149215074bc2ea700eee2ea1dfe63000bf7de71a02b78bf0835621bec1db5dad",
-                      "size":  31091
+                      "sha256":  "69c9976e6c17788fa3cef9805c55e3abc54d0a6e20043e7dc800ea89ff4db182",
+                      "size":  31371
                   },
                   {
                       "path":  "mods/game_battlepass/classes/rewards.lua",
@@ -66095,8 +66095,8 @@
                   },
                   {
                       "path":  "mods/game_huntfinder/huntfinder.lua",
-                      "sha256":  "85217ebac76897c2cf7c46b979c16835a24212ebc1b993a8ae43b70fb75dfdf8",
-                      "size":  35013
+                      "sha256":  "1eeed2a8f20896b5f7ba0d7ebe4a4458acb6d93ca09765fb1ad2dc40580588ad",
+                      "size":  36261
                   },
                   {
                       "path":  "mods/game_huntfinder/huntfinder.otmod",
@@ -66105,8 +66105,8 @@
                   },
                   {
                       "path":  "mods/game_huntfinder/huntfinder.otui",
-                      "sha256":  "00b7b24bfa548b6484c81f29455a03daba9db7a8c11d740c132287be8d2fa960",
-                      "size":  13759
+                      "sha256":  "c7cd9db847d421e26dbda599acc95cfaa3cae0548d164a217bdac45c18ccc03f",
+                      "size":  14000
                   },
                   {
                       "path":  "mods/game_inspect/inspect.lua",
@@ -66377,6 +66377,21 @@
                       "path":  "mods/game_quickloot/quickloot.otui",
                       "sha256":  "559995fc0f4cd78e95d3ce62d200efe504cfc489a4d1fab51a82caaaa158c939",
                       "size":  9042
+                  },
+                  {
+                      "path":  "mods/game_raids/raids.lua",
+                      "sha256":  "eb9e2dac3a0bf2a8c7364a2361778391d141634e3c68c79e47a578e4ba048bd3",
+                      "size":  11104
+                  },
+                  {
+                      "path":  "mods/game_raids/raids.otmod",
+                      "sha256":  "d1fcd02e9d49fdd5f886f7a46ba72d6e9297c5a9ccc983192a77def12517916a",
+                      "size":  239
+                  },
+                  {
+                      "path":  "mods/game_raids/raids.otui",
+                      "sha256":  "9404bf41ee3023f1d6cd29a1fb44f0cc9dddd89fe16ece34fb8b0c77be1cbee2",
+                      "size":  8151
                   },
                   {
                       "path":  "mods/game_realminimap/markers.lua",
@@ -66690,8 +66705,8 @@
                   },
                   {
                       "path":  "mods/game_tibia_imbui/classes/imbuementitem.lua",
-                      "sha256":  "e5005152dbdb6bc69b26c0177a598970d33f94420f07b9c495f2707516d7e86e",
-                      "size":  20991
+                      "sha256":  "08f8ed1289734f84af8a07807524c74dfb5709ef2166c8ebb875e981556b3aeb",
+                      "size":  21398
                   },
                   {
                       "path":  "mods/game_tibia_imbui/classes/imbuementscroll.lua",
@@ -66770,8 +66785,8 @@
                   },
                   {
                       "path":  "mods/game_trackers/classes/imbuement_tracker.lua",
-                      "sha256":  "2ade149ba2278f86a4c169f309c3a417e949e037be1e30a9ff9954412b116ad7",
-                      "size":  7125
+                      "sha256":  "3a5184994dd262665968f509258df59e55a3ac8dc761829019a745f3a536b695",
+                      "size":  7572
                   },
                   {
                       "path":  "mods/game_trackers/game_trackers.lua",
@@ -67720,8 +67735,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "e040246191e65d29c7900df4b56afaa2431587b5b1d0ad9d65c6489db8b68ad1",
-                      "size":  1929
+                      "sha256":  "21367c8261cd21f6f5e606854d4a559048570392d71a477217b624b723cb677b",
+                      "size":  1947
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -67845,23 +67860,23 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/equipment_amulets.lua",
-                      "sha256":  "027b2e5fea1cb4f3e3017100d9c489b937dc5d92b3b93e520483f24a113d025b",
-                      "size":  40151
+                      "sha256":  "5cb768a7cf3742964bd6efa32fa67f7660aac48047ba9570ad84e5418da1b9ae",
+                      "size":  63927
                   },
                   {
                       "path":  "modules/game_minibot/pages/equipment_amulets.otui",
-                      "sha256":  "18cd6f72be1cbc95ee9078f4c143b258d24c5f506182daad1b51f638885baade",
-                      "size":  20205
+                      "sha256":  "fb8d6f89dfea820e308d0ffebc9fe8eb4d48c560712a34290f623c715f4c9906",
+                      "size":  25255
                   },
                   {
                       "path":  "modules/game_minibot/pages/equipment_rings.lua",
-                      "sha256":  "c6dd8015fba6397ef99d2d7f53fe8e476f88e86dc7e80637da5ea7a8f921e93b",
-                      "size":  40117
+                      "sha256":  "0827d379ca9f66ddd88c089b84d36929d89ffb9f05a83023c0632f64ae1db881",
+                      "size":  63889
                   },
                   {
                       "path":  "modules/game_minibot/pages/equipment_rings.otui",
-                      "sha256":  "87face73cfc512e1ec893c86883d797f486305eb2934cc16f3a0eb21752845a0",
-                      "size":  20147
+                      "sha256":  "59d4f828c06e19adab9f4c30959ae9a8b67c9abad6570a124e2f6ce77432b2b3",
+                      "size":  25187
                   },
                   {
                       "path":  "modules/game_minibot/pages/healing_conditions.lua",
@@ -68965,7 +68980,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "9df56f1771d9b3ad8a5553a9d98f7ca60c9ae38f293004502df01ad3ddc7a43c",
+                      "sha256":  "46fbbb05a47e391bc7f5081445ff8501588ac8790968edca3fde17d199617283",
                       "size":  8
                   },
                   {
