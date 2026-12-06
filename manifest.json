@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.44",
-    "generated":  "2026-12-06T15:13:26-03:00",
-    "count":  13798,
+    "version":  "15.30.45",
+    "generated":  "2026-12-06T15:41:37-03:00",
+    "count":  13799,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -19169,6 +19169,11 @@
                       "size":  5878218
                   },
                   {
+                      "path":  "data/things/1530/appearances-2ca0e8aa110176d7a74d64d3139a7edebeb0019a0ddcd879787df88cc4954984.dat",
+                      "sha256":  "2ca0e8aa110176d7a74d64d3139a7edebeb0019a0ddcd879787df88cc4954984",
+                      "size":  5992088
+                  },
+                  {
                       "path":  "data/things/1530/appearances-314f182ba6e84735b97c23844f5cd90e525de1278348655fc88e23b7e5b4f5d4.dat",
                       "sha256":  "314f182ba6e84735b97c23844f5cd90e525de1278348655fc88e23b7e5b4f5d4",
                       "size":  5855822
@@ -19192,11 +19197,6 @@
                       "path":  "data/things/1530/appearances-57581bba714cd93f33796036e5ba0465ef005b05c0ba28b6630b14707a7d3f5d.dat",
                       "sha256":  "57581bba714cd93f33796036e5ba0465ef005b05c0ba28b6630b14707a7d3f5d",
                       "size":  5860373
-                  },
-                  {
-                      "path":  "data/things/1530/appearances-69416d4ca28bf708b70745c247c2c89bba60aeaba772177842391836678061ba.dat",
-                      "sha256":  "69416d4ca28bf708b70745c247c2c89bba60aeaba772177842391836678061ba",
-                      "size":  5991814
                   },
                   {
                       "path":  "data/things/1530/appearances-6a17f38607d9a2c589e07469c9a03e7c6b2d23622efc2ed36883b529916e2ad9.dat",
@@ -19250,8 +19250,8 @@
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "e6f3d3247c71df187530e83c8dcd588f09b6f4ac59c4509c287aa944337a7ea3",
-                      "size":  1527370
+                      "sha256":  "a16ff3e1b457eec6591efb34ce7dbe29056789c488f0aefbad5be8b03d71ea23",
+                      "size":  1527548
                   },
                   {
                       "path":  "data/things/1530/map-9659e863947ccbb026784b5f617c21ed97ab2e1493f7333c74f222f7c115b14c.dat",
@@ -44649,6 +44649,11 @@
                       "size":  9879
                   },
                   {
+                      "path":  "data/things/1530/sprites-8ad3d5c4ba36009845f742bdbbc586cd627630fc7701dfd51ca425eabf429b5b.bmp.lzma",
+                      "sha256":  "e868a637c8be8830e8be2bcd12d85a85982c4344ccb15d75bed67bcd2e68af87",
+                      "size":  1137
+                  },
+                  {
                       "path":  "data/things/1530/sprites-8ad4ca94608d137311d983c7cf6944c5b03536309da481a9e00a18ffb7f5dd8d.bmp.lzma",
                       "sha256":  "70ce21daa3e7fdd739fe25b8f39a06074d57b04515039091c3a9b4ad4c01b2f1",
                       "size":  24482
@@ -66705,8 +66710,8 @@
                   },
                   {
                       "path":  "mods/game_tibia_imbui/classes/imbuementitem.lua",
-                      "sha256":  "08f8ed1289734f84af8a07807524c74dfb5709ef2166c8ebb875e981556b3aeb",
-                      "size":  21398
+                      "sha256":  "36628f133bfc8b508e9c5b2237111deef691869f846ee80952b8aa07e43344b7",
+                      "size":  21376
                   },
                   {
                       "path":  "mods/game_tibia_imbui/classes/imbuementscroll.lua",
@@ -66785,8 +66790,8 @@
                   },
                   {
                       "path":  "mods/game_trackers/classes/imbuement_tracker.lua",
-                      "sha256":  "3a5184994dd262665968f509258df59e55a3ac8dc761829019a745f3a536b695",
-                      "size":  7572
+                      "sha256":  "06dd4810214135de744a16a40a29fa75bed7f72492cd7176b283b6d450b018d3",
+                      "size":  7512
                   },
                   {
                       "path":  "mods/game_trackers/game_trackers.lua",
@@ -68980,7 +68985,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "46fbbb05a47e391bc7f5081445ff8501588ac8790968edca3fde17d199617283",
+                      "sha256":  "081899e94eda094af315a2c0648fe3f8989e3e616d22f65251e5d8cff8c43b26",
                       "size":  8
                   },
                   {
