@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.42",
-    "generated":  "2026-12-06T11:08:10-03:00",
-    "count":  13794,
+    "version":  "15.30.43",
+    "generated":  "2026-12-06T13:58:40-03:00",
+    "count":  13795,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -13517,6 +13517,11 @@
                       "path":  "data/images/ui/icon_add.png",
                       "sha256":  "70d25b41730a71bef58dcf9b9643836ce67c49e82491ec9d2bae477168df7062",
                       "size":  41273
+                  },
+                  {
+                      "path":  "data/images/ui/icon-bot-text.png",
+                      "sha256":  "eec02090d8e8ea63c3cb6000134f42adbe7342840562d1ca6e221548030ceb08",
+                      "size":  226
                   },
                   {
                       "path":  "data/images/ui/Icone_reward.png",
@@ -67740,8 +67745,8 @@
                   },
                   {
                       "path":  "modules/game_inventory/inventory.otui",
-                      "sha256":  "6acfba26ce75bbb485c851ba38848f665b6d60f4a9fd2335d7089a224147f42b",
-                      "size":  12964
+                      "sha256":  "987da4976c62d4c9a3fbbb5994f3f891abf333ad2d90dd8eb4adac78fb093873",
+                      "size":  13048
                   },
                   {
                       "path":  "modules/game_itemselector/itemselector.lua",
@@ -68960,7 +68965,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "48c05ba10f00a88039f1a35cebb79f447aa206335b552a82aff9ddf8c96d6355",
+                      "sha256":  "9df56f1771d9b3ad8a5553a9d98f7ca60c9ae38f293004502df01ad3ddc7a43c",
                       "size":  8
                   },
                   {
