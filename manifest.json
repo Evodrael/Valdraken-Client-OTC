@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.41",
-    "generated":  "2026-12-05T15:18:55-03:00",
-    "count":  13791,
+    "version":  "15.30.42",
+    "generated":  "2026-12-06T11:08:10-03:00",
+    "count":  13794,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64334,6 +64334,21 @@
                       "size":  9317
                   },
                   {
+                      "path":  "mods/game_bigorna/bigorna.lua",
+                      "sha256":  "a6302d5d0388798a6e7dd806788e64d0b33d2650e137bfd6b821daf29b3b27c3",
+                      "size":  14472
+                  },
+                  {
+                      "path":  "mods/game_bigorna/bigorna.otmod",
+                      "sha256":  "87616ac0fe9b278d0e3168da956e9fc05d074ab1c623acfa2b74e74b8d5fad2f",
+                      "size":  224
+                  },
+                  {
+                      "path":  "mods/game_bigorna/bigorna.otui",
+                      "sha256":  "c08f52fe8c7b1f41b8def0020601e018a41226e4e34ea01f6c02370216e52a4a",
+                      "size":  11963
+                  },
+                  {
                       "path":  "mods/game_blessing/blessing.lua",
                       "sha256":  "df1abff0292fbefadde127ed705be6af1084e1135236b00655fd38782b98e4fe",
                       "size":  9961
@@ -67700,8 +67715,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "9f4cbee13f47202346fe39f93def95c837ce531ee7c10cf6496a9856004fb2a2",
-                      "size":  1910
+                      "sha256":  "e040246191e65d29c7900df4b56afaa2431587b5b1d0ad9d65c6489db8b68ad1",
+                      "size":  1929
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -68945,7 +68960,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "84806fd7d36715921f752cf3aca699a6ad6345248f6bc4ecdfc86ec5c8e09ee8",
+                      "sha256":  "48c05ba10f00a88039f1a35cebb79f447aa206335b552a82aff9ddf8c96d6355",
                       "size":  8
                   },
                   {
