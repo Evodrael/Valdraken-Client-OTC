@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.46",
-    "generated":  "2026-12-07T10:22:18-03:00",
+    "version":  "15.30.47",
+    "generated":  "2026-12-07T11:30:19-03:00",
     "count":  13799,
     "files":  [
                   {
@@ -67845,8 +67845,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/combat_shooter.lua",
-                      "sha256":  "f015108496a3f6d6389c9c83a32d01340ed1d21f9cc2535d6d22278c0ca02f06",
-                      "size":  130814
+                      "sha256":  "7ed815d327a9ef1fc38033797c5b233760d23feed443810ca4dafc1a1e8e8b00",
+                      "size":  131539
                   },
                   {
                       "path":  "modules/game_minibot/pages/combat_shooter.otui",
@@ -68970,13 +68970,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "fb8d1dd95cd70338bc8a136262b9f9dc4f40d8d0a03f47aab10db2227e5c6960",
-                      "size":  37230592
+                      "sha256":  "f8dfc944981bb3ae0ccfcdf00a94d19b832e26940bb5c6d08c37690258d74c26",
+                      "size":  37231616
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "8161b56caaa93014ec8c4ad9009f62586e3465685de9985acf53ff1596718e23",
-                      "size":  29379584
+                      "sha256":  "e6783ac574e5806f297a20be31fb6372057b549863c9453b9ea6a412de0a3789",
+                      "size":  29381120
                   },
                   {
                       "path":  "resources/banner.png",
@@ -68985,7 +68985,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "8ddeb098f8c1053ba82e1a5e4dc3d4af31f81a5680f9b860cd6e6a17d6ceddf0",
+                      "sha256":  "7330bc8355f1af087948ca95e73bf849fdd1b016c7dc380e7268d72846510bdb",
                       "size":  8
                   },
                   {
