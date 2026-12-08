@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.48",
-    "generated":  "2026-12-08T03:24:12-03:00",
-    "count":  13799,
+    "version":  "15.30.49",
+    "generated":  "2026-12-08T03:40:10-03:00",
+    "count":  13818,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -14500,8 +14500,8 @@
                   },
                   {
                       "path":  "data/json/proficiencies.json",
-                      "sha256":  "6ea91060dade21381fc26aca7ac7f9fc9af952c781d5b48a9c05c7c56d417dfe",
-                      "size":  203622
+                      "sha256":  "52470fddd6b6e1ef0b53592bd4e9302b8642375313ddd4fd6e718dd0b9d7d169",
+                      "size":  205135
                   },
                   {
                       "path":  "data/json/report-bot.json",
@@ -19250,7 +19250,7 @@
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "5b673d00646f21411699416f59412ab0c1d7719f2ba8239f533c633583d34a83",
+                      "sha256":  "977b158fdd7906bc2a5251c9046321d417e12f7366b4a2dc2b112ef59fffe748",
                       "size":  1527548
                   },
                   {
@@ -20287,6 +20287,11 @@
                       "path":  "data/things/1530/minimap-64-1060-1000-07-2293de82d0a2c9d803a44cb4fb6091b599d9fa84262d39790eca9b675575a0fe.bmp.lzma",
                       "sha256":  "316b45d0c429e28ad480a74835dd77bd5bfcd3e74a4806ac9aba02767ac7da6e",
                       "size":  7123
+                  },
+                  {
+                      "path":  "data/things/1530/proficiencies-52470fddd6b6e1ef0b53592bd4e9302b8642375313ddd4fd6e718dd0b9d7d169.json",
+                      "sha256":  "52470fddd6b6e1ef0b53592bd4e9302b8642375313ddd4fd6e718dd0b9d7d169",
+                      "size":  205135
                   },
                   {
                       "path":  "data/things/1530/proficiencies-6ea91060dade21381fc26aca7ac7f9fc9af952c781d5b48a9c05c7c56d417dfe.json",
@@ -66144,6 +66149,96 @@
                       "size":  4849
                   },
                   {
+                      "path":  "mods/game_legendary/images/button-grey-down.png",
+                      "sha256":  "24463ae122127251539703fdc25ad25f0e0756f79b6fd1d36fb26e46095360e1",
+                      "size":  5907
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/button-grey-up.png",
+                      "sha256":  "417a56cc861c43c6e6f2dfbebd4b88790652aafa0cd347911348f973b5334393",
+                      "size":  6124
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/funda.png",
+                      "sha256":  "160c33752a35bd90aff1f78e5da583af4ed53c0e055c6f36eb10bb129d4daa2a",
+                      "size":  180
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/icon_3arrows.png",
+                      "sha256":  "49a7841627d5316026f035730af7a959054872fc9c0f115343444e5478a48b4d",
+                      "size":  183
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/icon-arrow-rightlarge.png",
+                      "sha256":  "81442748255f0f7b2524ab18e4e26527081c479ed8a435f0f4c862e1ec9e06d5",
+                      "size":  800
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/icon-fusion.png",
+                      "sha256":  "57ee5294c0a7a3a66f1e63ec23f8e2a88cdc7753d377f0fb2410a2d5d4feb751",
+                      "size":  1199
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/icon-goldcoin.png",
+                      "sha256":  "d6d8077354add548d8514a330df465c0bb57968baac4313a13cce4e6fd611eb9",
+                      "size":  223
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/icon-help.png",
+                      "sha256":  "3310e6992699f7806b99d10a41cb07270bf976018fd07e6bbb8bffef2639b8cf",
+                      "size":  309
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/icon-inline-warning.png",
+                      "sha256":  "384c3fc8af079d89dfa5bda93d8775dcbee5f9ea12e6f479b813b34a2a2c4005",
+                      "size":  213
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/icon-lock-red.png",
+                      "sha256":  "83fdaf704423b5c92a3cc967ab6ad9644ad0b6e904dd16ed7da0e23ab0faca53",
+                      "size":  237
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/icon-transfer.png",
+                      "sha256":  "ac5c90343568cd480957c3e3272f607cddd2381101b61e0da2e8e0056259cb82",
+                      "size":  543
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/lt.png",
+                      "sha256":  "800324538a974d9663e53e8e21a37cbf7157f715a3146f05bf7842e6f13ec65c",
+                      "size":  569
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/slot.png",
+                      "sha256":  "954d98f16df5cc89500e1b980f3ab217c06815d914f574da6afc47fb8716182b",
+                      "size":  176
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/valor.png",
+                      "sha256":  "194f30061286f7b1c2b71aaf04b62c1bb745897762f4af4a91aede06da901ecb",
+                      "size":  167
+                  },
+                  {
+                      "path":  "mods/game_legendary/images/warning-triangle.png",
+                      "sha256":  "52d37dbb50593836a4fe4cda90d8621822f9136e7fd27bb2c7950471ea025d76",
+                      "size":  285
+                  },
+                  {
+                      "path":  "mods/game_legendary/legendary.lua",
+                      "sha256":  "c51d6c2aeb559ff16ddb31ac662f82c1f15a3f0f86eb400f0f291bd34ddc0c24",
+                      "size":  22765
+                  },
+                  {
+                      "path":  "mods/game_legendary/legendary.otmod",
+                      "sha256":  "6fd7282d6bb310de09a1ef2ed5d8c6ffa83ac85a7cf39ea7f42a0ec865955393",
+                      "size":  237
+                  },
+                  {
+                      "path":  "mods/game_legendary/legendary.otui",
+                      "sha256":  "cad03a9abf8826cbe43c8ad0a21fa62afa32ae418a5d088d4aecf634e59b7ec4",
+                      "size":  13606
+                  },
+                  {
                       "path":  "mods/game_lootsplitter/advanced.otui",
                       "sha256":  "5c1c123dea3eca1f7db5e859cb0fdc2488fd192d17b90f277774659ed52ab5a5",
                       "size":  1905
@@ -66320,8 +66415,8 @@
                   },
                   {
                       "path":  "mods/game_proficiency/const.lua",
-                      "sha256":  "2f802e489acb7154ce1684a88b47a5b0ba03e9ce236bdb20da97737bab7fa1c2",
-                      "size":  17498
+                      "sha256":  "d062f793cae88a584dadbd847653f511893f7c2cbf8c59ff7b41f9f6d8e9d8d1",
+                      "size":  17556
                   },
                   {
                       "path":  "mods/game_proficiency/perk_shaping.lua",
@@ -67740,8 +67835,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "21367c8261cd21f6f5e606854d4a559048570392d71a477217b624b723cb677b",
-                      "size":  1947
+                      "sha256":  "eed81aa1ca9839a3708dcaeb26485fdaf62e87ba710e34c2ed4c1c183e206bd0",
+                      "size":  1969
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -67810,8 +67905,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/minibot.lua",
-                      "sha256":  "5e9805bb1f9e07b7578f2138be6cdf93db263aa26c92803b5d12fb89ae1707e5",
-                      "size":  126570
+                      "sha256":  "55c34fb20d5460414cfbb7b0888fd5eaf558803a1e1dd36b358d9f82fd3efc1c",
+                      "size":  128038
                   },
                   {
                       "path":  "modules/game_minibot/minibot.otmod",
@@ -68985,7 +69080,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "90ba886f29ffd65549e432229aa5a04562e500f758ecab2c98eb14aab4d1b7d9",
+                      "sha256":  "0fa736cf39ea5d953e0285d42ffd12f47ff9c590fbf4ba9ffd3131ad7c65c2ba",
                       "size":  8
                   },
                   {
