@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.50",
-    "generated":  "2026-12-08T16:51:05-03:00",
+    "version":  "15.30.51",
+    "generated":  "2026-12-08T20:04:20-03:00",
     "count":  13826,
     "files":  [
                   {
@@ -68000,23 +68000,23 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/equipment_amulets.lua",
-                      "sha256":  "5cb768a7cf3742964bd6efa32fa67f7660aac48047ba9570ad84e5418da1b9ae",
-                      "size":  63927
+                      "sha256":  "f0ad89f4adf5842319323b0f169dde2954b0d52d4903b18dddaa18898aa3fc3a",
+                      "size":  53155
                   },
                   {
                       "path":  "modules/game_minibot/pages/equipment_amulets.otui",
-                      "sha256":  "fb8d6f89dfea820e308d0ffebc9fe8eb4d48c560712a34290f623c715f4c9906",
-                      "size":  25255
+                      "sha256":  "f67e6138687322e05b44f955ad2f7b2e6bf239c137ec0189c3969f925157e9d3",
+                      "size":  16317
                   },
                   {
                       "path":  "modules/game_minibot/pages/equipment_rings.lua",
-                      "sha256":  "0827d379ca9f66ddd88c089b84d36929d89ffb9f05a83023c0632f64ae1db881",
-                      "size":  63889
+                      "sha256":  "2f814bf4a1bca85ea0757f999c2ada09cae7cfd3fa1d215e3f2a1c5c187fd3c3",
+                      "size":  53104
                   },
                   {
                       "path":  "modules/game_minibot/pages/equipment_rings.otui",
-                      "sha256":  "59d4f828c06e19adab9f4c30959ae9a8b67c9abad6570a124e2f6ce77432b2b3",
-                      "size":  25187
+                      "sha256":  "fd450226454434269d58a5644dedb926cd233072754969e3f17f8bc0460e5a61",
+                      "size":  16287
                   },
                   {
                       "path":  "modules/game_minibot/pages/healing_conditions.lua",
@@ -69120,7 +69120,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "51b0e0e4d4fdd6cc9d4628a6422ed5938b581ac4da5a9dac8000ac4ab8b1ca0c",
+                      "sha256":  "5d4a9848360b034ee441f5ad1960aec7eea9314ed2bf0c4bb52f4a4dcbf376eb",
                       "size":  8
                   },
                   {
