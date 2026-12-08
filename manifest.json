@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.52",
-    "generated":  "2026-12-08T21:50:07-03:00",
-    "count":  13826,
+    "version":  "15.30.53",
+    "generated":  "2026-12-08T22:37:29-03:00",
+    "count":  13828,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -66299,6 +66299,16 @@
                       "size":  3266
                   },
                   {
+                      "path":  "mods/game_memlog/memlog.lua",
+                      "sha256":  "fc30375fd3ed9c31049b124e59f64bf34e1a31a11396cd9192fbb8002971a637",
+                      "size":  2130
+                  },
+                  {
+                      "path":  "mods/game_memlog/memlog.otmod",
+                      "sha256":  "1a2ed5a5d08acd9090d358e6c76b1ecf736f4b48cff947a6779cfba467dc66a5",
+                      "size":  312
+                  },
+                  {
                       "path":  "mods/game_memorial/memorial.lua",
                       "sha256":  "1ba6f377ed42742cb4c9327370a684125ac30e76c191940521dd2b42255fc727",
                       "size":  6428
@@ -69120,7 +69130,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "e6b93be2425e603296bdcbbcc5c3221ee0deb7c865da98d0e55021e1b6d92523",
+                      "sha256":  "02358a3a4656e9ef206b6990292811dd14f89c851845c870fb55abc3a13e460f",
                       "size":  8
                   },
                   {
