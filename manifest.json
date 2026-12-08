@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.47",
-    "generated":  "2026-12-07T11:30:19-03:00",
+    "version":  "15.30.48",
+    "generated":  "2026-12-08T03:24:12-03:00",
     "count":  13799,
     "files":  [
                   {
@@ -67640,8 +67640,8 @@
                   },
                   {
                       "path":  "modules/game_containers/containers.lua",
-                      "sha256":  "b0b5f5b966e1851932e076d9fe1bd8ce53eb37f0dd5502fd8cdf6fe214baa5f7",
-                      "size":  15309
+                      "sha256":  "24970660bf009405c798e09eae35113abb5b682be871f69379e4529efb976ec3",
+                      "size":  15856
                   },
                   {
                       "path":  "modules/game_containers/containers.otmod",
@@ -67730,8 +67730,8 @@
                   },
                   {
                       "path":  "modules/game_interface/gameinterface.lua",
-                      "sha256":  "e817bc945bd4d6c0a1e51ea4dfb3ae4ff25f8fc19c6821b32226637e6110cd6c",
-                      "size":  104844
+                      "sha256":  "2365f5cec0338aece76a396387f08187ba3e8ff126f540549a93060582cf8317",
+                      "size":  108689
                   },
                   {
                       "path":  "modules/game_interface/gameinterface.otui",
@@ -68985,7 +68985,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "7330bc8355f1af087948ca95e73bf849fdd1b016c7dc380e7268d72846510bdb",
+                      "sha256":  "90ba886f29ffd65549e432229aa5a04562e500f758ecab2c98eb14aab4d1b7d9",
                       "size":  8
                   },
                   {
