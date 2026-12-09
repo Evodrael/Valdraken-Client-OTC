@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.54",
-    "generated":  "2026-12-09T15:26:48-03:00",
-    "count":  13828,
+    "version":  "15.30.55",
+    "generated":  "2026-12-09T19:34:22-03:00",
+    "count":  13829,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -19209,6 +19209,11 @@
                       "size":  5878161
                   },
                   {
+                      "path":  "data/things/1530/appearances-8d8d4881f200d99d3649ec9d59c67e04daffff6676a354d62d57f39f1965d044.dat",
+                      "sha256":  "8d8d4881f200d99d3649ec9d59c67e04daffff6676a354d62d57f39f1965d044",
+                      "size":  5992145
+                  },
+                  {
                       "path":  "data/things/1530/appearances-95a423c8286436d082d71b9cf6696b6618708937872c51b5be4642776f21ea75.dat",
                       "sha256":  "95a423c8286436d082d71b9cf6696b6618708937872c51b5be4642776f21ea75",
                       "size":  5877643
@@ -19239,19 +19244,14 @@
                       "size":  5860831
                   },
                   {
-                      "path":  "data/things/1530/appearances-f5717750b2651e75f5dcc39a9221c85766a889b2a246ac6284b4d21893e85c95.dat",
-                      "sha256":  "f5717750b2651e75f5dcc39a9221c85766a889b2a246ac6284b4d21893e85c95",
-                      "size":  5992147
-                  },
-                  {
                       "path":  "data/things/1530/backdrop_map-480600eacfef6da1044c029bdfdf0198f9766e2c1dddf41decd0ca778ac267c4.jpg",
                       "sha256":  "480600eacfef6da1044c029bdfdf0198f9766e2c1dddf41decd0ca778ac267c4",
                       "size":  2354431
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "c2bb57656997ffb25f9bcbfda9b952989fb2b9484dc47a9b67c5b40da4b6280b",
-                      "size":  1527548
+                      "sha256":  "1285612fd1cad0b22159112c619e955e05946830ec918d5439dd5c077dcba3e7",
+                      "size":  1527769
                   },
                   {
                       "path":  "data/things/1530/map-9659e863947ccbb026784b5f617c21ed97ab2e1493f7333c74f222f7c115b14c.dat",
@@ -46164,6 +46164,11 @@
                       "size":  12298
                   },
                   {
+                      "path":  "data/things/1530/sprites-9568f3e099307ef0c8a87ec180d32cbb351ca0b488d5dae0c781f9f68340dbe6.bmp.lzma",
+                      "sha256":  "19b9404a25ef1738388421d20c8a15712688b7a7368b8f5d4e126f463a2ad86f",
+                      "size":  686
+                  },
+                  {
                       "path":  "data/things/1530/sprites-95714144d7393410ae7b5578c6059d181b939c8205746e445c762b62482b79aa.bmp.lzma",
                       "sha256":  "91a8b8ffb6d8acfe9ab2a932a6809ab4a8fc2d9b5f206dd7b3a6ba1e676b8810",
                       "size":  12086
@@ -66300,8 +66305,8 @@
                   },
                   {
                       "path":  "mods/game_memlog/memlog.lua",
-                      "sha256":  "fc30375fd3ed9c31049b124e59f64bf34e1a31a11396cd9192fbb8002971a637",
-                      "size":  2130
+                      "sha256":  "205a3e22b40714cbc0428b6fd1baa98e9668d925af7acce5c7ab1bd58517886f",
+                      "size":  3765
                   },
                   {
                       "path":  "mods/game_memlog/memlog.otmod",
@@ -67350,8 +67355,8 @@
                   },
                   {
                       "path":  "modules/corelib/keybinds.lua",
-                      "sha256":  "2b025ff486cee22d974f6c1e9eb5963bc3dd3d2dfb32d1a1718da89d721e522c",
-                      "size":  50633
+                      "sha256":  "ce4ae6efc56b96c418c0a2087b5c67e8685a68156816950bfa29de12729f8346",
+                      "size":  50969
                   },
                   {
                       "path":  "modules/corelib/keyboard.lua",
@@ -69130,7 +69135,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "a0196bd884c98656bebcbc8b321c2c1a96fb933132fa7ea97f5c1a58b8bda2ce",
+                      "sha256":  "8b175cee8f4f00a1a0fda96d5d5b014bf7fe587db169da3be99762fc1015e2c6",
                       "size":  8
                   },
                   {
