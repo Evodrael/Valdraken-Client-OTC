@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.56",
-    "generated":  "2026-12-09T23:01:17-03:00",
+    "version":  "15.30.57",
+    "generated":  "2026-12-09T23:44:41-03:00",
     "count":  13829,
     "files":  [
                   {
@@ -66305,8 +66305,8 @@
                   },
                   {
                       "path":  "mods/game_memlog/memlog.lua",
-                      "sha256":  "205a3e22b40714cbc0428b6fd1baa98e9668d925af7acce5c7ab1bd58517886f",
-                      "size":  3765
+                      "sha256":  "2d2b6f70e0727b29b25307ab3f8d1188577e571ce0f88e194d9985763cc5c84a",
+                      "size":  4985
                   },
                   {
                       "path":  "mods/game_memlog/memlog.otmod",
@@ -68900,8 +68900,8 @@
                   },
                   {
                       "path":  "modules/game_walking/walking.lua",
-                      "sha256":  "9484a5fd68f14b3d5ba9649928adc9133604bdd2a0d7ad30a107634f13ac1394",
-                      "size":  24234
+                      "sha256":  "b97c27a90ece61c92caf3990da64831a460178c644965c66c046a2dd9056a3f6",
+                      "size":  24522
                   },
                   {
                       "path":  "modules/game_walking/walking.otmod",
@@ -69120,13 +69120,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "f8dfc944981bb3ae0ccfcdf00a94d19b832e26940bb5c6d08c37690258d74c26",
-                      "size":  37231616
+                      "sha256":  "206bdfe3f5f2248169b69c571458d9393c6d91439fba82b3b71db1c3be8b82f5",
+                      "size":  37233664
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "e6783ac574e5806f297a20be31fb6372057b549863c9453b9ea6a412de0a3789",
-                      "size":  29381120
+                      "sha256":  "b884c43b1d4274086bd9b212dbe33cf4c98b784d633336f92b13145e1ccca4e1",
+                      "size":  29383168
                   },
                   {
                       "path":  "resources/banner.png",
@@ -69135,7 +69135,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "20c9854c83f2400a50a9347d399bfc9a6173737d2fd23a74e1953acd8fbb0b54",
+                      "sha256":  "bdb6e2d72b9e5e4d3ace135bc2ba32c37f481aa87ac92dd99ed8de1611be0139",
                       "size":  8
                   },
                   {
