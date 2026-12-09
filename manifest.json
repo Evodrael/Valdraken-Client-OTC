@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.53",
-    "generated":  "2026-12-08T22:37:29-03:00",
+    "version":  "15.30.54",
+    "generated":  "2026-12-09T15:26:48-03:00",
     "count":  13828,
     "files":  [
                   {
@@ -64445,8 +64445,8 @@
                   },
                   {
                       "path":  "mods/game_cartografo/cartografo.lua",
-                      "sha256":  "15c60c0182f59a16804b65121b3548c0ef56db6909639a87e6e57350a85afdde",
-                      "size":  30149
+                      "sha256":  "b2bbb8d27d7db430e3f4efadee7410a1bae750c5db09082167f3bf1d931e8faf",
+                      "size":  36019
                   },
                   {
                       "path":  "mods/game_cartografo/cartografo.otmod",
@@ -64455,8 +64455,8 @@
                   },
                   {
                       "path":  "mods/game_cartografo/cartografo.otui",
-                      "sha256":  "62abe77e92444f63353ab0b8e6f45e146319f9fd24493c98a710cf2c00834801",
-                      "size":  12400
+                      "sha256":  "3b68836f9ea2249010653191c61ddcd960ab89700d8272325f29f24ed76e5db1",
+                      "size":  12458
                   },
                   {
                       "path":  "mods/game_cartografo/images/afixos/ampulheta.png",
@@ -66360,8 +66360,8 @@
                   },
                   {
                       "path":  "mods/game_novidades1530/povtimer.lua",
-                      "sha256":  "6c48502246c17fa147bbeec93e9546aefeebcbdc85b20c6085a2bf288b776d18",
-                      "size":  3406
+                      "sha256":  "825bea010000c86995ad9dbb294cbd9ddef1354b5c6957c4505d68ae0b8ce43d",
+                      "size":  5512
                   },
                   {
                       "path":  "mods/game_novidades1530/stances.lua",
@@ -69130,7 +69130,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "02358a3a4656e9ef206b6990292811dd14f89c851845c870fb55abc3a13e460f",
+                      "sha256":  "a0196bd884c98656bebcbc8b321c2c1a96fb933132fa7ea97f5c1a58b8bda2ce",
                       "size":  8
                   },
                   {
