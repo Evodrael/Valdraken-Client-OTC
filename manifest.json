@@ -1,6 +1,6 @@
 {
     "version":  "15.30.62",
-    "generated":  "2026-12-10T17:09:59-03:00",
+    "generated":  "2026-12-10T19:29:44-03:00",
     "count":  13874,
     "files":  [
                   {
@@ -64625,8 +64625,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "0236b7061bce9cb0d416678959eaef32dd207b6ae3c56d20fd75d1692ed91eee",
-                      "size":  24153
+                      "sha256":  "ff5bc8103bb1c72e721940d23d28cf38d50f34d73dc012454eba8487a80cd2a2",
+                      "size":  25671
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -67580,8 +67580,8 @@
                   },
                   {
                       "path":  "modules/corelib/keybinds.lua",
-                      "sha256":  "5f1de991eb0eabbe33870bbf2e65837af75256e2ad0e6415573aec55c2ef6f41",
-                      "size":  51309
+                      "sha256":  "0e90a5c95971b327d2ab3e9b1dc63fb43d9813eb94e7ef427dcf623f7e221257",
+                      "size":  53057
                   },
                   {
                       "path":  "modules/corelib/keyboard.lua",
