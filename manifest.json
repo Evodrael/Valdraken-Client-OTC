@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.58",
-    "generated":  "2026-12-10T10:18:30-03:00",
+    "version":  "15.30.59",
+    "generated":  "2026-12-10T11:04:20-03:00",
     "count":  13829,
     "files":  [
                   {
@@ -64175,8 +64175,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/classes/DropTrackerAnalyser.lua",
-                      "sha256":  "959e48cc1fbcab427a08f2fefd7d1f933430f0af5ed3f89029287b51d6848e30",
-                      "size":  11354
+                      "sha256":  "b89c8064bf145bcd35318a60d5e8e6d5cc223a81f826a906773eb430ce598aa9",
+                      "size":  12055
                   },
                   {
                       "path":  "mods/game_analyser/classes/HuntingAnalyser.lua",
@@ -64210,8 +64210,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/classes/SupplyAnalyser.lua",
-                      "sha256":  "d17c27ede6fb4f1e530bb2ff24fb2cb8178ee52be8568e678296924380323165",
-                      "size":  9223
+                      "sha256":  "eda6912c681c45ab9e3c55a3c8df5cac2d7b1a5ff80d2a81b3e442d02e605832",
+                      "size":  9661
                   },
                   {
                       "path":  "mods/game_analyser/classes/XPAanalyser.lua",
@@ -67335,8 +67335,8 @@
                   },
                   {
                       "path":  "modules/corelib/globals.lua",
-                      "sha256":  "95a688eb0f79d55a68d589dc45915250e67593cbc87a823a655e4b72b8f67288",
-                      "size":  3176
+                      "sha256":  "792e126bff95fe427ecfc0d0a457cd41aa9c61caffbeb97b59f1cdf6ea4bcebf",
+                      "size":  3864
                   },
                   {
                       "path":  "modules/corelib/http.lua",
@@ -67370,8 +67370,8 @@
                   },
                   {
                       "path":  "modules/corelib/mouse.lua",
-                      "sha256":  "377cba2432e4594fbe9295bc07c08f8be882ffc133c7647cd63c00cd4e871dab",
-                      "size":  5340
+                      "sha256":  "b06b7fff919557a7dda62bca83a22aa1c7d2704d27160c885196d4daa545f422",
+                      "size":  5669
                   },
                   {
                       "path":  "modules/corelib/net.lua",
@@ -67430,8 +67430,8 @@
                   },
                   {
                       "path":  "modules/corelib/ui/tooltip.lua",
-                      "sha256":  "8af6dc611946bc2a890ff715408180cda2a03ccc9bdd75696707bc0c4828b4a9",
-                      "size":  6235
+                      "sha256":  "482e043c8a9b77106420f1b83eab276cbb846938f13df88feade08602283b3c3",
+                      "size":  6729
                   },
                   {
                       "path":  "modules/corelib/ui/uibutton.lua",
@@ -67790,8 +67790,8 @@
                   },
                   {
                       "path":  "modules/game_containers/containers.lua",
-                      "sha256":  "24970660bf009405c798e09eae35113abb5b682be871f69379e4529efb976ec3",
-                      "size":  15856
+                      "sha256":  "f165e1fb319879d169e850cbd1e60c71eddafda681e0290769277778d6ddb5cd",
+                      "size":  16107
                   },
                   {
                       "path":  "modules/game_containers/containers.otmod",
@@ -68680,8 +68680,8 @@
                   },
                   {
                       "path":  "modules/game_skills/skills.lua",
-                      "sha256":  "6fe7829bcdd98e96ca73b15085fef3e022125f2f92f3db44d7c31d008296a407",
-                      "size":  59188
+                      "sha256":  "a715e96beecf5b3d2c96ff24f095ebfcb9f2a7bf321dc52f5bb99feff0f70492",
+                      "size":  59548
                   },
                   {
                       "path":  "modules/game_skills/skills.otmod",
@@ -69120,13 +69120,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "206bdfe3f5f2248169b69c571458d9393c6d91439fba82b3b71db1c3be8b82f5",
-                      "size":  37233664
+                      "sha256":  "525975686b8b55c4a15de78f1c3f9b05feda414a7753da23dd1c4bf6e5bf76d2",
+                      "size":  37234688
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "b884c43b1d4274086bd9b212dbe33cf4c98b784d633336f92b13145e1ccca4e1",
-                      "size":  29383168
+                      "sha256":  "d4ce05137d685af7f649bb585c52c184e6807987c5616e466c3031ebd54cb4fb",
+                      "size":  29383680
                   },
                   {
                       "path":  "resources/banner.png",
@@ -69135,7 +69135,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "a8a4b09c98bcc191e259d8eb55c48f04c751e8c1a26441de9f1f28c89153cb0b",
+                      "sha256":  "6be77e5a21fd60c460235d02d7d91a3cd8920acfa0dfeb6af56fc3d7af33689a",
                       "size":  8
                   },
                   {
