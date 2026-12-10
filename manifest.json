@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.62",
-    "generated":  "2026-12-10T19:31:12-03:00",
-    "count":  13874,
+    "version":  "15.30.63",
+    "generated":  "2026-12-10T19:45:41-03:00",
+    "count":  13875,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64625,8 +64625,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "ff5bc8103bb1c72e721940d23d28cf38d50f34d73dc012454eba8487a80cd2a2",
-                      "size":  25671
+                      "sha256":  "22a364eec707d118f793de575ed97a3ed001d2b844aa61ddf783f0e5cef9a3ee",
+                      "size":  27193
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -64635,13 +64635,18 @@
                   },
                   {
                       "path":  "mods/game_central/central.otui",
-                      "sha256":  "7909271a19fcdc44a84f7c4725561aa88d33de288cdca009114a879f021f29c0",
-                      "size":  11003
+                      "sha256":  "59bf74f6bd62ea7784a7eca366fc27f15768d6a6bee2e87be0f705aa7124bb56",
+                      "size":  12560
                   },
                   {
                       "path":  "mods/game_central/images/botoes/agenda.png",
                       "sha256":  "c197b63f5f11a1a536f89796b8a5545f35ad5c69ec4af643d9dcf2f94f51a8fc",
                       "size":  1125
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/arena.png",
+                      "sha256":  "1857fee2cfa3a9f05fdefd19046c6332a441478f9ef177627fee7f213c595d37",
+                      "size":  1506
                   },
                   {
                       "path":  "mods/game_central/images/botoes/bonus.png",
@@ -67580,8 +67585,8 @@
                   },
                   {
                       "path":  "modules/corelib/keybinds.lua",
-                      "sha256":  "20830895f782898a55287df7243c04f22d46b56d6454f8907af5b1755480a5fa",
-                      "size":  52957
+                      "sha256":  "e2fa9d068b3eee915a4188f527186b1ebc5218334d37f65dd656d89149c1c65c",
+                      "size":  53145
                   },
                   {
                       "path":  "modules/corelib/keyboard.lua",
@@ -69360,7 +69365,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "ea3300e2d53e698938caf5d601e03e7db3687d788371fd73ddd8705cd14317e2",
+                      "sha256":  "50a0ceb3f3f84b88056524a29423035e68d999452426f3eb74417115bc8ecd67",
                       "size":  8
                   },
                   {
