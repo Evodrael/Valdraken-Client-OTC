@@ -1,6 +1,6 @@
 {
     "version":  "15.30.62",
-    "generated":  "2026-12-10T19:29:44-03:00",
+    "generated":  "2026-12-10T19:31:12-03:00",
     "count":  13874,
     "files":  [
                   {
@@ -67580,8 +67580,8 @@
                   },
                   {
                       "path":  "modules/corelib/keybinds.lua",
-                      "sha256":  "0e90a5c95971b327d2ab3e9b1dc63fb43d9813eb94e7ef427dcf623f7e221257",
-                      "size":  53057
+                      "sha256":  "20830895f782898a55287df7243c04f22d46b56d6454f8907af5b1755480a5fa",
+                      "size":  52957
                   },
                   {
                       "path":  "modules/corelib/keyboard.lua",
