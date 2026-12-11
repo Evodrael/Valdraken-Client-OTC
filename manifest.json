@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.67",
-    "generated":  "2026-12-11T15:10:38-03:00",
-    "count":  13878,
+    "version":  "15.30.68",
+    "generated":  "2026-12-11T17:39:39-03:00",
+    "count":  13884,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64635,8 +64635,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "1075686b64744f11898026b1808ddd79a2956cc162b97777f7477d3a98fa03dc",
-                      "size":  33085
+                      "sha256":  "f0f019fd6786c25a4a65559c7e207f37ac0a4de39eda2c2aed0b773f0d953ff3",
+                      "size":  37300
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -64659,6 +64659,16 @@
                       "size":  1506
                   },
                   {
+                      "path":  "mods/game_central/images/botoes/bank.png",
+                      "sha256":  "377d6867421ee71f82e9b25bb7acac224155e28d9339dcd0a9e4b4a19bbe90be",
+                      "size":  1087
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/bless.png",
+                      "sha256":  "8e0f06052ef237558fd21760f3d360d0cbf178b4971dd245f70aeb55e0b1ae19",
+                      "size":  1125
+                  },
+                  {
                       "path":  "mods/game_central/images/botoes/bonus.png",
                       "sha256":  "bc8abeea26227d72e646197c5e0210be9054548ed336835b8181b6dc71857106",
                       "size":  1053
@@ -64667,6 +64677,11 @@
                       "path":  "mods/game_central/images/botoes/bot.png",
                       "sha256":  "ef2d523d6eae1251ed8a9f3ac2b3428660c8533b34f6cdada86055966f6422e7",
                       "size":  1104
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/cast.png",
+                      "sha256":  "1ad016ed065010fe9db902f42d8c1e837afa9b3f1cf4860f5d32f2ebee7df9a6",
+                      "size":  1114
                   },
                   {
                       "path":  "mods/game_central/images/botoes/central.png",
@@ -64709,6 +64724,11 @@
                       "size":  1098
                   },
                   {
+                      "path":  "mods/game_central/images/botoes/loot.png",
+                      "sha256":  "3dcc099c4e16ce778ff9116e4a277364d82f37937d4da118f43a66b87d21f707",
+                      "size":  1082
+                  },
+                  {
                       "path":  "mods/game_central/images/botoes/mapfinder.png",
                       "sha256":  "61c35fad2868d5944319278cda2bf5deaef79eb4f8cd354473c7140fb11d6262",
                       "size":  1420
@@ -64742,6 +64762,11 @@
                       "path":  "mods/game_central/images/botoes/raids.png",
                       "sha256":  "86f604fa843892b5485140f75786fb6db03b9feaf18ef4f733525fb0e316c3e1",
                       "size":  1048
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/rates.png",
+                      "sha256":  "31dd19c208d38e7d838a0735e279845957d289b34fb9928af9ac55f83ceb4fad",
+                      "size":  1106
                   },
                   {
                       "path":  "mods/game_central/images/botoes/reset.png",
@@ -67845,8 +67870,8 @@
                   },
                   {
                       "path":  "modules/game_actionbar/actionbar.lua",
-                      "sha256":  "fecb24c1d5a5370eb7a586e2c8b6f1f0459eb927c628868b965a30e7232986e1",
-                      "size":  114700
+                      "sha256":  "d0673de489afa06ae522b5380c96e1454728a2f5e79a1254a7cca02e98793a82",
+                      "size":  126183
                   },
                   {
                       "path":  "modules/game_actionbar/actionbar.otmod",
@@ -67902,6 +67927,11 @@
                       "path":  "modules/game_actionbar/text.otui",
                       "sha256":  "e577b963a3b56e919573165a6991cf545ae1703499bc811373fbafdaec090f39",
                       "size":  1660
+                  },
+                  {
+                      "path":  "modules/game_actionbar/vdkmodule.otui",
+                      "sha256":  "51db4989a4e30bc5330236ba46a3dead791ea0894a314059203124f1d52cc402",
+                      "size":  2248
                   },
                   {
                       "path":  "modules/game_battle/battle.lua",
@@ -69380,7 +69410,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "4affc6213eee6f6ecba0938df05d2191d82ef1568db7101e80f62886f55853e0",
+                      "sha256":  "c2627c3c5df810351d1737becd3a3776fc67b6cce41c3a2c0aae71cc414f06e3",
                       "size":  8
                   },
                   {
