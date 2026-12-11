@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.64",
-    "generated":  "2026-12-11T00:00:28-03:00",
+    "version":  "15.30.65",
+    "generated":  "2026-12-11T00:07:20-03:00",
     "count":  13875,
     "files":  [
                   {
@@ -64305,8 +64305,8 @@
                   },
                   {
                       "path":  "mods/game_attachedeffects/attachedeffects.lua",
-                      "sha256":  "e49782fa3489df720a318b9e867ad33d4bc0ecb7a917dd352f188b56f2e54a2c",
-                      "size":  3573
+                      "sha256":  "2216331cdb09f5a782b31ee38c66697ae6bf99b0b46fdc010e9cb83f881be1cd",
+                      "size":  3665
                   },
                   {
                       "path":  "mods/game_attachedeffects/attachedeffects.otmod",
@@ -64325,8 +64325,8 @@
                   },
                   {
                       "path":  "mods/game_attachedeffects/lib.lua",
-                      "sha256":  "7a110df659eb0b584901e23cda999782ec771b1b41a6fd3fa034d79eeee02838",
-                      "size":  5089
+                      "sha256":  "7c174e3e7e8bd26587113ee24d9d150b6af680ed097f3ddce8421ec5074caefe",
+                      "size":  5283
                   },
                   {
                       "path":  "mods/game_battlepass/battlepass.lua",
@@ -69365,7 +69365,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "4979cce506ab497c94bd055b31d73905f74385183120c9efc29b969f8b6b8928",
+                      "sha256":  "4b039528a00cd5695bcf27424b82ca288a92cba8e25918082a6352b66ff2f0a7",
                       "size":  8
                   },
                   {
