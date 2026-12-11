@@ -1,7 +1,7 @@
 {
     "version":  "15.30.67",
-    "generated":  "2026-12-11T15:02:02-03:00",
-    "count":  13877,
+    "generated":  "2026-12-11T15:10:38-03:00",
+    "count":  13878,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64635,8 +64635,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "2c3c2e5c39909dc697465c449fdc39883e1a2e734f27bf4e9f810966103bd79f",
-                      "size":  27399
+                      "sha256":  "1075686b64744f11898026b1808ddd79a2956cc162b97777f7477d3a98fa03dc",
+                      "size":  33085
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -64645,8 +64645,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.otui",
-                      "sha256":  "59bf74f6bd62ea7784a7eca366fc27f15768d6a6bee2e87be0f705aa7124bb56",
-                      "size":  12560
+                      "sha256":  "dc62a59f9ed95fa0d5385442c5014df5a9c69e47fd7f87957cc5bb4117897a56",
+                      "size":  18510
                   },
                   {
                       "path":  "mods/game_central/images/botoes/agenda.png",
@@ -64722,6 +64722,11 @@
                       "path":  "mods/game_central/images/botoes/npcs.png",
                       "sha256":  "5baada6e578650e33773926071f0589b70fff653003622158322a7fccef78af4",
                       "size":  1084
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/ofertas.png",
+                      "sha256":  "be4a99439f1f1b9b73f723c028373cf41d65990340ed841b860c0fef0a763c68",
+                      "size":  1403
                   },
                   {
                       "path":  "mods/game_central/images/botoes/passe.png",
