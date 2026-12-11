@@ -1,34 +1,1 @@
-SpinBox < TextEdit
-  __class: UISpinBox
-  text-align: left
-  size: 86 22
-  Button
-    id: up
-    size: 10 10
-    image-source: /images/ui/spinbox
-    image-border: 1
-    image-clip: 10 0 10 10
-    anchors.top: parent.top
-    anchors.right: parent.right
-    margin-top: 1
-    margin-right: 1
-    $hover:
-      image-clip: 10 10 10 10
-    $pressed:
-      image-clip: 10 20 10 10
-
-  Button
-    id: down
-    size: 10 10
-    image-source: /images/ui/spinbox
-    image-border: 1
-    image-clip: 0 0 10 10
-    anchors.bottom: parent.bottom
-    anchors.right: parent.right
-    margin-right: 1
-    margin-bottom: 1
-
-    $hover:
-      image-clip: 0 10 10 10
-    $pressed:
-      image-clip: 0 20 10 10
+58MEgIAKZzPu3sfz74GVV3sf™ÝA‹ú«ô—¢ äE›Ö+rÛþÀ1¶¢GÂ†7m!šrJ­µ>ìÀ`™'8]ŸtQ~š6«SJY:¢p‡'ê;Hüù)}wBdþDCûLˆESs{&A&=z…v)1O*&'Ç^êjNVGn=‘n®6=Û{LÈ7šY¼–^^c£R…KµJ8×?µ:"ÓJÂ/‡¶“Ú5³”Û£È-Øv0Ã1Ëû_òžÊ†¯xbÂ¾„q±e°Ü®æÛ¯ÇÚÍËöäþüåÓóó£‡¹¶¢ßÕÒ­ÙÛ)€ëÒÔÐ§“Æõö(Çïq6Ô:Æ†á†¹ÙØøßëÎ¯Ñ=ÃKþJÁa¡=¬œéÎT˜&c,@ót	^å½>Æ8»ñSRî7ß#†gi.F „\ý&d3:ûEKC?+616	M˜m†R”sn0ùíNúZ^FW€"NJu|u$û\%{T4YA) C;|mªQŒÑ/Å*é¿Séq7º;ÖTƒ,„É“ï{ü’öCýgøk:œ2Ås¦ò¤ãÄaÐžÌ ‹1ôÀ¶ëõýë¾©¾ÕØÔ¼ÖèàÛÄÇ”™×l‰™}˜üêÄÍéÁÕÔÃî›óŽË¬â¦©¾Ç’»¡Ÿ¡Øù·öŸõ0©Åô½õuûŸÑIµÁKÇ_µ0nùnÑ… Î&ÁËIp0mc‚›–W[%;¬w#Û#$K€]£j”¯PŸS¥	Q/$÷ý?bQJobzyO]iVK"íåL#[7|˜tf‡I3))FwD`_©.rI7øcý4öD%ƒé<ã^ûƒî[ÁHŽ`ªMŸ)nêVÏGöÕÿ^‘ËïKÎlþ«Ád»œä»°

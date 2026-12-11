@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.63",
-    "generated":  "2026-12-10T19:45:41-03:00",
+    "version":  "15.30.64",
+    "generated":  "2026-12-11T00:00:28-03:00",
     "count":  13875,
     "files":  [
                   {
@@ -14525,33 +14525,33 @@
                   },
                   {
                       "path":  "data/locales/de.lua",
-                      "sha256":  "e0f4f64d1d3620833f66c0f94793bb5ce9e40417916bfda6f58240a879116ec6",
-                      "size":  16834
+                      "sha256":  "ba977b9573252c1728c68aeecf1b11b1c22ad8abdf162f3c3457fe5c3613f9cc",
+                      "size":  16858
                   },
                   {
                       "path":  "data/locales/en.lua",
-                      "sha256":  "5d1b29dca8132410185d21b94fee19ffc31075df2fc58c2c91d4fd2e04b4b84e",
-                      "size":  297
+                      "sha256":  "738c18ac2e966a20e1a9e846f681e218b932e04c7397bfc9919447c79d74eef6",
+                      "size":  321
                   },
                   {
                       "path":  "data/locales/es.lua",
-                      "sha256":  "2c4b7b882a39ec1559338894fb8fa9f97031717fea41ed46b7a851627d267ae4",
-                      "size":  21151
+                      "sha256":  "ff36b8971da53e54c6f98a5c8944c4e480a1d3cce08a7210333f2318b39d985e",
+                      "size":  21175
                   },
                   {
                       "path":  "data/locales/pl.lua",
-                      "sha256":  "8c701b5308939fef32bf268506b74b4b292d49d0d87e995dd20edf5449520c5a",
-                      "size":  20095
+                      "sha256":  "fffa0d75dec6dc554410c1080eca31979f0aa7bec186337df5594e8426ab3f0b",
+                      "size":  20119
                   },
                   {
                       "path":  "data/locales/pt.lua",
-                      "sha256":  "3fd0524ef21079cbc07fb5dad4f989e2c0cc8b1efe31ddc5096d438cc6b5fa89",
-                      "size":  27980
+                      "sha256":  "1cb93610bdc3acf68143e1f015381c81497d77e51f82e3dcf3ff01415e2ee1ac",
+                      "size":  28004
                   },
                   {
                       "path":  "data/locales/sv.lua",
-                      "sha256":  "fa747715e46b2ba9e69ed54fa1c52d542a31dd04a9805f9a7d7bfecc7ea68d3e",
-                      "size":  17584
+                      "sha256":  "99d228e884fe7787e4a08ac73847d52c734f10748e7512552f857997eed97606",
+                      "size":  17608
                   },
                   {
                       "path":  "data/minimap/minimap.otmm",
@@ -18935,213 +18935,213 @@
                   },
                   {
                       "path":  "data/styles/0-vars.otui",
-                      "sha256":  "1a4d69e03f8be5cfdd86b9b5328f7301420e099140e83faea90afa4df13eb244",
-                      "size":  1161
+                      "sha256":  "fccabf5f269044851c7787a129446fabed7417e89a0112f38ad7bfcfd434e789",
+                      "size":  1185
                   },
                   {
                       "path":  "data/styles/10-buttons.otui",
-                      "sha256":  "7e481c5294125bbf2a51c6ae8f2ae953e90e2362eb3bad1b5be0bd36f0622a5d",
-                      "size":  2618
+                      "sha256":  "94871dad9ff4a040cb012ac9259b01f4a289f62a348b428466b554797aac9390",
+                      "size":  2642
                   },
                   {
                       "path":  "data/styles/10-checkboxes.otui",
-                      "sha256":  "41646466f841443ab4897faa448ef6b1f0e8eb6fcccd4aa8ce993f40e531c773",
-                      "size":  1555
+                      "sha256":  "bc684d1f10d994fa6061b1dbd6b09258d83c8d4556372b5e57acdbe0ebdfc01d",
+                      "size":  1579
                   },
                   {
                       "path":  "data/styles/10-comboboxes.otui",
-                      "sha256":  "4bc4dd155d77fe4d8e9a3285721fb4a5476a40bf4f72a951173ae53b344c2c88",
-                      "size":  2163
+                      "sha256":  "5ab1f6e562c7be5cb54ff8e921925b0e35c614469f76e1b3a8cbbe49f7eafb4e",
+                      "size":  2187
                   },
                   {
                       "path":  "data/styles/10-creaturebuttons.otui",
-                      "sha256":  "6dc788900fd5325199886d46b3809498299347fd590f35aa35f5b7fce545e7e0",
-                      "size":  1995
+                      "sha256":  "177293226e1605926f19d4fa451101614abae9355996aef7d1da82261069f9c0",
+                      "size":  2019
                   },
                   {
                       "path":  "data/styles/10-creatures.otui",
-                      "sha256":  "631988e8a7edeb246696c385869127eb2848e7bd3c58c1630569681f82bba56f",
-                      "size":  182
+                      "sha256":  "e84c1234cba6864982a8cf33bc51acce6d2b93f2a0662c692028013b9d121fbf",
+                      "size":  206
                   },
                   {
                       "path":  "data/styles/10-effect.otui",
-                      "sha256":  "6368eb2929c45c1bb9a5250effcb6f80af070e3edda0742ba7e479b7010310b3",
-                      "size":  32
+                      "sha256":  "8abb01575fc4eca2ba3f40c976d394be838184bd7e511d838dfd1988a6652b21",
+                      "size":  56
                   },
                   {
                       "path":  "data/styles/10-html.otui",
-                      "sha256":  "0a55eb2b415991caf0f69ed9047cb1122ae0bb16dc93c20ef44398804410485f",
-                      "size":  199
+                      "sha256":  "681f2ea4e5688e4aa3e35e2528746672a8bc05548d9326f01b8c54164fc8e4a1",
+                      "size":  223
                   },
                   {
                       "path":  "data/styles/10-items.otui",
-                      "sha256":  "75ff95306098788129750067faa51778d2a0fcdab97514ecf60862f32966e06a",
-                      "size":  868
+                      "sha256":  "6cd945ab23e548fb82498cf84abd852f75871aebbc32e0b44cd1f8d0452aa30c",
+                      "size":  892
                   },
                   {
                       "path":  "data/styles/10-labels.otui",
-                      "sha256":  "35ca1a391bef3a53ef9b97cef28cd4cbc3e0230dae4ebcaa02d631e16ce28fa8",
-                      "size":  383
+                      "sha256":  "9e6edb0d51a7d4cb7fe91cc56d312857fe51dbba75d81784c182ca2bec79a476",
+                      "size":  407
                   },
                   {
                       "path":  "data/styles/10-listboxes.otui",
-                      "sha256":  "a09e44e604940949ed304a141445a5e084e045736916d4448a1b6716637c37a7",
-                      "size":  379
+                      "sha256":  "eea239a439aeba8f1748c25d2132e707b17bf9ad63f984fb061419de5455f3bb",
+                      "size":  403
                   },
                   {
                       "path":  "data/styles/10-missile.otui",
-                      "sha256":  "dde15893a5f37c80e038c5a69726560ca6ff7626b9798de25ac942e77c844d9b",
-                      "size":  34
+                      "sha256":  "7c45e6b2e613bf202a9df60177dfc34b0accfbba72b48817d1b95a5f1cfd62f8",
+                      "size":  58
                   },
                   {
                       "path":  "data/styles/10-panels.otui",
-                      "sha256":  "728456804b3c83003b606684650950597c448f7eac55ed45a003f143871e457e",
-                      "size":  2596
+                      "sha256":  "3eb0989cca7d26c214b3f0b4aa90c9ac6c33be03d5b6fb0820e4445db146c7f5",
+                      "size":  2620
                   },
                   {
                       "path":  "data/styles/10-progressbars.otui",
-                      "sha256":  "a284ea1cb2ce1103bdeeef3d3145f843cc4d086f2a4952700d9a69bfba62a344",
-                      "size":  1190
+                      "sha256":  "5812ddbfecb7a60e9afb6d5e5c0ed673ee0ffd68820f186a9e08ed22243fceda",
+                      "size":  1214
                   },
                   {
                       "path":  "data/styles/10-scrollbars.otui",
-                      "sha256":  "ba8c34310977c5fe0066f89efd89c7757e4a092d26a7d6bcc75c12d33590c9bf",
-                      "size":  1946
+                      "sha256":  "dc120416e7b2ed6e5df3ab52d7a5e162e6fb87a5e37998699a48c672b0cc7f1d",
+                      "size":  1970
                   },
                   {
                       "path":  "data/styles/10-separators.otui",
-                      "sha256":  "7817f600c65e8948027f6e9aa386cbc2a9b96babfaf424af4cc77532aa884aa2",
-                      "size":  303
+                      "sha256":  "fd6f0d351a377107949fd4447083850145414b792a3aed068d31a2ec3dc6bd44",
+                      "size":  327
                   },
                   {
                       "path":  "data/styles/10-splitters.otui",
-                      "sha256":  "04acfd40218b7265e44e24bd1540a09f2e9d01f6ccf4f5867cf8fb31130e5b75",
-                      "size":  150
+                      "sha256":  "c3dff3ab95c900f622c4411dc33a8d23d1685d86f5beff295f8071847b4aeb16",
+                      "size":  174
                   },
                   {
                       "path":  "data/styles/10-textedits.otui",
-                      "sha256":  "8112ad8e646dda156b57c19f9054852800d18ded8e93e0354a5b4619a5d94ad6",
-                      "size":  2571
+                      "sha256":  "41f288608eba2cc9cf1fcb39dda4d1460daf216f0e36b4b44d372b476446c360",
+                      "size":  2595
                   },
                   {
                       "path":  "data/styles/10-windows.otui",
-                      "sha256":  "fc87389fe22627947f54f3fc31dbd8f6f6aa339bf8dda1dead56daa9e315f19b",
-                      "size":  5497
+                      "sha256":  "e5c3a7dc9aa658274831d550188df6d4249c4f213eef65ea51de04e356fc998f",
+                      "size":  5521
                   },
                   {
                       "path":  "data/styles/20-imageview.otui",
-                      "sha256":  "0a34f139f478067a176af64c41b24b490aa636c7408505d067cfa36625172233",
-                      "size":  132
+                      "sha256":  "2090a5ac605f365883c403d8934bd89fb2bdd9b2b3b2a889b4a54e00bb7435a5",
+                      "size":  156
                   },
                   {
                       "path":  "data/styles/20-popupmenus.otui",
-                      "sha256":  "2179ab86936c9efa398b08bd2b551f6244834bff681124853bd4f1a595f72320",
-                      "size":  2526
+                      "sha256":  "6745ce374f1988aa45930c71826b2be1dc4e2775da605942b7ef6873143a3025",
+                      "size":  2550
                   },
                   {
                       "path":  "data/styles/20-smallscrollbar.otui",
-                      "sha256":  "456b46b03b408272634d2762a97a1bed96a0748e1f5e58bc28e35019d1d2b77a",
-                      "size":  1283
-                  },
-                  {
-                      "path":  "data/styles/20-spinboxes.otui",
-                      "sha256":  "f7b89f4db5d31a9309a0fabdaf425b2f894e0056d18c40ae404aa7e6e9d4bcb1",
-                      "size":  691
-                  },
-                  {
-                      "path":  "data/styles/20-tabbars.otui",
-                      "sha256":  "ca9570a4e5b3b035f8d7263518d5c8d8f4060426b855a0efb6dadeecd73954a0",
-                      "size":  2446
-                  },
-                  {
-                      "path":  "data/styles/20-tables.otui",
-                      "sha256":  "e90e4493c6aceb554517571a70defb45013259c48f0e2a2f839bb42c43e11954",
-                      "size":  1166
-                  },
-                  {
-                      "path":  "data/styles/20-topmenu.otui",
-                      "sha256":  "f5fbeb40df44e7f52f040218290e186400318a366ef61b97164fa815aa767037",
-                      "size":  4232
-                  },
-                  {
-                      "path":  "data/styles/30-inputboxes.otui",
-                      "sha256":  "16184150353099bc7e8c50cd6a8b25e7ace799f5a31a8bb6dc88620dddf44289",
-                      "size":  657
-                  },
-                  {
-                      "path":  "data/styles/30-messageboxes.otui",
-                      "sha256":  "00c01af99b893e4ad22f8fd5ab7d5c904c89a0b21a4ac85fdf68b14812d4a567",
-                      "size":  330
-                  },
-                  {
-                      "path":  "data/styles/30-miniwindow.otui",
-                      "sha256":  "ac5b507560cacaf4ac6397bd32981ed452c7b4a8d3393641322f384d12f076fd",
-                      "size":  5477
-                  },
-                  {
-                      "path":  "data/styles/30-npctrader.otui",
-                      "sha256":  "61b8c16f5f402a5377f823959e48972cc6fcca0ebb756dd7c396d486cc74fe9c",
-                      "size":  8762
-                  },
-                  {
-                      "path":  "data/styles/40-console.otui",
-                      "sha256":  "21eeac83fb6afa7caf6e90acdd36c1eea7774a8a7d69d0ecb48cca1ea7c6cd38",
-                      "size":  8012
-                  },
-                  {
-                      "path":  "data/styles/40-container.otui",
-                      "sha256":  "c135c3c3046f463cb249a2d15ccdcf8049e99bd8063e05c5ef94ee092661a170",
-                      "size":  2524
-                  },
-                  {
-                      "path":  "data/styles/40-entergame.otui",
-                      "sha256":  "ebbcf83b37a7b7211b0564c506081f23099495ff875513d7614a23c853578e0b",
-                      "size":  172
-                  },
-                  {
-                      "path":  "data/styles/40-gamebuttons.otui",
-                      "sha256":  "01720b0177c6021bb9fd7deb07a44d1b1d38e871b91e9ff6f184b67bd122e850",
-                      "size":  44
-                  },
-                  {
-                      "path":  "data/styles/40-healthinfo.otui",
-                      "sha256":  "9e9a6396fdd4b16892f8e2ac04bdae6cfa2bdee63ca3a435be898a41a278d449",
+                      "sha256":  "8ee43d64623c9f219c39085e63932da62765bd07f253f7a1e050b04587b02e12",
                       "size":  1307
                   },
                   {
+                      "path":  "data/styles/20-spinboxes.otui",
+                      "sha256":  "d37c1e34f173003e15213cd9b3cd11a57a4a1096511bf34b7bf46b521f60d39f",
+                      "size":  715
+                  },
+                  {
+                      "path":  "data/styles/20-tabbars.otui",
+                      "sha256":  "0cb64852443b978bc591112e18eadef42d6e448d7158ce4f2619387fe97205f4",
+                      "size":  2470
+                  },
+                  {
+                      "path":  "data/styles/20-tables.otui",
+                      "sha256":  "3847f71f7e12b4a90eafe676c1eee6a385644fdacd82c9784923abf67f8c51dd",
+                      "size":  1190
+                  },
+                  {
+                      "path":  "data/styles/20-topmenu.otui",
+                      "sha256":  "d9e5fa1cb1ace956febaf44004b0c0e6608f9721ce59b70151d52e321d336ce3",
+                      "size":  4256
+                  },
+                  {
+                      "path":  "data/styles/30-inputboxes.otui",
+                      "sha256":  "90486d00bb8cc6b89c9c9e33edbe175c7821dc4420dee47ceb9c7d2a9264baf4",
+                      "size":  681
+                  },
+                  {
+                      "path":  "data/styles/30-messageboxes.otui",
+                      "sha256":  "c963685401cdfac9f25eb63cf985842f8178aa496ae1fbc1cd2629d669016e04",
+                      "size":  354
+                  },
+                  {
+                      "path":  "data/styles/30-miniwindow.otui",
+                      "sha256":  "fd7335b70bbc4ed3b3b7f012ae615ee918c2f56d38bdcadab317a15e237ca6c3",
+                      "size":  5501
+                  },
+                  {
+                      "path":  "data/styles/30-npctrader.otui",
+                      "sha256":  "bba914c09f9fcd91e6e261dd8f47313dce80869159c34e5fb0f10a2f7a48d9a0",
+                      "size":  8786
+                  },
+                  {
+                      "path":  "data/styles/40-console.otui",
+                      "sha256":  "f09626228ffae7417693ed6f7a522cf87d96288b07167b8936966be7bf82dcee",
+                      "size":  8036
+                  },
+                  {
+                      "path":  "data/styles/40-container.otui",
+                      "sha256":  "80c343aff1b3a7489ce61d534697b1a279207fa7d1ba214ba903e9f19b370e9f",
+                      "size":  2548
+                  },
+                  {
+                      "path":  "data/styles/40-entergame.otui",
+                      "sha256":  "0b6a322d5a6962fa514ffc6fc7bee79cfc92e2497c5224683bf4bb65f010f21d",
+                      "size":  196
+                  },
+                  {
+                      "path":  "data/styles/40-gamebuttons.otui",
+                      "sha256":  "cf975dea6fd1e8dc86264f6f828b7bd5af40174b635ffe1045d1dbdaada1d796",
+                      "size":  68
+                  },
+                  {
+                      "path":  "data/styles/40-healthinfo.otui",
+                      "sha256":  "4a4062a3c38bb484ec3653996145d676677809266b8ec7ad33d51a66c17b3fb3",
+                      "size":  1331
+                  },
+                  {
                       "path":  "data/styles/40-hirelingwindow.otui",
-                      "sha256":  "d569f4846c968eb442b48f603467345c68694f28469a38bc7aac59f6f2bf4520",
-                      "size":  19702
+                      "sha256":  "40a7fe6ecd868bc6941747391f5ac885d90505f018b544b4bb1feafff1a55696",
+                      "size":  19726
                   },
                   {
                       "path":  "data/styles/40-inventory.otui",
-                      "sha256":  "543b425a0d972488d9fbacb8510e5f717738f6f6b95904a4bc73c1ddbf3d9fb1",
-                      "size":  7110
+                      "sha256":  "c638049efeac0dca6a945014bf793c10ea2514e05af8411aee82aa2268450c1d",
+                      "size":  7134
                   },
                   {
                       "path":  "data/styles/40-minimap.otui",
-                      "sha256":  "2ff4ab27ad193c510089b694d239f8d1ace721c252f937e9fa9d832a05860796",
-                      "size":  6268
+                      "sha256":  "84204d6c7d7f988de110c9eac8b85ff3b5e496ac6d6e40b5a0c0ff4719c5c588",
+                      "size":  6292
                   },
                   {
                       "path":  "data/styles/40-outfitwindow.otui",
-                      "sha256":  "d451aa2364caeb27d467eb81264e54c4042898b7a8af91fa59f6348eceb39979",
-                      "size":  29036
+                      "sha256":  "82fa3f547b63037a82e9bea762908283b9bda6337241ba29a4b80878bb4095f5",
+                      "size":  29060
                   },
                   {
                       "path":  "data/styles/40-renownwindow.otui",
-                      "sha256":  "d78f31aeb1d7036cd99d42a32a4244a610a0717d80e9c037f439b06cf460c71e",
-                      "size":  26711
+                      "sha256":  "6f392249b20339ea8f8127836bf57f71adc2336510c78d06d271b0f7c4e03c55",
+                      "size":  26735
                   },
                   {
                       "path":  "data/styles/40-spelllist.otui",
-                      "sha256":  "a4024ff63de08ab8dc95c18b6202b1407bdfde0e0927fa141d58879e9f01ed98",
-                      "size":  6367
+                      "sha256":  "937ed25c9047475e9bb41737b70714a58ebd196e51f71d957b04ec186a2c1815",
+                      "size":  6391
                   },
                   {
                       "path":  "data/styles/40-tilewidget.otui",
-                      "sha256":  "2ad6f9e740196abc56720cdb8c4a7b119f728394eb44dc5f0b174c0805238453",
-                      "size":  41
+                      "sha256":  "3c8e365e2d44264074b34ac95006d71e6531d39616c4bd1f53a06b3fe979ebea",
+                      "size":  65
                   },
                   {
                       "path":  "data/things/1530/appearances-03bf82255ae6dc3b2ca0c5d0a45eae504ac8ee5f585ba66a44b3eef88793842a.dat",
@@ -64625,8 +64625,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "22a364eec707d118f793de575ed97a3ed001d2b844aa61ddf783f0e5cef9a3ee",
-                      "size":  27193
+                      "sha256":  "2c3c2e5c39909dc697465c449fdc39883e1a2e734f27bf4e9f810966103bd79f",
+                      "size":  27399
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -69350,13 +69350,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "e28af016fe740562b33e7654ea4cae63ffb4686c85ac8d7e507490b6b603dbf3",
-                      "size":  37231104
+                      "sha256":  "66c641498afe5568e1412c5fca0b9ce9a584799d903cdd560814c6a94ca07f80",
+                      "size":  37236736
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "bacf30cefd29d2617ef4cbb52b7de48ffe0ff225443cb0a025d3cf97a4c7576e",
-                      "size":  29380608
+                      "sha256":  "e9a77cdec9d1c551adb6125e634a63c5b819e0005d011b160b76507a9db14dd5",
+                      "size":  29385216
                   },
                   {
                       "path":  "resources/banner.png",
@@ -69365,7 +69365,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "50a0ceb3f3f84b88056524a29423035e68d999452426f3eb74417115bc8ecd67",
+                      "sha256":  "4979cce506ab497c94bd055b31d73905f74385183120c9efc29b969f8b6b8928",
                       "size":  8
                   },
                   {
