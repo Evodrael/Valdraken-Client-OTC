@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.65",
-    "generated":  "2026-12-11T00:07:20-03:00",
-    "count":  13875,
+    "version":  "15.30.66",
+    "generated":  "2026-12-11T01:34:53-03:00",
+    "count":  13876,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -19209,14 +19209,14 @@
                       "size":  5878161
                   },
                   {
-                      "path":  "data/things/1530/appearances-8d8d4881f200d99d3649ec9d59c67e04daffff6676a354d62d57f39f1965d044.dat",
-                      "sha256":  "8d8d4881f200d99d3649ec9d59c67e04daffff6676a354d62d57f39f1965d044",
-                      "size":  5992145
-                  },
-                  {
                       "path":  "data/things/1530/appearances-95a423c8286436d082d71b9cf6696b6618708937872c51b5be4642776f21ea75.dat",
                       "sha256":  "95a423c8286436d082d71b9cf6696b6618708937872c51b5be4642776f21ea75",
                       "size":  5877643
+                  },
+                  {
+                      "path":  "data/things/1530/appearances-b6f4d4266b09327e66008c2e68af5f334c573c4f1f48c4a9fc9fe10f857e0b66.dat",
+                      "sha256":  "b6f4d4266b09327e66008c2e68af5f334c573c4f1f48c4a9fc9fe10f857e0b66",
+                      "size":  5993918
                   },
                   {
                       "path":  "data/things/1530/appearances-c372dd52165d68e0d8b6ac29c51256d3a77a03afcb2f9d964fb415e7158d2006.dat",
@@ -19250,8 +19250,8 @@
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "1285612fd1cad0b22159112c619e955e05946830ec918d5439dd5c077dcba3e7",
-                      "size":  1527769
+                      "sha256":  "fbde9a7e6b096c2e1df86f656d36c7f67503ac9b3fc3cf7189d19e931fffb264",
+                      "size":  1527989
                   },
                   {
                       "path":  "data/things/1530/map-9659e863947ccbb026784b5f617c21ed97ab2e1493f7333c74f222f7c115b14c.dat",
@@ -26052,6 +26052,11 @@
                       "path":  "data/things/1530/sprites-0e7d3b86b2e020c625f8c132230ce0153e07ac814f62a58970b331d0517c967e.bmp.lzma",
                       "sha256":  "63fdea7d40348045187acdd2666684d68d6f915b72a0561e91bd67d107dca81e",
                       "size":  18909
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-0e8ab9f6eea741270975a6eb2bb777a813a75fa00df9015edfed3b24d2dcb8fe.bmp.lzma",
+                      "sha256":  "faedfc1801fd40c02d64a857d10a5d783d509c8784da6bd209bb1c7346dfd7bd",
+                      "size":  2464
                   },
                   {
                       "path":  "data/things/1530/sprites-0e91a234fc7ee19c9d896b30288e7ebb20948d68b39aee3402378acc18810368.bmp.lzma",
@@ -66310,8 +66315,8 @@
                   },
                   {
                       "path":  "mods/game_imbue/imbue.lua",
-                      "sha256":  "04f8852b61d61539e2a130562f609902ee53629384908ba1525697267d6ace01",
-                      "size":  7969
+                      "sha256":  "f101db4108ebb9bda4c7bda5b35160480d29e6bf9b8934900ad8a412baa1ed4d",
+                      "size":  9722
                   },
                   {
                       "path":  "mods/game_imbue/imbue.otmod",
@@ -66320,8 +66325,8 @@
                   },
                   {
                       "path":  "mods/game_imbue/imbue.otui",
-                      "sha256":  "c3c5247f35411450a3c94e3f120340ec39c7aff49cad20bccfcb187423cc6ef3",
-                      "size":  8085
+                      "sha256":  "1cbe0712eeb7726061755ff70a402c066b2119684a394d469e45eafd74abaad7",
+                      "size":  8751
                   },
                   {
                       "path":  "mods/game_inspect/inspect.lua",
@@ -69365,7 +69370,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "4b039528a00cd5695bcf27424b82ca288a92cba8e25918082a6352b66ff2f0a7",
+                      "sha256":  "081431a8bbed31c1fba08f2137088d752986ab709fe40cbb5fa5f3d2b8d3f439",
                       "size":  8
                   },
                   {
