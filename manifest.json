@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.71",
-    "generated":  "2026-12-12T17:23:34-03:00",
-    "count":  13885,
+    "version":  "15.30.72",
+    "generated":  "2026-12-12T19:47:16-03:00",
+    "count":  13898,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64640,8 +64640,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "367a5e464b870de4e1aa86c78165e8147b98dcc0c1784387d63746a341edb453",
-                      "size":  39644
+                      "sha256":  "97c3850cd8986f1e85eba2e4f6d4e9f6a27c113613b32739b37532aa51d04f96",
+                      "size":  47716
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -64650,8 +64650,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.otui",
-                      "sha256":  "dc62a59f9ed95fa0d5385442c5014df5a9c69e47fd7f87957cc5bb4117897a56",
-                      "size":  18510
+                      "sha256":  "30b6099382628c21e236022f6438c229815e3a264ea961ea31d9c6ced8ef4dc2",
+                      "size":  23024
                   },
                   {
                       "path":  "mods/game_central/images/botoes/agenda.png",
@@ -64817,6 +64817,71 @@
                       "path":  "mods/game_central/images/estrela-on.png",
                       "sha256":  "20ac96eac661750068946303e1a5389fa493d93e52b5ad5846e6cde5bda57d13",
                       "size":  197
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/ajuda.png",
+                      "sha256":  "4ff2f0ff724871e383aa35ae2a388d2c7f499947287b6111e18f562c59e22544",
+                      "size":  12221
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/cacada.png",
+                      "sha256":  "68426c4391189fbe351a1c10629d0e2f02f6fc1433fc66f8fc10b70a60e4c552",
+                      "size":  11528
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/cofre.png",
+                      "sha256":  "631f0b5208eb93e85bd0974e07e4c1625597b47797ea70f7f3932f6c4ccf05a9",
+                      "size":  12006
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/desconto.png",
+                      "sha256":  "2192ba63efc8b8cc8ede8fac3ea14b15a48c1fa692744ebd4ac0a3e0d1e24558",
+                      "size":  12198
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/doar.png",
+                      "sha256":  "46cb4d9b360be7b287f7e1d58d69c2ab8d62096153d3796a7d806a5c46cd94eb",
+                      "size":  12006
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/dominio.png",
+                      "sha256":  "19641e677ed6c0a53d1fb3af1df9460a9bec75968ab2fed6c2e9357e869f79da",
+                      "size":  12253
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/estandarte.png",
+                      "sha256":  "0f7fa77ce50a7c1fd07815f7b5e77974adb8fb4705723a3add192f6847fb4c9a",
+                      "size":  11801
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/faccao.png",
+                      "sha256":  "a8c185b2af387ad2241fdcd5bb771c6351257f6928c155faed23ab2a0c4064c3",
+                      "size":  12305
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/gloria.png",
+                      "sha256":  "470a34692f4e33793f5e4951f41d7864895f30e7da71e1bfac3a38f958f9eb1c",
+                      "size":  11895
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/selo.png",
+                      "sha256":  "b2188ffb155d4449c69acfc8cc0934459379685510a224cede6f40bf66d12cbe",
+                      "size":  12100
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/titulo.png",
+                      "sha256":  "7067aa54aeecc073019a09651656aee1549046bb990e26e536ef0bacd4c1c840",
+                      "size":  11720
+                  },
+                  {
+                      "path":  "mods/game_central/images/guild/tributo.png",
+                      "sha256":  "3a711e7e1bc4c989ee8b479176231deee64c289b59a79bf03613b561e0f6c649",
+                      "size":  12040
+                  },
+                  {
+                      "path":  "mods/game_central/images/ofertas_selo.png",
+                      "sha256":  "631f0b5208eb93e85bd0974e07e4c1625597b47797ea70f7f3932f6c4ccf05a9",
+                      "size":  12006
                   },
                   {
                       "path":  "mods/game_central/images/valor.png",
@@ -69415,7 +69480,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "dfad081db240f734bfe04051b7b726bf40b0404ac4752b1ca31d14e55fccd747",
+                      "sha256":  "057cc7ebd8a91e7893daff83ee4f85af1d595daa5a9c7c9fcea605d753768dcf",
                       "size":  8
                   },
                   {
