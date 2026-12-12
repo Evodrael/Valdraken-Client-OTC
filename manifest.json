@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.72",
-    "generated":  "2026-12-12T19:47:16-03:00",
-    "count":  13898,
+    "version":  "15.30.73",
+    "generated":  "2026-12-12T20:37:09-03:00",
+    "count":  13899,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -19159,6 +19159,11 @@
                       "size":  5878216
                   },
                   {
+                      "path":  "data/things/1530/appearances-0b32b825a4d1c5623697eaa6264ea7daed4743411aad35e79765816ca21a4cee.dat",
+                      "sha256":  "0b32b825a4d1c5623697eaa6264ea7daed4743411aad35e79765816ca21a4cee",
+                      "size":  5994424
+                  },
+                  {
                       "path":  "data/things/1530/appearances-0e0719109c40cf606e5cb229a189c2635c793ebda6189216b6efa3ac8b1432a4.dat",
                       "sha256":  "0e0719109c40cf606e5cb229a189c2635c793ebda6189216b6efa3ac8b1432a4",
                       "size":  5856694
@@ -19202,11 +19207,6 @@
                       "path":  "data/things/1530/appearances-6a17f38607d9a2c589e07469c9a03e7c6b2d23622efc2ed36883b529916e2ad9.dat",
                       "sha256":  "6a17f38607d9a2c589e07469c9a03e7c6b2d23622efc2ed36883b529916e2ad9",
                       "size":  5862801
-                  },
-                  {
-                      "path":  "data/things/1530/appearances-71cd57dd93c6fc9de3ecdb187ce37cfe1ff7ae91c1b03fe34f3ef7eba2603c1f.dat",
-                      "sha256":  "71cd57dd93c6fc9de3ecdb187ce37cfe1ff7ae91c1b03fe34f3ef7eba2603c1f",
-                      "size":  5994036
                   },
                   {
                       "path":  "data/things/1530/appearances-7c8ff36790e10d4c863d9a413f7ac75798fce204878f032c8954b3408d2ee6bc.dat",
@@ -19255,8 +19255,8 @@
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "adceb977a75b516359b22040d496eff67652953b7ef10688d0fda74a97f97e4f",
-                      "size":  1528209
+                      "sha256":  "c7934da7623175339814680033309f99a7fbc67ee8936416d6eb9042eddd410d",
+                      "size":  1528429
                   },
                   {
                       "path":  "data/things/1530/map-9659e863947ccbb026784b5f617c21ed97ab2e1493f7333c74f222f7c115b14c.dat",
@@ -38007,6 +38007,11 @@
                       "path":  "data/things/1530/sprites-5e05922df26db17e9912f7f2bfc351f72b68cb09877a80b300b5769194022d8a.bmp.lzma",
                       "sha256":  "72b51ab1f78e7118038ec83f7c58adc5630712780c7baf884848858907068587",
                       "size":  12996
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-5e3b73ea5b1c9cee8b0838600afe4065349a638db9fa7c3b0e8a102268bd1633.bmp.lzma",
+                      "sha256":  "2db9ec5064a1d35ef4efabd4f42c1e1d285ac2d689b131ab3fa3648caba54123",
+                      "size":  2854
                   },
                   {
                       "path":  "data/things/1530/sprites-5e3b7e008de5327df45165977cc4fd1e64fd39d55efa4735daacc6930f54ae80.bmp.lzma",
@@ -63890,8 +63895,8 @@
                   },
                   {
                       "path":  "init.lua",
-                      "sha256":  "9b9cd90fe2af7e4ed6043437101d1cd0e956d98a50364314ba493a8f00bd2612",
-                      "size":  8326
+                      "sha256":  "4dd697271a402490748f93d5bea2f28a37532c2ee5af68599b80534f1d8d855a",
+                      "size":  8503
                   },
                   {
                       "path":  "libEGL.dll",
@@ -69480,7 +69485,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "057cc7ebd8a91e7893daff83ee4f85af1d595daa5a9c7c9fcea605d753768dcf",
+                      "sha256":  "23a6a945a0d8ed11030d353af34ae4401bfbfa3fe89d342d6672f541da150533",
                       "size":  8
                   },
                   {
