@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.68",
-    "generated":  "2026-12-11T17:39:39-03:00",
+    "version":  "15.30.69",
+    "generated":  "2026-12-12T02:06:56-03:00",
     "count":  13884,
     "files":  [
                   {
@@ -64635,8 +64635,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "f0f019fd6786c25a4a65559c7e207f37ac0a4de39eda2c2aed0b773f0d953ff3",
-                      "size":  37300
+                      "sha256":  "5ff154c733403d1377d212b9b8eaf948bf6a927b3ec410e16440469727e12afe",
+                      "size":  37205
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -69410,7 +69410,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "c2627c3c5df810351d1737becd3a3776fc67b6cce41c3a2c0aae71cc414f06e3",
+                      "sha256":  "a6259b11d955c48548a21db65d32bd13962384ab1e351fb9e7419f8885337662",
                       "size":  8
                   },
                   {
