@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.70",
-    "generated":  "2026-12-12T14:20:09-03:00",
+    "version":  "15.30.71",
+    "generated":  "2026-12-12T17:23:34-03:00",
     "count":  13885,
     "files":  [
                   {
@@ -64405,8 +64405,8 @@
                   },
                   {
                       "path":  "mods/game_bonusativo/bonusativo.lua",
-                      "sha256":  "77e8d82e06f9bd84cd97bcb772ad527d3f6bd82f40d298f9da282ee5d9c36720",
-                      "size":  11802
+                      "sha256":  "ba454e685d6e8e498a66dc63ebec913a342a9c36d170f03b6bdad93545f241ab",
+                      "size":  12034
                   },
                   {
                       "path":  "mods/game_bonusativo/bonusativo.otmod",
@@ -64415,8 +64415,8 @@
                   },
                   {
                       "path":  "mods/game_bonusativo/bonusativo.otui",
-                      "sha256":  "426a1a5eb22a5c0ff5eee6ee3788de53c4fed4f8de0168318b609eccacf2e8b4",
-                      "size":  4807
+                      "sha256":  "7e28112cdfa0294b6e21b8d7c07da6adba3183d73208e634ce5998cd48af34d9",
+                      "size":  4674
                   },
                   {
                       "path":  "mods/game_bossbar/bossbar.lua",
@@ -69415,7 +69415,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "ea9e63183e7f278d3dabe824cf401762895d2d4758e19e3c35b4193f1e046366",
+                      "sha256":  "dfad081db240f734bfe04051b7b726bf40b0404ac4752b1ca31d14e55fccd747",
                       "size":  8
                   },
                   {
