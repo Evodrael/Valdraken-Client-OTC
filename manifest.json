@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.69",
-    "generated":  "2026-12-12T02:06:56-03:00",
-    "count":  13884,
+    "version":  "15.30.70",
+    "generated":  "2026-12-12T14:20:09-03:00",
+    "count":  13885,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -10762,6 +10762,11 @@
                       "path":  "data/images/game/tutorial/backdrop_crestr.png",
                       "sha256":  "591b080ff17eb1320dbc63b6c2f60d14dae9566fbbc0d1d1eb9fa84534b617d7",
                       "size":  8249
+                  },
+                  {
+                      "path":  "data/images/game/tutorial/backdrop_crestv.png",
+                      "sha256":  "45e2b499b511ee0d389d69e90ac547fee5dc7cdf2ecb0c9bfd60186d0e07520a",
+                      "size":  4179
                   },
                   {
                       "path":  "data/images/game/tutorial/backdrop_druid.png",
@@ -64340,8 +64345,8 @@
                   },
                   {
                       "path":  "mods/game_battlepass/battlepass.lua",
-                      "sha256":  "dc62429d3d598ccaa618e4f844b2395537e138bd6105effce3bbe8fc81b73417",
-                      "size":  40876
+                      "sha256":  "b793b26e2ea4566f3f4bc2fbf034c943ee96bfbff20b64256a9642c005a4dab3",
+                      "size":  41081
                   },
                   {
                       "path":  "mods/game_battlepass/battlepass.otmod",
@@ -64350,8 +64355,8 @@
                   },
                   {
                       "path":  "mods/game_battlepass/battlepass.otui",
-                      "sha256":  "69c9976e6c17788fa3cef9805c55e3abc54d0a6e20043e7dc800ea89ff4db182",
-                      "size":  31371
+                      "sha256":  "4d0d796fd4ee587cb581a1502b660a5b566d1e98591671fa52c739f7767f4d32",
+                      "size":  31803
                   },
                   {
                       "path":  "mods/game_battlepass/classes/rewards.lua",
@@ -64400,8 +64405,8 @@
                   },
                   {
                       "path":  "mods/game_bonusativo/bonusativo.lua",
-                      "sha256":  "2e1e01edbea2f0c13fb5c45b02ad3ea49e03480b18ed24967d1b61006e3615ec",
-                      "size":  10648
+                      "sha256":  "77e8d82e06f9bd84cd97bcb772ad527d3f6bd82f40d298f9da282ee5d9c36720",
+                      "size":  11802
                   },
                   {
                       "path":  "mods/game_bonusativo/bonusativo.otmod",
@@ -64410,8 +64415,8 @@
                   },
                   {
                       "path":  "mods/game_bonusativo/bonusativo.otui",
-                      "sha256":  "84c6f64113f7f6287cbbc97ddcb9ceb8b318d117eba8898eac9f71100210869a",
-                      "size":  4520
+                      "sha256":  "426a1a5eb22a5c0ff5eee6ee3788de53c4fed4f8de0168318b609eccacf2e8b4",
+                      "size":  4807
                   },
                   {
                       "path":  "mods/game_bossbar/bossbar.lua",
@@ -64635,8 +64640,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "5ff154c733403d1377d212b9b8eaf948bf6a927b3ec410e16440469727e12afe",
-                      "size":  37205
+                      "sha256":  "367a5e464b870de4e1aa86c78165e8147b98dcc0c1784387d63746a341edb453",
+                      "size":  39644
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -66735,8 +66740,8 @@
                   },
                   {
                       "path":  "mods/game_raids/raids.lua",
-                      "sha256":  "eb9e2dac3a0bf2a8c7364a2361778391d141634e3c68c79e47a578e4ba048bd3",
-                      "size":  11104
+                      "sha256":  "78427844012192ca8b621436d2e2c3a0ffe7a3001e1936332f68141979931d6d",
+                      "size":  12413
                   },
                   {
                       "path":  "mods/game_raids/raids.otmod",
@@ -67365,8 +67370,8 @@
                   },
                   {
                       "path":  "modules/client_entergame/characterlist.lua",
-                      "sha256":  "8ea5cd951b4debef7e904dfc5e999b45580ce1b8d8ddf266ad57e7263bd38db1",
-                      "size":  34630
+                      "sha256":  "928500169656e961a7d82062acd57ac8b9f8b3cb7db897e981343ea283a81ab8",
+                      "size":  35416
                   },
                   {
                       "path":  "modules/client_entergame/characterlist.otui",
@@ -68235,8 +68240,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/minibot.lua",
-                      "sha256":  "55c34fb20d5460414cfbb7b0888fd5eaf558803a1e1dd36b358d9f82fd3efc1c",
-                      "size":  128038
+                      "sha256":  "dfd8091cb9a04dcc41a748576f4c16f50dafd28cc8c7676a463c19c65f2ec3e5",
+                      "size":  128975
                   },
                   {
                       "path":  "modules/game_minibot/minibot.otmod",
@@ -68420,13 +68425,13 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_general.lua",
-                      "sha256":  "c0fbe54a70ce7ad06f9c9cec476893f811c8359642a63c554b1bb2c4c07fea98",
-                      "size":  50944
+                      "sha256":  "79d08078c6257c80dbc73f8b08beb125a24d00356c3cc5db64eccf4a3960c97a",
+                      "size":  50262
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_general.otui",
-                      "sha256":  "e278095317e1180c86f65faac4e345af6e7b43ffaac29ce6ed3e9d5aa53c14b6",
-                      "size":  18873
+                      "sha256":  "1a0ec86e0b3096c669a61dbf3120a4c703a66df0c3698ac698680714f6e16495",
+                      "size":  18796
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_manashield.lua",
@@ -68440,13 +68445,13 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/zerobot_scripts.lua",
-                      "sha256":  "cf6adeae665ae3af06239b405741b94dd5ac53814574c14367ea5e431128f2de",
-                      "size":  11393
+                      "sha256":  "4315299b5551d528b06bfdfb9b7f7bed1bf1d8e499ae2ba645e13f1232d066fb",
+                      "size":  12955
                   },
                   {
                       "path":  "modules/game_minibot/pages/zerobot_scripts.otui",
-                      "sha256":  "370c0efc3e1161e31681d7e4c63bd9ff6645d2d90b006f3be6a7a07abf207151",
-                      "size":  5546
+                      "sha256":  "0d2ca7b052e940ff689f1c74e338c96a4463ed9f373448f6553141ac1dd022e4",
+                      "size":  5936
                   },
                   {
                       "path":  "modules/game_minibot/select.otui",
@@ -69410,7 +69415,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "a6259b11d955c48548a21db65d32bd13962384ab1e351fb9e7419f8885337662",
+                      "sha256":  "ea9e63183e7f278d3dabe824cf401762895d2d4758e19e3c35b4193f1e046366",
                       "size":  8
                   },
                   {
