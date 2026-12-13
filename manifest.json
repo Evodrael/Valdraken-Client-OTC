@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.75",
-    "generated":  "2026-12-13T14:38:29-03:00",
+    "version":  "15.30.76",
+    "generated":  "2026-12-13T15:05:31-03:00",
     "count":  13899,
     "files":  [
                   {
@@ -68495,8 +68495,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_general.lua",
-                      "sha256":  "79d08078c6257c80dbc73f8b08beb125a24d00356c3cc5db64eccf4a3960c97a",
-                      "size":  50262
+                      "sha256":  "357cc98bd755949fbcee59a148c97afee428f86c92ed3f48af60171685865855",
+                      "size":  50723
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_general.otui",
@@ -69485,7 +69485,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "1a45a43a631398f8651adc23d3dd84c2cab7d837edf616158923454103f6f953",
+                      "sha256":  "14116af6cac75c15e1e7c980673d9ec342c2817b05968319c552cce885ce69f9",
                       "size":  8
                   },
                   {
