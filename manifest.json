@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.74",
-    "generated":  "2026-12-13T13:00:49-03:00",
+    "version":  "15.30.75",
+    "generated":  "2026-12-13T14:38:29-03:00",
     "count":  13899,
     "files":  [
                   {
@@ -64185,8 +64185,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/classes/BossCooldown.lua",
-                      "sha256":  "2a8355e090a47a9ffc076cdd00cb911f0ed80a542491e02f156e0cd22233a38e",
-                      "size":  8434
+                      "sha256":  "140c5ab58f73edf57f456d3bc2bd3a35277213e40fb5987e34231d0b08f8f593",
+                      "size":  8968
                   },
                   {
                       "path":  "mods/game_analyser/classes/Controller.lua",
@@ -64240,8 +64240,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/styles/boss.otui",
-                      "sha256":  "611e39a953a77594c8b234ab4685f7ccad452a7aeda0af4a89e68c3a54148bae",
-                      "size":  3077
+                      "sha256":  "1304b5cbd8298c9045e1d81daec08a3d53f65bc0514beb2e898ac9faa110b1e9",
+                      "size":  3081
                   },
                   {
                       "path":  "mods/game_analyser/styles/dpshpsTarget.otui",
@@ -64645,8 +64645,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "97c3850cd8986f1e85eba2e4f6d4e9f6a27c113613b32739b37532aa51d04f96",
-                      "size":  47716
+                      "sha256":  "5988eb68b9e58605d8f8bd5b57f6dc32252c6b15caf37c86f41f5dd90ea40977",
+                      "size":  48210
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -67275,8 +67275,8 @@
                   },
                   {
                       "path":  "mods/game_trackers/classes/bestiary_tracker.lua",
-                      "sha256":  "5023fe9eddbd36698ebf07fa7465359866c0904da11758bea30cb9449142f6e1",
-                      "size":  14105
+                      "sha256":  "ae013131eeb8201df69422ebb7b1096ecc4d0b4709243ced273e49998c2f2255",
+                      "size":  14947
                   },
                   {
                       "path":  "mods/game_trackers/classes/boss_tracker.lua",
@@ -68900,8 +68900,8 @@
                   },
                   {
                       "path":  "modules/game_prey/prey.lua",
-                      "sha256":  "f92d7869898d8708a19cfdb59fdabb207cc4e45e0e1a327f49565a84d839195e",
-                      "size":  53772
+                      "sha256":  "451efa779b7570fbb601477a2beaf67c487e4b2d51bf39bdf66ff44dc68f8e88",
+                      "size":  54312
                   },
                   {
                       "path":  "modules/game_prey/prey.otmod",
@@ -68910,8 +68910,8 @@
                   },
                   {
                       "path":  "modules/game_prey/prey.otui",
-                      "sha256":  "aa885d06c1edb5ca7d66ed608d9e5783ac4ebf6fa8a4cb61652fe9cd49a90993",
-                      "size":  33495
+                      "sha256":  "b1d1249d2fe95dbde94a2dae7f9ee54181d277a6641314b14449d833bfc6f209",
+                      "size":  33499
                   },
                   {
                       "path":  "modules/game_protocol/protocol.lua",
@@ -69485,7 +69485,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "47c56682eaae7f49620b553ad09ac176aeb3a03c6209a7cc1ae5a27ba7e9181d",
+                      "sha256":  "1a45a43a631398f8651adc23d3dd84c2cab7d837edf616158923454103f6f953",
                       "size":  8
                   },
                   {
