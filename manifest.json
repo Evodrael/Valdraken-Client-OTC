@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.76",
-    "generated":  "2026-12-13T15:05:31-03:00",
+    "version":  "15.30.77",
+    "generated":  "2026-12-13T23:51:11-03:00",
     "count":  13899,
     "files":  [
                   {
@@ -64645,8 +64645,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "5988eb68b9e58605d8f8bd5b57f6dc32252c6b15caf37c86f41f5dd90ea40977",
-                      "size":  48210
+                      "sha256":  "5e9b9853e535f2ea6ee7589b6754051eb8108b929c7a20fa5e7aad3bc52a9778",
+                      "size":  49175
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -64655,8 +64655,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.otui",
-                      "sha256":  "30b6099382628c21e236022f6438c229815e3a264ea961ea31d9c6ced8ef4dc2",
-                      "size":  23024
+                      "sha256":  "af319d8e1117f2b83275729e905b3a788637f417ddbf9b90187dd40de40917f9",
+                      "size":  24104
                   },
                   {
                       "path":  "mods/game_central/images/botoes/agenda.png",
@@ -69485,7 +69485,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "14116af6cac75c15e1e7c980673d9ec342c2817b05968319c552cce885ce69f9",
+                      "sha256":  "010786d2f619311a58489dd1ad5fa09d48373d2df1c5acd6fc83c93972464c38",
                       "size":  8
                   },
                   {
