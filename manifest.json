@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.81",
-    "generated":  "2026-12-14T21:30:02-03:00",
+    "version":  "15.30.82",
+    "generated":  "2026-12-14T22:59:57-03:00",
     "count":  13906,
     "files":  [
                   {
@@ -67350,8 +67350,8 @@
                   },
                   {
                       "path":  "mods/game_voz/voz.lua",
-                      "sha256":  "14477a31804dadf4c2fa854d0496bcf960dbb4d4f470759604c100a104ecf878",
-                      "size":  13614
+                      "sha256":  "15a295603b1e5c68e7ca4f4d25e22c95c5b063e15cf5f1ce2fc9becadaf3c0be",
+                      "size":  14217
                   },
                   {
                       "path":  "mods/game_voz/voz.otmod",
@@ -67360,8 +67360,8 @@
                   },
                   {
                       "path":  "mods/game_voz/voz.otui",
-                      "sha256":  "e6087c49327a2817d41c115869e3b1f97b784e7daf5756334506fca9fa218465",
-                      "size":  2924
+                      "sha256":  "1aee885515365359b4ea65c35e2dfa7b319c6b13ba3ac9d0eb1cee383a731bbf",
+                      "size":  3049
                   },
                   {
                       "path":  "mods/game_wheel/classes/bonus.lua",
@@ -69505,13 +69505,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "19748bd4af9acd037f3ebd23f89e2ab59da7d00acc47b96477a742384e99ed9c",
-                      "size":  40408576
+                      "sha256":  "4d5891ee1a348e31701a7e41394b897d30bee9934d51eee2a1e030de0c5eae69",
+                      "size":  41287680
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "5793cc19bf89b21f75d5688be36dd7cff8fa9517f4163c72e40c88592d6610e9",
-                      "size":  32595968
+                      "sha256":  "a2a7a75cfe185d2e37f48dc9de9f33dcb5c211d5e3ff76e9de6adc4182001de3",
+                      "size":  33476608
                   },
                   {
                       "path":  "resources/banner.png",
@@ -69520,7 +69520,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "bda918391d724ebd0439784fdf7ce0a133498af69f8a3d8ce652f7c87de765a4",
+                      "sha256":  "646a41ce4b0b09446f6855a355018917d56655c1cee425ae05fe692a748fca3c",
                       "size":  8
                   },
                   {
