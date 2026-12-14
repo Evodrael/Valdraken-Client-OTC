@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.80",
-    "generated":  "2026-12-14T13:50:25-03:00",
-    "count":  13901,
+    "version":  "15.30.81",
+    "generated":  "2026-12-14T21:30:02-03:00",
+    "count":  13906,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -11319,6 +11319,11 @@
                       "size":  406
                   },
                   {
+                      "path":  "data/images/icons/icon-voz-widget.png",
+                      "sha256":  "201f5ad49ecc895b4c4fbb50d09c1e0efe085d6f828ea5a7b433107d1926ee25",
+                      "size":  197
+                  },
+                  {
                       "path":  "data/images/icons/icon-wasteanalyser-widget.png",
                       "sha256":  "148333d680138ab24c7127adef4195329a051db0e3bb52b9dca42f1580bc8927",
                       "size":  273
@@ -11607,6 +11612,11 @@
                       "path":  "data/images/optionstab/voip.png",
                       "sha256":  "df640d52eb81a366b155bbaa32b0fbdc2ab61148f719a31cc19ba98bd3ff569c",
                       "size":  1593
+                  },
+                  {
+                      "path":  "data/images/optionstab/voz.png",
+                      "sha256":  "bca18ecfd7940f23b7e7a2f15264654c0d52f41b5966293f38358ad813bc511d",
+                      "size":  3557
                   },
                   {
                       "path":  "data/images/pending.png",
@@ -12650,8 +12660,8 @@
                   },
                   {
                       "path":  "data/images/topbuttons/button_voip.png",
-                      "sha256":  "9f4af7b3e6bc48dd783e95937945ac4e547201b2db15fbdfdbc598b9a4c7ad8d",
-                      "size":  1090
+                      "sha256":  "bb99be5fb1e62a6c91f2c4c9be9c71be5d202ce35e6663ccbf7efec23353eccb",
+                      "size":  1194
                   },
                   {
                       "path":  "data/images/topbuttons/buttons.png",
@@ -63970,8 +63980,8 @@
                   },
                   {
                       "path":  "mods/client_settings/classes/dataset.lua",
-                      "sha256":  "08a2c08a4a6073f92a54fe26f9e5f2a0a3ea92acbb7c7c5e93f15cee75d54b92",
-                      "size":  79494
+                      "sha256":  "876818167142b9e4ade2c6f6f6b9479e86b1a103c7b54d2ede712f445bb2e755",
+                      "size":  80888
                   },
                   {
                       "path":  "mods/client_settings/classes/GameOptions.lua",
@@ -64100,13 +64110,13 @@
                   },
                   {
                       "path":  "mods/client_settings/options/voip.otui",
-                      "sha256":  "8aa416e36612ffddee3cb1660567f0ea174a7405152bed6aa499fb670465f7ae",
-                      "size":  7028
+                      "sha256":  "1cfc8d429e55b306ce5dbf3a66c15c2d7bf239acc11681c6563cc35a97fba0f6",
+                      "size":  6985
                   },
                   {
                       "path":  "mods/client_settings/settings.lua",
-                      "sha256":  "8481f686a979af17b3a714c345d1ec39d6c6fda0b5ef8331f4e1b1eefb1057af",
-                      "size":  89722
+                      "sha256":  "09bba8dc50bac86ac6ee536af049bacfcb6734b6274fd936b690aef5a02f3a59",
+                      "size":  92965
                   },
                   {
                       "path":  "mods/client_settings/settings.otmod",
@@ -67339,6 +67349,21 @@
                       "size":  3412
                   },
                   {
+                      "path":  "mods/game_voz/voz.lua",
+                      "sha256":  "14477a31804dadf4c2fa854d0496bcf960dbb4d4f470759604c100a104ecf878",
+                      "size":  13614
+                  },
+                  {
+                      "path":  "mods/game_voz/voz.otmod",
+                      "sha256":  "09e555e6c0dd457159e987e770f74f98ce5b0e502b397098b246cc20e5d0b36c",
+                      "size":  343
+                  },
+                  {
+                      "path":  "mods/game_voz/voz.otui",
+                      "sha256":  "e6087c49327a2817d41c115869e3b1f97b784e7daf5756334506fca9fa218465",
+                      "size":  2924
+                  },
+                  {
                       "path":  "mods/game_wheel/classes/bonus.lua",
                       "sha256":  "8dfbb85060c7537b9f22c95d4873b584563cfe9ccbf57c010a17722573e08e1f",
                       "size":  86511
@@ -69025,8 +69050,8 @@
                   },
                   {
                       "path":  "modules/game_sidebuttons/sidebuttons.lua",
-                      "sha256":  "f1c4542676d2fe5836ee6e147ec30fd21be1bd6ad41b9db6724d8b4c70a5b7aa",
-                      "size":  28372
+                      "sha256":  "b1e4477237c28aa31b31917540507c41c8c1d618c70db6ae18a0dae93ddcc0d5",
+                      "size":  28934
                   },
                   {
                       "path":  "modules/game_sidebuttons/sidebuttons.otmod",
@@ -69295,8 +69320,8 @@
                   },
                   {
                       "path":  "modules/gamelib/const.lua",
-                      "sha256":  "bf0a318717b949f31defddd50a95f4ceb3cdbfbd7d45c41b4a8a469b043e8a10",
-                      "size":  26895
+                      "sha256":  "4b6ae5e44356c8072851c8442dd9d90b302327f09981740f092455bea2daa26d",
+                      "size":  26970
                   },
                   {
                       "path":  "modules/gamelib/core/markers.lua",
@@ -69480,13 +69505,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "66c641498afe5568e1412c5fca0b9ce9a584799d903cdd560814c6a94ca07f80",
-                      "size":  37236736
+                      "sha256":  "19748bd4af9acd037f3ebd23f89e2ab59da7d00acc47b96477a742384e99ed9c",
+                      "size":  40408576
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "e9a77cdec9d1c551adb6125e634a63c5b819e0005d011b160b76507a9db14dd5",
-                      "size":  29385216
+                      "sha256":  "5793cc19bf89b21f75d5688be36dd7cff8fa9517f4163c72e40c88592d6610e9",
+                      "size":  32595968
                   },
                   {
                       "path":  "resources/banner.png",
@@ -69495,7 +69520,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "496733f53be5c5aa37ca4ff98e1cb65a37fe298661d8cf30dae87fc7930661e6",
+                      "sha256":  "bda918391d724ebd0439784fdf7ce0a133498af69f8a3d8ce652f7c87de765a4",
                       "size":  8
                   },
                   {
