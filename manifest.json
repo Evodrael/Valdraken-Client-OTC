@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.78",
-    "generated":  "2026-12-14T01:03:41-03:00",
+    "version":  "15.30.79",
+    "generated":  "2026-12-14T13:25:25-03:00",
     "count":  13901,
     "files":  [
                   {
@@ -68310,8 +68310,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/cavebot_instance.lua",
-                      "sha256":  "54172d5446a145538cb48fdf4522a78e6daa3a29012e5ad984a9483db4702969",
-                      "size":  6086
+                      "sha256":  "7d3b95e10fc836b6f8d413846ba94bb6ad64283c843d4d579d612909236388b2",
+                      "size":  6548
                   },
                   {
                       "path":  "modules/game_minibot/GUIA_MINIBOT.md",
@@ -68445,13 +68445,13 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/hunting_recorder.lua",
-                      "sha256":  "1946fa215bad01104c06a8105c46d746abf7698a668587dddd603ee9d1b6529e",
-                      "size":  155512
+                      "sha256":  "dd3598e5ffb8b6e19b04009b3dda5709bf21975f3f73e663e5cd6a0943ae081b",
+                      "size":  157522
                   },
                   {
                       "path":  "modules/game_minibot/pages/hunting_recorder.otui",
-                      "sha256":  "2323eaf2548b6ea2e8b2fa5b99d98895feb9e7a1eb5ada56159a106287c8f169",
-                      "size":  33373
+                      "sha256":  "db622ebf7e6747cab60c8786c6cf540c40d6afbe5c67608d6b827ac8bcc81c4e",
+                      "size":  34225
                   },
                   {
                       "path":  "modules/game_minibot/pages/main_defense.lua",
@@ -69495,7 +69495,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "23e69fe18445e19f8a3ef3b1153c738acd2051e8d6d11feaaf28538e9c1566c5",
+                      "sha256":  "417b645f0e0df35e13eb1ad9ea77998562a6bb4cb91925ecb4bc8485dd656160",
                       "size":  8
                   },
                   {
