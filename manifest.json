@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.77",
-    "generated":  "2026-12-13T23:51:11-03:00",
-    "count":  13899,
+    "version":  "15.30.78",
+    "generated":  "2026-12-14T01:03:41-03:00",
+    "count":  13901,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -2332,6 +2332,16 @@
                       "path":  "data/images/game/analyzer/miscButton.png",
                       "sha256":  "17dbb2c412bcb45de2015d57a60e5f1035289465235ef026657a7420acf6e1fe",
                       "size":  9036
+                  },
+                  {
+                      "path":  "data/images/game/analyzer/mounts/mount_12118.png",
+                      "sha256":  "9d63282e071e50885c5eaa8d7e163d5b9701ea4e8c03842b5d5476bcbfcea646",
+                      "size":  1492
+                  },
+                  {
+                      "path":  "data/images/game/analyzer/mounts/mount_12119.png",
+                      "sha256":  "cdd4cbf9386f7c3b8ce65b02b7f7399a08c3e67ddf68a721bb6e564e0e9018d5",
+                      "size":  1551
                   },
                   {
                       "path":  "data/images/game/analyzer/partyButton.png",
@@ -64205,8 +64215,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/classes/ImpactAnalyser.lua",
-                      "sha256":  "ee2ad7232793b778a98a5947889aac5ff182ec8b2ec13c832a29014d1a09ed49",
-                      "size":  32401
+                      "sha256":  "2ed07093f00dbaed6f7448c1f575492fc31048f5ef680137edbdddc68c8ed909",
+                      "size":  33594
                   },
                   {
                       "path":  "mods/game_analyser/classes/InputAnalyser.lua",
@@ -69485,7 +69495,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "010786d2f619311a58489dd1ad5fa09d48373d2df1c5acd6fc83c93972464c38",
+                      "sha256":  "23e69fe18445e19f8a3ef3b1153c738acd2051e8d6d11feaaf28538e9c1566c5",
                       "size":  8
                   },
                   {
