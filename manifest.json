@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.83",
-    "generated":  "2026-12-15T03:15:40-03:00",
+    "version":  "15.30.84",
+    "generated":  "2026-12-15T14:47:54-03:00",
     "count":  13908,
     "files":  [
                   {
@@ -14495,8 +14495,8 @@
                   },
                   {
                       "path":  "data/json/default-options.json",
-                      "sha256":  "71115db2d4d6245e078ef13b0ed981cc70577a67db19461a4c454eadff8a99e9",
-                      "size":  172857
+                      "sha256":  "c7e1d31ca245e9487f86da81142b49e4acd57ee7c8fd8f2f9c76894e4377c67b",
+                      "size":  181522
                   },
                   {
                       "path":  "data/json/hunting_places.json",
@@ -69530,7 +69530,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "0ed2fb1dac112f5079a53b7abc555a623651701685aad9eeb149ecd033d313f1",
+                      "sha256":  "ff31df7a6a632ba6a6c947af9d3a280ad31f3ddfa554fa06989d86ff444df32b",
                       "size":  8
                   },
                   {
