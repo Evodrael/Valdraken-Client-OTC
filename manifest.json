@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.82",
-    "generated":  "2026-12-14T22:59:57-03:00",
-    "count":  13906,
+    "version":  "15.30.83",
+    "generated":  "2026-12-15T03:15:40-03:00",
+    "count":  13908,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -66814,9 +66814,14 @@
                       "size":  11521
                   },
                   {
+                      "path":  "mods/game_quickloot/importloot.otui",
+                      "sha256":  "ba526c5a3ee431b2c71040289b5d243f0f4acf63a90c1eda00c51e9e150f80f8",
+                      "size":  2051
+                  },
+                  {
                       "path":  "mods/game_quickloot/quickloot.lua",
-                      "sha256":  "a112c1676519f1c59921e1a78ac98ee80e049da2b80feb381467306fce272fa0",
-                      "size":  21370
+                      "sha256":  "7e773461e57d0723b60ed0df951719f2718b77e115f34b369d0b71bfd221726b",
+                      "size":  26929
                   },
                   {
                       "path":  "mods/game_quickloot/quickloot.otmod",
@@ -66825,8 +66830,8 @@
                   },
                   {
                       "path":  "mods/game_quickloot/quickloot.otui",
-                      "sha256":  "559995fc0f4cd78e95d3ce62d200efe504cfc489a4d1fab51a82caaaa158c939",
-                      "size":  9042
+                      "sha256":  "9e12d1298cd19e39bc7efe7ba989b529646262efec4f4c54269b2fa6a07db7fc",
+                      "size":  9925
                   },
                   {
                       "path":  "mods/game_raids/raids.lua",
@@ -67980,8 +67985,8 @@
                   },
                   {
                       "path":  "modules/game_actionbar/actionbar.lua",
-                      "sha256":  "d0673de489afa06ae522b5380c96e1454728a2f5e79a1254a7cca02e98793a82",
-                      "size":  126183
+                      "sha256":  "2c20f218a2caea79ba02e8ebe59956d27b7688ee5890e04063736ff08303dd97",
+                      "size":  126694
                   },
                   {
                       "path":  "modules/game_actionbar/actionbar.otmod",
@@ -68345,8 +68350,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/minibot.lua",
-                      "sha256":  "dfd8091cb9a04dcc41a748576f4c16f50dafd28cc8c7676a463c19c65f2ec3e5",
-                      "size":  128975
+                      "sha256":  "9df8306e34d3523373819bd3d16af529ec7935e510f19e0235a86eeee71e58b7",
+                      "size":  128880
                   },
                   {
                       "path":  "modules/game_minibot/minibot.otmod",
@@ -68370,13 +68375,13 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/combat_attack.lua",
-                      "sha256":  "ec7416f6ae2765473cf757ecfe736da66209f8da61fad86ed78ae8d2987086a0",
-                      "size":  32742
+                      "sha256":  "2a24c71454e88210074dbf87da7e86aa031e448051e27c59ebf843730cd2a7b1",
+                      "size":  32003
                   },
                   {
                       "path":  "modules/game_minibot/pages/combat_attack.otui",
-                      "sha256":  "b68584eff6fd90d5e338a275838f51a23ad869575d4cbc583ec09c8dc75d10ab",
-                      "size":  20188
+                      "sha256":  "7bb755e93cf9ce7e46aad9f1a7e628a5116da1908139ceddcf2c6f42fea0ff89",
+                      "size":  19352
                   },
                   {
                       "path":  "modules/game_minibot/pages/combat_shooter.lua",
@@ -69455,8 +69460,8 @@
                   },
                   {
                       "path":  "modules/npc_dialog/npc_dialog.lua",
-                      "sha256":  "4807f9ddf11503a89c72e2dfa2b6d8ee6906d51e4951f1033094c7584f9776a3",
-                      "size":  25986
+                      "sha256":  "e3219a11fed66423e5009b8cb0794fafd595cbacb1c6163fc39376b53f4b94f0",
+                      "size":  26475
                   },
                   {
                       "path":  "modules/npc_dialog/npc_dialog.otmod",
@@ -69465,8 +69470,8 @@
                   },
                   {
                       "path":  "modules/npc_dialog/npc_dialog.otui",
-                      "sha256":  "50454be5f3d62a33822594d13ebffd1a062db93d3f687667439cb275d6fa833c",
-                      "size":  7438
+                      "sha256":  "627bb949c4fea83c5e4557aa957d265bfb864a97650dc83b667b405ead750b55",
+                      "size":  7922
                   },
                   {
                       "path":  "modules/npc_dialog/static/images/backdrop-npcdialog-podestal.png",
@@ -69477,6 +69482,11 @@
                       "path":  "modules/npc_dialog/static/images/blue-golden-flag-banner.png",
                       "sha256":  "1ed8641e39e75ec44d60eda27fd36d86cc87835294ed147a697d5f1dbfee32a0",
                       "size":  1368
+                  },
+                  {
+                      "path":  "modules/npc_dialog/static/images/icon-deposit.png",
+                      "sha256":  "02c6672b9402090483a81426f19b0f6b4e80744fbfafa66c95dea459ee0eadbd",
+                      "size":  481
                   },
                   {
                       "path":  "modules/npc_dialog/static/images/icon-npcdialog-multiplenpcs.png",
@@ -69505,13 +69515,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "4d5891ee1a348e31701a7e41394b897d30bee9934d51eee2a1e030de0c5eae69",
-                      "size":  41287680
+                      "sha256":  "24fb00fb745a30db2362e957f8ef8cfeebde8528d973d80e9afb5202366e42e3",
+                      "size":  41290240
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "a2a7a75cfe185d2e37f48dc9de9f33dcb5c211d5e3ff76e9de6adc4182001de3",
-                      "size":  33476608
+                      "sha256":  "59a8be835a3f359a678116836d26ca7600c222a78396dfee66cac25aff6481f2",
+                      "size":  33478656
                   },
                   {
                       "path":  "resources/banner.png",
@@ -69520,7 +69530,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "646a41ce4b0b09446f6855a355018917d56655c1cee425ae05fe692a748fca3c",
+                      "sha256":  "0ed2fb1dac112f5079a53b7abc555a623651701685aad9eeb149ecd033d313f1",
                       "size":  8
                   },
                   {
