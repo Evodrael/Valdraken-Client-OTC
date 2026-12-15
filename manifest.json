@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.84",
-    "generated":  "2026-12-15T14:47:54-03:00",
-    "count":  13908,
+    "version":  "15.30.85",
+    "generated":  "2026-12-15T18:30:56-03:00",
+    "count":  13909,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -66835,8 +66835,8 @@
                   },
                   {
                       "path":  "mods/game_raids/raids.lua",
-                      "sha256":  "78427844012192ca8b621436d2e2c3a0ffe7a3001e1936332f68141979931d6d",
-                      "size":  12413
+                      "sha256":  "c7f27e849771ddde011a923f589f4042ccc308643822200462f06c12ea08b0b0",
+                      "size":  12440
                   },
                   {
                       "path":  "mods/game_raids/raids.otmod",
@@ -69300,13 +69300,13 @@
                   },
                   {
                       "path":  "modules/game_zerobot_compat/zerobot_api.lua",
-                      "sha256":  "5de84f9c94af78d3e9dbb156c3c785fb03765e01e540a6945813d9ac8ed34aac",
-                      "size":  115771
+                      "sha256":  "6cb8f7dc492ffc3c25bfa9d9e97c8a9d5a219103a15a8224f5a64f22c26386d2",
+                      "size":  117254
                   },
                   {
                       "path":  "modules/game_zerobot_compat/zerobot_compat.lua",
-                      "sha256":  "5bcab35b884366936c8144c28df56f3fc893c90fa26df9692de6afff2dbe7caa",
-                      "size":  34186
+                      "sha256":  "c72cbef85a3e922e14a772e32056c798b0cca9a44dff08f3d799ecf46ad047cd",
+                      "size":  34843
                   },
                   {
                       "path":  "modules/game_zerobot_compat/zerobot_compat.otmod",
@@ -69530,7 +69530,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "ff31df7a6a632ba6a6c947af9d3a280ad31f3ddfa554fa06989d86ff444df32b",
+                      "sha256":  "126ac24eafbdec1ee2deb1b945c03cadae809f8ae86b538a15607acc9b5450c2",
                       "size":  8
                   },
                   {
@@ -69542,6 +69542,11 @@
                       "path":  "zerobot_scripts/LEIAME.txt",
                       "sha256":  "c1be0830c1923d6d51291e8ea23d2092aa4265065db6e157139e3c8cec4c1dcc",
                       "size":  598
+                  },
+                  {
+                      "path":  "zerobot_scripts/raid_rotacao.lua",
+                      "sha256":  "563915c7d1839fcd08e7030677b8fe70040fbd02d1049de7a3ccc5fae8a52764",
+                      "size":  15438
                   }
               ]
 }
