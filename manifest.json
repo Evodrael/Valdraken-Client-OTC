@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.87",
-    "generated":  "2026-12-17T12:40:02-03:00",
+    "version":  "15.30.88",
+    "generated":  "2026-12-17T14:38:37-03:00",
     "count":  13911,
     "files":  [
                   {
@@ -66575,8 +66575,8 @@
                   },
                   {
                       "path":  "mods/game_legendary/legendary.lua",
-                      "sha256":  "f5156e31a202e4ff83d939f41f67f4df23752bdf9da0abba64b1d33cb7e6fada",
-                      "size":  23467
+                      "sha256":  "b0c75ee893dcc74d0a3ecdbacf80a120a695fdf93e55dff8a5245b09d3c6b818",
+                      "size":  23872
                   },
                   {
                       "path":  "mods/game_legendary/legendary.otmod",
@@ -69540,7 +69540,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "9263c95ab2b8eefa7d2245b907b74406a57a84caeda6d12069224c9632cd46e3",
+                      "sha256":  "ad8dffb3c8d78cc9177c3ac7547723bac4891a1b6ea3d15192fc7bbef3393a32",
                       "size":  8
                   },
                   {
