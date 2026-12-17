@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.89",
-    "generated":  "2026-12-17T20:57:09-03:00",
-    "count":  13912,
+    "version":  "15.30.90",
+    "generated":  "2026-12-17T21:02:18-03:00",
+    "count":  13915,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -2294,9 +2294,24 @@
                       "size":  7399
                   },
                   {
+                      "path":  "data/images/game/analyzer/misc/amplification.png",
+                      "sha256":  "c284115c52ca8d3d4200382bacc5508b2a655de5c17e5527404efe4385b6d86a",
+                      "size":  317
+                  },
+                  {
                       "path":  "data/images/game/analyzer/misc/critical.png",
                       "sha256":  "4e9f492ba0eb5126634501f78d4424f47aa94eeb8385237adb1f9af240dd8636",
                       "size":  546
+                  },
+                  {
+                      "path":  "data/images/game/analyzer/misc/dodge-griffin.png",
+                      "sha256":  "99d010f2887e524ff09777d87cb63102362ad6fde8c18b74a4effb900db92c28",
+                      "size":  490
+                  },
+                  {
+                      "path":  "data/images/game/analyzer/misc/dodge-other.png",
+                      "sha256":  "34c1b34466f8661621de2a9e239b2963e82413773ac81d33e2cf34dfe83941b4",
+                      "size":  488
                   },
                   {
                       "path":  "data/images/game/analyzer/misc/life-leech.png",
@@ -64205,8 +64220,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/analyser.lua",
-                      "sha256":  "7e4b1c1f81c40dae816d901029f3a1d697b1dd64d663787345fe3a33ad3d4059",
-                      "size":  18702
+                      "sha256":  "b97d0d50f5a5e8592d182c05c98973dc0a8a71eedc74b37da7eb094fb6846775",
+                      "size":  18881
                   },
                   {
                       "path":  "mods/game_analyser/analyser.otmod",
@@ -64240,8 +64255,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/classes/ImpactAnalyser.lua",
-                      "sha256":  "2ed07093f00dbaed6f7448c1f575492fc31048f5ef680137edbdddc68c8ed909",
-                      "size":  33594
+                      "sha256":  "940f0711cbb7e0fb7d02186ec5ffb912b629bef29e1f2faa2b6263723f5a0d4a",
+                      "size":  33708
                   },
                   {
                       "path":  "mods/game_analyser/classes/InputAnalyser.lua",
@@ -64255,8 +64270,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/classes/MiscAnalyzer.lua",
-                      "sha256":  "b44e5c08f88c179779701e08f2529695baf35531cc1d3ad1f92114bf4c7f1322",
-                      "size":  12576
+                      "sha256":  "2818e141fe63ad9cf35b355f84bdb5f0a8078d5786dfaf4eb9b7bb3c31b34c46",
+                      "size":  15946
                   },
                   {
                       "path":  "mods/game_analyser/classes/PartyHuntAnalyser.lua",
@@ -64320,8 +64335,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/styles/misc.otui",
-                      "sha256":  "de172ac44b8ef88515e14e99aa315f433f535e2288b7ef9a78bc87ce1c838d98",
-                      "size":  5289
+                      "sha256":  "bc6bf72582badc18bb623c9d9b2d718d76959f53e4b5f59ada1a2433209e1567",
+                      "size":  5290
                   },
                   {
                       "path":  "mods/game_analyser/styles/partyhunt.otui",
@@ -69545,7 +69560,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "5569e648ddf561e18590b59a9620112eaadd93fa45baa75d37645838d160bf75",
+                      "sha256":  "52ff92b6c76c68ea7218beb4a9b6adf584a4f01497af1c333e33ab32c3be1263",
                       "size":  8
                   },
                   {
