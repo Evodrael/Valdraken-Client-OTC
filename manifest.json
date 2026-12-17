@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.88",
-    "generated":  "2026-12-17T14:38:37-03:00",
-    "count":  13911,
+    "version":  "15.30.89",
+    "generated":  "2026-12-17T20:57:09-03:00",
+    "count":  13912,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -19204,14 +19204,14 @@
                       "size":  5881314
                   },
                   {
+                      "path":  "data/things/1530/appearances-48429ffb58e76750258b315bdbdd3223a882e296af64a6316ee640ee1c39f721.dat",
+                      "sha256":  "48429ffb58e76750258b315bdbdd3223a882e296af64a6316ee640ee1c39f721",
+                      "size":  5996914
+                  },
+                  {
                       "path":  "data/things/1530/appearances-4955c510907c60e1158ac2d4b5a23cdbf02eb8aa9fcfce472f0127449a7554d1.dat",
                       "sha256":  "4955c510907c60e1158ac2d4b5a23cdbf02eb8aa9fcfce472f0127449a7554d1",
                       "size":  5878155
-                  },
-                  {
-                      "path":  "data/things/1530/appearances-4e9b8f4e1d20f70a63c3c93034808d175e2b1b7cfdde3f553a565167b2b3a420.dat",
-                      "sha256":  "4e9b8f4e1d20f70a63c3c93034808d175e2b1b7cfdde3f553a565167b2b3a420",
-                      "size":  5996123
                   },
                   {
                       "path":  "data/things/1530/appearances-51b2845ed8dff11df2be1771c1db911b57044d1540c84f2d3453b90abe2109e5.dat",
@@ -19275,8 +19275,8 @@
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "dc556d41fd761609c130be363446768367456efddf40098f2fc9840e4c9effce",
-                      "size":  1528869
+                      "sha256":  "80838237d204d2df717de3401d92bf43f96893f87927d6bc787234c3179e68f0",
+                      "size":  1529089
                   },
                   {
                       "path":  "data/things/1530/map-9659e863947ccbb026784b5f617c21ed97ab2e1493f7333c74f222f7c115b14c.dat",
@@ -28792,6 +28792,11 @@
                       "path":  "data/things/1530/sprites-217577c16d0a32818059aa7deba28545e5b297a07f4e1895724ec6af245246bb.bmp.lzma",
                       "sha256":  "623bb7d07e766b6ee631029a4e9326054f32ca070c8df3adb6250aea557453d8",
                       "size":  6970
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-217ff529f41bdcfbe755387f86b6a3ad8863d83f40d27721b9a46fbc03208867.bmp.lzma",
+                      "sha256":  "cb5216270543e96f8d3611b5c760d692f2c8b43eb8e75626085ff5d1c0cabf6e",
+                      "size":  71067
                   },
                   {
                       "path":  "data/things/1530/sprites-2190568222dde43e8b184192533ac6a191e3d80fd954e50cde3c26d9c941c0b0.bmp.lzma",
@@ -69540,7 +69545,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "ad8dffb3c8d78cc9177c3ac7547723bac4891a1b6ea3d15192fc7bbef3393a32",
+                      "sha256":  "5569e648ddf561e18590b59a9620112eaadd93fa45baa75d37645838d160bf75",
                       "size":  8
                   },
                   {
