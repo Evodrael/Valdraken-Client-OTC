@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.92",
-    "generated":  "2026-12-18T16:59:08-03:00",
+    "version":  "15.30.93",
+    "generated":  "2026-12-18T23:38:05-03:00",
     "count":  13918,
     "files":  [
                   {
@@ -2295,8 +2295,8 @@
                   },
                   {
                       "path":  "data/images/game/analyzer/misc/amplification.png",
-                      "sha256":  "c284115c52ca8d3d4200382bacc5508b2a655de5c17e5527404efe4385b6d86a",
-                      "size":  317
+                      "sha256":  "4cd97548ce4c6eb762ce2de3d58651382b8d1ca18705f542a2dd8415dccda2a5",
+                      "size":  934
                   },
                   {
                       "path":  "data/images/game/analyzer/misc/critical.png",
@@ -64270,8 +64270,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/classes/MiscAnalyzer.lua",
-                      "sha256":  "2818e141fe63ad9cf35b355f84bdb5f0a8078d5786dfaf4eb9b7bb3c31b34c46",
-                      "size":  15946
+                      "sha256":  "1a7103f2b71e25f328981ae5d2fbeb572e0ac06c89707a91f450130fe80e2a4a",
+                      "size":  16391
                   },
                   {
                       "path":  "mods/game_analyser/classes/PartyHuntAnalyser.lua",
@@ -64335,8 +64335,8 @@
                   },
                   {
                       "path":  "mods/game_analyser/styles/misc.otui",
-                      "sha256":  "bc6bf72582badc18bb623c9d9b2d718d76959f53e4b5f59ada1a2433209e1567",
-                      "size":  5290
+                      "sha256":  "bbf94f0aca933d4672a63828fd7246c4f181a6eb86427141943d5fcf68284336",
+                      "size":  5316
                   },
                   {
                       "path":  "mods/game_analyser/styles/partyhunt.otui",
@@ -69575,7 +69575,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "8ae642e2a4e43c7d51614272cab0bbe2d146e1dcdab195a87727bf66c59209e7",
+                      "sha256":  "835d06cc1b1b783668ffa08bba10585d4caf4983e3319cc345836751c5adfad2",
                       "size":  8
                   },
                   {
