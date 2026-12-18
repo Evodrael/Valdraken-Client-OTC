@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.91",
-    "generated":  "2026-12-18T13:05:17-03:00",
-    "count":  13915,
+    "version":  "15.30.92",
+    "generated":  "2026-12-18T16:59:08-03:00",
+    "count":  13918,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -67064,6 +67064,21 @@
                       "size":  13212
                   },
                   {
+                      "path":  "mods/game_rewardclean/rewardclean.lua",
+                      "sha256":  "791e525698e65d2b71bded3c762ef79c0545f3151ba6fd3bc508fbe078f5bc01",
+                      "size":  7138
+                  },
+                  {
+                      "path":  "mods/game_rewardclean/rewardclean.otmod",
+                      "sha256":  "6fb2c1da27a26868569cb96012d3eae2d1bf6faab82b771ab7532e66693f0150",
+                      "size":  214
+                  },
+                  {
+                      "path":  "mods/game_rewardclean/rewardclean.otui",
+                      "sha256":  "c920afc956d10aec74e4fa2ee4f5a0a17311254dee90b501b9fcbf7864485992",
+                      "size":  6361
+                  },
+                  {
                       "path":  "mods/game_schedule/schedule.lua",
                       "sha256":  "0f9e1a1394f0d845a7cde83d1ebc08e6f0cc52f0efcd1654d2997c41a243cb23",
                       "size":  6066
@@ -68300,8 +68315,8 @@
                   },
                   {
                       "path":  "modules/game_interface/gameinterface.lua",
-                      "sha256":  "02bd490a49feae3c28250dd789a57ea1567345fe27c8992fe0faeff739009ebc",
-                      "size":  110465
+                      "sha256":  "77428be11405c9d156c452ecb5ded449104026f3eda099b0dddd07403cfa11d0",
+                      "size":  110803
                   },
                   {
                       "path":  "modules/game_interface/gameinterface.otui",
@@ -68310,8 +68325,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "f5b381cf1958fcd2d483f1d379b5fb252fa84964688124adc94c5d3c888c3013",
-                      "size":  2043
+                      "sha256":  "2c4e051c440305408c3add70b29aadd0a402e5774484cf270102c7d5993f934a",
+                      "size":  2067
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -69560,7 +69575,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "9942390a44e5116d85d70d798e3f6b77506fa223081240446eb74f539587414d",
+                      "sha256":  "8ae642e2a4e43c7d51614272cab0bbe2d146e1dcdab195a87727bf66c59209e7",
                       "size":  8
                   },
                   {
