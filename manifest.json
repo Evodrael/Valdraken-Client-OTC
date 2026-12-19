@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.93",
-    "generated":  "2026-12-18T23:38:05-03:00",
+    "version":  "15.30.94",
+    "generated":  "2026-12-19T09:16:50-03:00",
     "count":  13918,
     "files":  [
                   {
@@ -66435,8 +66435,8 @@
                   },
                   {
                       "path":  "mods/game_huntfinder/huntfinder.lua",
-                      "sha256":  "6c7cf42a3479c47e760ac8c30c0c4dd323d95d58db41310bb80b8f606eac8e02",
-                      "size":  44805
+                      "sha256":  "b52d410d761b8570699880d4ec328392919428fab0c55a4da01fb37e01f9799a",
+                      "size":  49810
                   },
                   {
                       "path":  "mods/game_huntfinder/huntfinder.otmod",
@@ -66445,8 +66445,8 @@
                   },
                   {
                       "path":  "mods/game_huntfinder/huntfinder.otui",
-                      "sha256":  "32b03dcf163714ce8c10a1e8b721417aa0448ca060a274dddb7fa5837894801f",
-                      "size":  14000
+                      "sha256":  "6fcbbe9ddfe4ee17a34e8edf074e33e1fdf17eb141bc36360a102be8fac24ca4",
+                      "size":  15540
                   },
                   {
                       "path":  "mods/game_imbue/images/button-grey-down.png",
@@ -69575,7 +69575,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "835d06cc1b1b783668ffa08bba10585d4caf4983e3319cc345836751c5adfad2",
+                      "sha256":  "c4bbbaf4ad81c5116c35ec661b8a6c75d5659e04db1a99971e4c9f846bdedaf7",
                       "size":  8
                   },
                   {
