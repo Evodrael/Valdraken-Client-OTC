@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.97",
-    "generated":  "2026-12-20T16:34:22-03:00",
-    "count":  13932,
+    "version":  "15.30.98",
+    "generated":  "2026-12-20T17:03:38-03:00",
+    "count":  13946,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -19224,11 +19224,6 @@
                       "size":  5878155
                   },
                   {
-                      "path":  "data/things/1530/appearances-4ee4bce64d5d432bf44d367c99d36e2acef8a4c724e05e6565ed0fac1e17ede1.dat",
-                      "sha256":  "4ee4bce64d5d432bf44d367c99d36e2acef8a4c724e05e6565ed0fac1e17ede1",
-                      "size":  5996847
-                  },
-                  {
                       "path":  "data/things/1530/appearances-51b2845ed8dff11df2be1771c1db911b57044d1540c84f2d3453b90abe2109e5.dat",
                       "sha256":  "51b2845ed8dff11df2be1771c1db911b57044d1540c84f2d3453b90abe2109e5",
                       "size":  5855657
@@ -19264,6 +19259,11 @@
                       "size":  5860010
                   },
                   {
+                      "path":  "data/things/1530/appearances-c7f4b6f40b109b56b57a07434e81c702fbfab107ac4e51a439e430bf85aa6beb.dat",
+                      "sha256":  "c7f4b6f40b109b56b57a07434e81c702fbfab107ac4e51a439e430bf85aa6beb",
+                      "size":  5996847
+                  },
+                  {
                       "path":  "data/things/1530/appearances-ced77fc5c6f85b2d7233a09bc4300373c24489924f198815eac17b3c085d06de.dat",
                       "sha256":  "ced77fc5c6f85b2d7233a09bc4300373c24489924f198815eac17b3c085d06de",
                       "size":  5860373
@@ -19290,7 +19290,7 @@
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "8f7cc8135e327c6795194b3518361952602f3e56bd2fb87d1252d355811cfdb7",
+                      "sha256":  "6a7c1c6aefc8ffb9eb7f45972eaa53bc1d2becff02cce044b3ce179143a1de64",
                       "size":  1529089
                   },
                   {
@@ -29254,11 +29254,6 @@
                       "size":  9434
                   },
                   {
-                      "path":  "data/things/1530/sprites-247e373fd1478ddcfc166d14de5be9459cf095f78e26188c9ac43f753de84a4a.bmp.lzma",
-                      "sha256":  "33811a4187862e5ff364e6978d62b925994bc4df317e3751577d1cee68bf90a7",
-                      "size":  31329
-                  },
-                  {
                       "path":  "data/things/1530/sprites-2480663fc06238dcb6ac2c506915a4adbe0db920bc6e7b2e357992fcae362fcf.bmp.lzma",
                       "sha256":  "66f0d8244e77d23a05b785dd5c0038bc8c602a60c03af1b6063c05f906f44017",
                       "size":  13261
@@ -31932,6 +31927,11 @@
                       "path":  "data/things/1530/sprites-349e84a5df65cdef999ee033fb530f3815580610ffe85be7bb8c0f1c1c1daabf.bmp.lzma",
                       "sha256":  "12175fca442573f6da08a418937ba53ad0ad45bfaaf64058ac56f9e9366994be",
                       "size":  11749
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-34bc93f9620ada1df34d1f6f911310a2e1d3084d540103de542902dc2c416488.bmp.lzma",
+                      "sha256":  "5208d31c73aa937f8bc85ec5838f755678d8a962e711bd9164df8c3d8bcb9e2b",
+                      "size":  41337
                   },
                   {
                       "path":  "data/things/1530/sprites-34d3987e9d29930d01754f58e66cacb8a6c19d1bd920b80ae30ab822f179039d.bmp.lzma",
@@ -37584,6 +37584,11 @@
                       "size":  50630
                   },
                   {
+                      "path":  "data/things/1530/sprites-5a84e9a5e2d6cf42105b669c6ee61606f79d2f6174524ecbbe311fb38abe7587.bmp.lzma",
+                      "sha256":  "0f23024c5616faee4f4166773b5248e5d673c942e1d470b7c93e7ae0ac1166d4",
+                      "size":  35117
+                  },
+                  {
                       "path":  "data/things/1530/sprites-5a9766fda459d3cb241dc1f023259b48722282fa643dc96d7119b1af5c8b41b9.bmp.lzma",
                       "sha256":  "5a9766fda459d3cb241dc1f023259b48722282fa643dc96d7119b1af5c8b41b9",
                       "size":  6053
@@ -40062,6 +40067,11 @@
                       "path":  "data/things/1530/sprites-6a6cbdd3906d65d449b80659028b1f45664b27a35319473a71ab24ed1d3d6f54.bmp.lzma",
                       "sha256":  "3704381008551752fb57dd900b0c2a4837e3771d82907fd31a984a9c66a24570",
                       "size":  26188
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-6a7251163925ad6a2793f162ff18527cb20d0627a12be0341aaac7e867dc0f1b.bmp.lzma",
+                      "sha256":  "42f4bae9d7a69d72e4b4494774ee6b953592cd0a810daa7200647d4545bc4232",
+                      "size":  41339
                   },
                   {
                       "path":  "data/things/1530/sprites-6a7577b5c89ec1ecde3928f91513e6f7ea9b88ea993bd7ddf50049abc18b3d20.bmp.lzma",
@@ -42749,11 +42759,6 @@
                       "size":  17450
                   },
                   {
-                      "path":  "data/things/1530/sprites-7e7930410da5acafe91ac0319465b61315a8681b592d975fb0a52a7a835224a7.bmp.lzma",
-                      "sha256":  "24ca3dd1010b7d7fc21376b009c4fdab70adc943740b38e4a54b579c618666a9",
-                      "size":  42629
-                  },
-                  {
                       "path":  "data/things/1530/sprites-7e98126f5d2ff4c969ef833b0b76860b4a193fe5b6d739b48886e57f6556fdaf.bmp.lzma",
                       "sha256":  "d6bb5908c516169e5062612c4ec67dec47688854670f998e5698bfca4a13d269",
                       "size":  31365
@@ -44267,11 +44272,6 @@
                       "path":  "data/things/1530/sprites-88521906518bec92cef8c6d4d4718d4a87c78faef7327b24e7b54a7145679c06.bmp.lzma",
                       "sha256":  "42352d9387c3f6698698796f4958f05be574aa46e7743091da957cd71f7a4886",
                       "size":  12130
-                  },
-                  {
-                      "path":  "data/things/1530/sprites-885d3349fbc16082bbf1ead07e9aa784fd525bfa76b96f6961ac9d058ee5623e.bmp.lzma",
-                      "sha256":  "59a17bad6eba6226443d782f65f796258fa9ac5f29f011fbb72af648cdbf579b",
-                      "size":  36468
                   },
                   {
                       "path":  "data/things/1530/sprites-88747a62ac6b82e7a6b995dd6c2af8aa135a2add41124e0895064ace9ca924d0.bmp.lzma",
@@ -46919,11 +46919,6 @@
                       "size":  7985
                   },
                   {
-                      "path":  "data/things/1530/sprites-9a25f0b219fb66efbcbbb7887b65b1da1e2262260790dcf2ce6e6a1783ea3d21.bmp.lzma",
-                      "sha256":  "2dd863bc424f188586fb5922962a57772b1b474112262a90cb3e65ec62ec953e",
-                      "size":  44562
-                  },
-                  {
                       "path":  "data/things/1530/sprites-9a2b37dbfb7598623035677cac2effaa55af7261525b148dbbe52cd46240da22.bmp.lzma",
                       "sha256":  "76e5ade51dbb2539a20a9b0a4b8cce08685419231520e378859b57d4ab7d8080",
                       "size":  10677
@@ -47167,6 +47162,11 @@
                       "path":  "data/things/1530/sprites-9b71e35578f1eec8f26d54873f3efe23c664ba2928d47e892339d09b303b9ff6.bmp.lzma",
                       "sha256":  "ae5187b5bb65d5f5aaa9265800d06bdc300c9c15ff3070fa41dbd8df262f5b68",
                       "size":  8112
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-9b79195bdbc38f213c6c8d144ba8114c5f48e8d88b186eaf0947953b4e2240af.bmp.lzma",
+                      "sha256":  "b318f48d42d7c7b695ac061990b1c6e456224c6075e3103c31677fb0d7cc96cd",
+                      "size":  34113
                   },
                   {
                       "path":  "data/things/1530/sprites-9b7b53709887174145f7f8400ded250b0e66d7d2c4d775cd3c190c8b524c66d4.bmp.lzma",
@@ -48999,11 +48999,6 @@
                       "size":  28005
                   },
                   {
-                      "path":  "data/things/1530/sprites-a767687e4263b98922f3437787a26585e7485b75d7bdc17a52d98b23e2b37211.bmp.lzma",
-                      "sha256":  "1e202d87e1161c71bc6eab53b3961e1e9dd187584a9c9e9c933fdb7ba46ea209",
-                      "size":  42594
-                  },
-                  {
                       "path":  "data/things/1530/sprites-a768d5a3aba237c223bcdadfcbdf1f136764faa10cbf5b94f66f08eb434731f0.bmp.lzma",
                       "sha256":  "2045df655bf600bc4679ab00a1c26d7450b23160137e0f3ac40937ab37ec58ec",
                       "size":  28189
@@ -49027,6 +49022,11 @@
                       "path":  "data/things/1530/sprites-a77fecc28ded0a00fc906e1d41996459a71bb37f06aa8e8996b78a8158c00634.bmp.lzma",
                       "sha256":  "21f7722d4ad08f3a6d361333b8bbaea7a923788ff154538876ee6e2cd6f8775e",
                       "size":  29169
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-a79d2c64fcbac45c2cecab9c72756a5e3cfc3cd6db6b7d919bad3fd26b8088b1.bmp.lzma",
+                      "sha256":  "68d707c3c4ccb82b802ef22046fcecbb1bccbdb5d3de8976244d4f63ad52fb1d",
+                      "size":  29725
                   },
                   {
                       "path":  "data/things/1530/sprites-a7a9db28189717a86f25a3ae75da0a43439df86dba3ecde5cae814726595262c.bmp.lzma",
@@ -49462,6 +49462,11 @@
                       "path":  "data/things/1530/sprites-aa40fe5c258ed98406e927a12eebfa583edd3f059086a93d36d48824e6f98f28.bmp.lzma",
                       "sha256":  "76bf3f089b17ba7daa106b33555ab407f833c563a5a680fd0cb0a97b65c20b48",
                       "size":  14160
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-aa4279412cf6b581bb0e6ca2b5515dc4a490b06072f5352695ebbc74b9a58f37.bmp.lzma",
+                      "sha256":  "5b51617e31c6acdf31db0d6640c5eeffcf65ef05b2ae285ff2b37279f6898cb1",
+                      "size":  43062
                   },
                   {
                       "path":  "data/things/1530/sprites-aa58dd6273b5c2700306fa364d6c8c97a3d4234700f234927f3aa10bd62e8023.bmp.lzma",
@@ -52927,11 +52932,6 @@
                       "path":  "data/things/1530/sprites-c00e73cad17f481cca9c09fa39e206945a5b84f55364372c2bd68578770eae78.bmp.lzma",
                       "sha256":  "d6fcfeb2cf9e3ff1a18c0e2b0f41b2e3c56680c4fa4de76172f7d235ffe6c936",
                       "size":  28422
-                  },
-                  {
-                      "path":  "data/things/1530/sprites-c0170d665ebcb121168a029a255305d63ac577f2abf051d0c8565baf95006dd8.bmp.lzma",
-                      "sha256":  "5f6a6753d129cd7e1b1d03d9c0781a9d0f1de8845f24511eb9544f39cf774445",
-                      "size":  35385
                   },
                   {
                       "path":  "data/things/1530/sprites-c01a0b961835c971041544f97763bf5c9d5a3cd3a4cc67b99b500f075d6e3dc7.bmp.lzma",
@@ -62869,11 +62869,6 @@
                       "size":  180016
                   },
                   {
-                      "path":  "data/things/1530/staticdata-1e9fe08920472dccf1e791eeda39f08af505edc3063f24d23f161d0d0f7a5281.dat",
-                      "sha256":  "1e9fe08920472dccf1e791eeda39f08af505edc3063f24d23f161d0d0f7a5281",
-                      "size":  180562
-                  },
-                  {
                       "path":  "data/things/1530/staticdata-316e80138fe5880698f2fdb1022f87c42c24716648ec1ebdfc2e0af50c8bcd2b.dat",
                       "sha256":  "316e80138fe5880698f2fdb1022f87c42c24716648ec1ebdfc2e0af50c8bcd2b",
                       "size":  179943
@@ -62897,6 +62892,11 @@
                       "path":  "data/things/1530/staticdata-c64b423f1af382476855afca43879e4c6b3471c2a865668acf22b8afdf369762.dat",
                       "sha256":  "c64b423f1af382476855afca43879e4c6b3471c2a865668acf22b8afdf369762",
                       "size":  179844
+                  },
+                  {
+                      "path":  "data/things/1530/staticdata-cdfb1aa81cdd64a71ca9e23862acffa48a32b61f0d095d6f6bd4605e40378300.dat",
+                      "sha256":  "cdfb1aa81cdd64a71ca9e23862acffa48a32b61f0d095d6f6bd4605e40378300",
+                      "size":  180601
                   },
                   {
                       "path":  "data/things/1530/staticmapdata-0967af2eacdd8f2a608e738b9042362676167d6c6455e60d08db7ae16cf7ea53.dat",
@@ -64695,8 +64695,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "fc99da0ae3a966465edaca5956ed7621410083ef7eaf4d5716dafa8a126505c8",
-                      "size":  49659
+                      "sha256":  "ff4509206d70c6ebb2188f8e992a082f7f96a2537e74f3546c1294bdd8ceb92b",
+                      "size":  49973
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -64792,6 +64792,11 @@
                       "path":  "mods/game_central/images/botoes/mapfinder.png",
                       "sha256":  "61c35fad2868d5944319278cda2bf5deaef79eb4f8cd354473c7140fb11d6262",
                       "size":  1420
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/mare.png",
+                      "sha256":  "e8c35bdea93988995f612ad4a13858973a021d9407c3b47401b8115d8375ed6a",
+                      "size":  1494
                   },
                   {
                       "path":  "mods/game_central/images/botoes/mountdoll.png",
@@ -66634,6 +66639,71 @@
                       "size":  3266
                   },
                   {
+                      "path":  "mods/game_mare/images/arauto.png",
+                      "sha256":  "5a4473cf600b1bedce5b747e4fb9173c163613f427f2d0ed702884616a7b2076",
+                      "size":  9635
+                  },
+                  {
+                      "path":  "mods/game_mare/images/button-grey-down.png",
+                      "sha256":  "24463ae122127251539703fdc25ad25f0e0756f79b6fd1d36fb26e46095360e1",
+                      "size":  5907
+                  },
+                  {
+                      "path":  "mods/game_mare/images/button-grey-up.png",
+                      "sha256":  "417a56cc861c43c6e6f2dfbebd4b88790652aafa0cd347911348f973b5334393",
+                      "size":  6124
+                  },
+                  {
+                      "path":  "mods/game_mare/images/cinzas.png",
+                      "sha256":  "367547c6c946825f08db4716fd32f2aa521db11baf0cb43cba16f5ecbea548b6",
+                      "size":  751
+                  },
+                  {
+                      "path":  "mods/game_mare/images/cinzas32.png",
+                      "sha256":  "be2ea19f010ecba07f8ce919eafc1c1bfe48e9de305d5f3cec528fa80131aaf5",
+                      "size":  610
+                  },
+                  {
+                      "path":  "mods/game_mare/images/e2500.png",
+                      "sha256":  "52d47e8a81e68414d02ba962afd34bc4a069a583d51ffd29a9a701bf19c7ff8c",
+                      "size":  9726
+                  },
+                  {
+                      "path":  "mods/game_mare/images/e3000.png",
+                      "sha256":  "2555573bec204a761cee91a677f093b84c6f5ddeba2c7483c88efcb4d30f9db2",
+                      "size":  8907
+                  },
+                  {
+                      "path":  "mods/game_mare/images/e4000.png",
+                      "sha256":  "44b6a6783bcb3245aeaa7a5c57f28c2a243986f05067450f6b70b63521d39b06",
+                      "size":  9349
+                  },
+                  {
+                      "path":  "mods/game_mare/images/seal.png",
+                      "sha256":  "c964d010cd11b743d89110cf2bc2ce04093e52f6c685f5769a8a3e90a608ab4c",
+                      "size":  267
+                  },
+                  {
+                      "path":  "mods/game_mare/images/valor.png",
+                      "sha256":  "194f30061286f7b1c2b71aaf04b62c1bb745897762f4af4a91aede06da901ecb",
+                      "size":  167
+                  },
+                  {
+                      "path":  "mods/game_mare/mare.lua",
+                      "sha256":  "e4ee3c7e12abc2f04f0a97698c31513ca4f3f75cc81f5dc603d43a47fad672c0",
+                      "size":  12956
+                  },
+                  {
+                      "path":  "mods/game_mare/mare.otmod",
+                      "sha256":  "d9328dc304252a4fb78553549be322937b67f96c70cf62dd90319eb295c5fa8c",
+                      "size":  235
+                  },
+                  {
+                      "path":  "mods/game_mare/mare.otui",
+                      "sha256":  "57654b9c541668b7efdf3dc41c5201dcd6b20ef0fd1bbc4f51ad024eb2222f35",
+                      "size":  11540
+                  },
+                  {
                       "path":  "mods/game_memlog/memlog.lua",
                       "sha256":  "2d2b6f70e0727b29b25307ab3f8d1188577e571ce0f88e194d9985763cc5c84a",
                       "size":  4985
@@ -67855,8 +67925,8 @@
                   },
                   {
                       "path":  "modules/corelib/keybinds.lua",
-                      "sha256":  "e2fa9d068b3eee915a4188f527186b1ebc5218334d37f65dd656d89149c1c65c",
-                      "size":  53145
+                      "sha256":  "9b39d2fad9024c496013fa8003c28da9f09a59c42f9302d965c3f7e3967a8218",
+                      "size":  53235
                   },
                   {
                       "path":  "modules/corelib/keyboard.lua",
@@ -68395,8 +68465,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "9e6789507ae9788d0c419f6427214a106cf5d8651c502616cc84309d383a7171",
-                      "size":  2086
+                      "sha256":  "5f0c466d7790ace0cfbdd6141432581fd8609383bc92b00f1f9e6ebef03033ae",
+                      "size":  2103
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -69645,7 +69715,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "210e7bcff1ad0425748e445374347b45b7d81c322eb23e223e7c604dcf98d475",
+                      "sha256":  "cb348de9f2ee176229b3545af85066ef4fe82f9691c74edc19f2c5b4e9d2e99a",
                       "size":  8
                   },
                   {
