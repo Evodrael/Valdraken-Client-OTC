@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.95",
-    "generated":  "2026-12-20T01:55:23-03:00",
+    "version":  "15.30.96",
+    "generated":  "2026-12-20T03:51:58-03:00",
     "count":  13932,
     "files":  [
                   {
@@ -66220,8 +66220,8 @@
                   },
                   {
                       "path":  "mods/game_forge/classes/Forge.lua",
-                      "sha256":  "97a1d7019d8f29c71895031a43a8ced195ce3cb963e5a956ac22efc8e4d62c89",
-                      "size":  67672
+                      "sha256":  "1d5ea8aa7c8e02725d737134e189f7f298e8048d78aa11a7b7dec19825ed559d",
+                      "size":  67982
                   },
                   {
                       "path":  "mods/game_forge/forge.lua",
@@ -69645,7 +69645,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "e693347cad08670f0bdbe46d5776e1e7e3e557382f8d97c471e8c4ce72d5f260",
+                      "sha256":  "bcafff09a13ca82128eb33e4355b5ac22d040c751ab82f35468ed070b8da7193",
                       "size":  8
                   },
                   {
