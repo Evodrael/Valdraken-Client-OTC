@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.98",
-    "generated":  "2026-12-20T17:03:38-03:00",
+    "version":  "15.30.99",
+    "generated":  "2026-12-20T18:38:25-03:00",
     "count":  13946,
     "files":  [
                   {
@@ -66750,12 +66750,12 @@
                   },
                   {
                       "path":  "mods/game_novidades1530/makebelieve.lua",
-                      "sha256":  "36c8620abfcd15de56081b4c2e00dbeeeec28c7ef73bf05e6466cef642c92004",
-                      "size":  7052
+                      "sha256":  "c925390031bc0b9bfd65419a1992a23a81e98efd7f9691ea1d8a0de6e9cc9107",
+                      "size":  7535
                   },
                   {
                       "path":  "mods/game_novidades1530/makebelieve.otui",
-                      "sha256":  "e1ae7dcdcd85df91d1af4982523e46bc249e216557b919ab2723842f813b7f7f",
+                      "sha256":  "afb34905ace7ee5ede474b719348ea436f4fedd353e85e7b4e7f1dee98947167",
                       "size":  7438
                   },
                   {
@@ -67525,8 +67525,8 @@
                   },
                   {
                       "path":  "mods/game_twitch/twitch.lua",
-                      "sha256":  "976bdced82e36494b5527491adc79430d44078216a4bc46e4056255683147c70",
-                      "size":  49262
+                      "sha256":  "b302df2593ff11476b02410670be789dfc544bb51362771a523a037f1ab61230",
+                      "size":  50001
                   },
                   {
                       "path":  "mods/game_twitch/twitch.otmod",
@@ -69255,8 +69255,8 @@
                   },
                   {
                       "path":  "modules/game_skills/skills.lua",
-                      "sha256":  "a715e96beecf5b3d2c96ff24f095ebfcb9f2a7bf321dc52f5bb99feff0f70492",
-                      "size":  59548
+                      "sha256":  "12ceef75be579f497d21af2c27bd5504823000730b9295434af017e8c94bb6c5",
+                      "size":  62437
                   },
                   {
                       "path":  "modules/game_skills/skills.otmod",
@@ -69265,8 +69265,8 @@
                   },
                   {
                       "path":  "modules/game_skills/skills.otui",
-                      "sha256":  "b9864e7c35d2f7a9915de9f9a5083cd68641f7f14c2296f3a25c241e69abd13b",
-                      "size":  21971
+                      "sha256":  "c97c41784a9ad2a46b4b75047ed0f15b48eae9d60927288fc7ac52111a53c721",
+                      "size":  22163
                   },
                   {
                       "path":  "modules/game_stats/stats.lua",
@@ -69715,7 +69715,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "cb348de9f2ee176229b3545af85066ef4fe82f9691c74edc19f2c5b4e9d2e99a",
+                      "sha256":  "36c0364600bde2a6e332f460d6eed406bbbb25693517801ae7b1043bec3f60e9",
                       "size":  8
                   },
                   {
