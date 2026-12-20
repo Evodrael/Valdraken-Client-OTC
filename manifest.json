@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.94",
-    "generated":  "2026-12-19T09:16:50-03:00",
-    "count":  13918,
+    "version":  "15.30.95",
+    "generated":  "2026-12-20T01:55:23-03:00",
+    "count":  13932,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64695,8 +64695,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "5e9b9853e535f2ea6ee7589b6754051eb8108b929c7a20fa5e7aad3bc52a9778",
-                      "size":  49175
+                      "sha256":  "fc99da0ae3a966465edaca5956ed7621410083ef7eaf4d5716dafa8a126505c8",
+                      "size":  49659
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -64852,6 +64852,11 @@
                       "path":  "mods/game_central/images/botoes/tiers.png",
                       "sha256":  "a68bbc239f1ed4824c32028f1a93168760fa38fbec8d0c61580ecf9c5bbaa664",
                       "size":  1098
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/twitch.png",
+                      "sha256":  "2a392fb3f5c31005e0f65fa7bcab3ed336f653ea83a01a972c83674350ccaee5",
+                      "size":  1069
                   },
                   {
                       "path":  "mods/game_central/images/button-grey-down.png",
@@ -67399,6 +67404,71 @@
                       "size":  3412
                   },
                   {
+                      "path":  "mods/game_twitch/images/bolinha.png",
+                      "sha256":  "35b788f039e03185adf5360fa004e5b82e192479eae2fd3b613be5d22068ce96",
+                      "size":  196
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/cena-breve.png",
+                      "sha256":  "abfea05d1ead61c048737b101ac73af89fece5dc9223aab173958e29baf2c68c",
+                      "size":  51940
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/cena-volto.png",
+                      "sha256":  "454c5902a10e213009769316490eb7e27e566eff4f5fde15799c907ff8f21cfe",
+                      "size":  46760
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/chave-fora.png",
+                      "sha256":  "34f5b5e57369b097ee9882bec6886ee4e64783ae77964e2bd6760704d9079ff8",
+                      "size":  2061
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/chave-off.png",
+                      "sha256":  "4594ad5e5af1acba2a12a40ee15991d0ce3b6617c9aa826a6d5ee3c4e16d1194",
+                      "size":  2509
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/chave-on.png",
+                      "sha256":  "8f6e26229603f0bf7bad13c87f126836db8d4a88a64653091a17aedaaae22041",
+                      "size":  2425
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/icon-twitch-widget.png",
+                      "sha256":  "8179d05ac732cf549db5f9d591b05bd9ba720ee358bbc313f02994aa2b908ebc",
+                      "size":  204
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/selo.png",
+                      "sha256":  "1d644a393d96f33c90eda77ab21247a90061a53709c07e0c7c4bc5c4c2df209c",
+                      "size":  451
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/webcam_480.png",
+                      "sha256":  "6c49862bc1fc647c500a70006c5683e45caa55c03c1adf218ccebad4757ea80f",
+                      "size":  1833
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/webcam_moldura.png",
+                      "sha256":  "577ccaccadfe2ca83b91fa7c89b540f786de60d1ca6567e506070978910bab43",
+                      "size":  16722
+                  },
+                  {
+                      "path":  "mods/game_twitch/twitch.lua",
+                      "sha256":  "976bdced82e36494b5527491adc79430d44078216a4bc46e4056255683147c70",
+                      "size":  49262
+                  },
+                  {
+                      "path":  "mods/game_twitch/twitch.otmod",
+                      "sha256":  "25ea9650189b912588d87f7d4bd90b8060304e9991a8d865fa4a6791355f769e",
+                      "size":  319
+                  },
+                  {
+                      "path":  "mods/game_twitch/twitch.otui",
+                      "sha256":  "707cb2fd6804eace99998a9100f734fe96808933d8a5d418708b9fb9282028db",
+                      "size":  17557
+                  },
+                  {
                       "path":  "mods/game_voz/voz.lua",
                       "sha256":  "15a295603b1e5c68e7ca4f4d25e22c95c5b063e15cf5f1ce2fc9becadaf3c0be",
                       "size":  14217
@@ -68325,8 +68395,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "2c4e051c440305408c3add70b29aadd0a402e5774484cf270102c7d5993f934a",
-                      "size":  2067
+                      "sha256":  "9e6789507ae9788d0c419f6427214a106cf5d8651c502616cc84309d383a7171",
+                      "size":  2086
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -69560,13 +69630,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "24fb00fb745a30db2362e957f8ef8cfeebde8528d973d80e9afb5202366e42e3",
-                      "size":  41290240
+                      "sha256":  "9981d609b60c01332d794504e2dc633f0f2673ca5257ee01d77feaee13186114",
+                      "size":  44141568
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "59a8be835a3f359a678116836d26ca7600c222a78396dfee66cac25aff6481f2",
-                      "size":  33478656
+                      "sha256":  "d6e94617d88254db3cc09da5a67499b02dc1f0c860a27a9f83a8d952a3b34c67",
+                      "size":  36330496
                   },
                   {
                       "path":  "resources/banner.png",
@@ -69575,7 +69645,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "c4bbbaf4ad81c5116c35ec661b8a6c75d5659e04db1a99971e4c9f846bdedaf7",
+                      "sha256":  "e693347cad08670f0bdbe46d5776e1e7e3e557382f8d97c471e8c4ce72d5f260",
                       "size":  8
                   },
                   {
