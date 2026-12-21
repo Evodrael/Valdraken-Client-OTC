@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.101",
-    "generated":  "2026-12-21T01:09:28-03:00",
+    "version":  "15.30.102",
+    "generated":  "2026-12-21T14:09:02-03:00",
     "count":  13950,
     "files":  [
                   {
@@ -67145,8 +67145,8 @@
                   },
                   {
                       "path":  "mods/game_ressonancia/ressonancia.lua",
-                      "sha256":  "3489825972aef8fab3b3538327c6013d04bfcce476822b0ea15079d51cedaa76",
-                      "size":  25333
+                      "sha256":  "0cc0b2fc8a1c14376dfa692997b84ea9f410921bd2d9fa233a82db980c146735",
+                      "size":  27445
                   },
                   {
                       "path":  "mods/game_ressonancia/ressonancia.otmod",
@@ -67410,8 +67410,8 @@
                   },
                   {
                       "path":  "mods/game_tibia_market/t_market.lua",
-                      "sha256":  "37388ecb28afb38e13d00c470d08e138fe9f1cc2de2e94785c6710d1b9920b55",
-                      "size":  77580
+                      "sha256":  "5b5492223696476ff64d74cc9bd3a25413814cadd6158d07efcf2d466bedf881",
+                      "size":  85454
                   },
                   {
                       "path":  "mods/game_tibia_market/t_market.otmod",
@@ -67420,8 +67420,8 @@
                   },
                   {
                       "path":  "mods/game_tibia_market/t_market.otui",
-                      "sha256":  "fdadbbd6a8f8c9dd7f88f975f8cc29a48ee869b88804fb907a791e57a3b4a676",
-                      "size":  53043
+                      "sha256":  "cfcb764d14fba6ca0683fdd6e741fdce7bbf19d8613d85e1b72c8ac5368992db",
+                      "size":  54847
                   },
                   {
                       "path":  "mods/game_tibia_spelllist/t_spelllist.lua",
@@ -69735,7 +69735,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "4242200da229a95ff3da0b1039723b08ebaaed23e58c5acf94962a3beaa0c271",
+                      "sha256":  "abeb3d18c23f21ed86970fc15d592ae08e9f32b2b92eca12226239863d653b8e",
                       "size":  9
                   },
                   {
