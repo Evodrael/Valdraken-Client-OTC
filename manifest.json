@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.99",
-    "generated":  "2026-12-20T18:38:25-03:00",
-    "count":  13946,
+    "version":  "15.30.100",
+    "generated":  "2026-12-21T01:05:14-03:00",
+    "count":  13950,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64439,6 +64439,26 @@
                       "size":  11963
                   },
                   {
+                      "path":  "mods/game_blessalerta/blessalerta.lua",
+                      "sha256":  "cc48ad111419c6664a987fcb370ff8d393dd47878ea3a0bd33bede2aeb9fdffc",
+                      "size":  4915
+                  },
+                  {
+                      "path":  "mods/game_blessalerta/blessalerta.otmod",
+                      "sha256":  "bc36d720ea0d5cd2778c0ff00d1c4cd9b220b804dfbf734d93c3c8c4efac4263",
+                      "size":  212
+                  },
+                  {
+                      "path":  "mods/game_blessalerta/blessalerta.otui",
+                      "sha256":  "406e5c9d7ccc33fa73680d983007608eb72b6219baa872b592a37d189d2ee552",
+                      "size":  3874
+                  },
+                  {
+                      "path":  "mods/game_blessalerta/images/alerta.png",
+                      "sha256":  "3c863b835ce2bfa0cb4ad5cbba06fe2ae16632cb74d18eae21a0917f099466e8",
+                      "size":  2020
+                  },
+                  {
                       "path":  "mods/game_blessing/blessing.lua",
                       "sha256":  "df1abff0292fbefadde127ed705be6af1084e1135236b00655fd38782b98e4fe",
                       "size":  9961
@@ -68465,8 +68485,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "5f0c466d7790ace0cfbdd6141432581fd8609383bc92b00f1f9e6ebef03033ae",
-                      "size":  2103
+                      "sha256":  "e270afc7707341aabe8c3b23925f3d7448204818d49cc0951d8a4353522f4382",
+                      "size":  2127
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -68710,13 +68730,13 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_extras.lua",
-                      "sha256":  "a298cf2d73aa98e79278eb51bd7e2d1f0d54dad0e7cf3440e41ed7b3bc6e57e9",
-                      "size":  20443
+                      "sha256":  "8057d4f7f46bebd4f5f90bada3d4b3c9884b004a3d64ace96423acac457cd228",
+                      "size":  29994
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_extras.otui",
-                      "sha256":  "975fb0e92d21ece17c1385675a0d77b07bdf620d74770d41d9b118f26addc13d",
-                      "size":  8396
+                      "sha256":  "39956e4a46518953f7edd60bfb811efe2f43d89f9d54fe2ea2262aa9386ded61",
+                      "size":  12017
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_general.lua",
@@ -69005,8 +69025,8 @@
                   },
                   {
                       "path":  "modules/game_npctrade/npctrade.lua",
-                      "sha256":  "8383e9e62c3a7fdcfc957577622129f099ab737f073f81e2f5527dd1df0307c2",
-                      "size":  48952
+                      "sha256":  "03ad2039f311fcd183aabc4e5cf33f342d1ae641fe82efa81fabd4b825bf6981",
+                      "size":  51109
                   },
                   {
                       "path":  "modules/game_npctrade/npctrade.otmod",
@@ -69715,8 +69735,8 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "36c0364600bde2a6e332f460d6eed406bbbb25693517801ae7b1043bec3f60e9",
-                      "size":  8
+                      "sha256":  "dff60b2ef4c9779b525a2ac3db65005610fd3ee2169954c2ba308e2cb98e29b9",
+                      "size":  9
                   },
                   {
                       "path":  "zerobot_profiles/LEIAME.txt",
