@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.100",
-    "generated":  "2026-12-21T01:05:14-03:00",
+    "version":  "15.30.101",
+    "generated":  "2026-12-21T01:09:28-03:00",
     "count":  13950,
     "files":  [
                   {
@@ -68555,8 +68555,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/minibot.lua",
-                      "sha256":  "9df8306e34d3523373819bd3d16af529ec7935e510f19e0235a86eeee71e58b7",
-                      "size":  128880
+                      "sha256":  "f0aaef9acfd8a6da9d93853fb410186ecb6a3e8da328974b96752fb992e9b8e9",
+                      "size":  129151
                   },
                   {
                       "path":  "modules/game_minibot/minibot.otmod",
@@ -68720,13 +68720,13 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_dusts.lua",
-                      "sha256":  "c54f0feab84fffd1d07de17fc4d6c3f014f356c2599db2bde90af9daaa63e721",
-                      "size":  14011
+                      "sha256":  "1208e69e10479f68bf6a1bae1c592ab8c962c8b65bec9141abb7a76d8a1baf76",
+                      "size":  15820
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_dusts.otui",
-                      "sha256":  "0a7c0d8026532149e726ba353b37a117e921794907220dd8f106a7e442e90c2a",
-                      "size":  6516
+                      "sha256":  "5750a707e83652aa1037bdef25bc1c5cf571807bc8f1b0d115e2cfba296f29fe",
+                      "size":  7634
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_extras.lua",
@@ -69735,7 +69735,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "dff60b2ef4c9779b525a2ac3db65005610fd3ee2169954c2ba308e2cb98e29b9",
+                      "sha256":  "4242200da229a95ff3da0b1039723b08ebaaed23e58c5acf94962a3beaa0c271",
                       "size":  9
                   },
                   {
