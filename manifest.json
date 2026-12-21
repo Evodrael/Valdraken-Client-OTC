@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.103",
-    "generated":  "2026-12-21T19:02:15-03:00",
+    "version":  "15.30.104",
+    "generated":  "2026-12-21T21:40:42-03:00",
     "count":  13952,
     "files":  [
                   {
@@ -2040,8 +2040,8 @@
                   },
                   {
                       "path":  "data/images/game/actionbar/equip-preset/valdraken_crest.png",
-                      "sha256":  "08934bdfa24d854e636672c7848c1678b1efeec18ed9bd4d000d0c0a7b46b8a7",
-                      "size":  3916
+                      "sha256":  "c4ca60f631b479e67c46246b11857e10fcba26ae0671497bc67713c91eba8825",
+                      "size":  5096
                   },
                   {
                       "path":  "data/images/game/actionbar/lock-button-1.png",
@@ -10790,8 +10790,8 @@
                   },
                   {
                       "path":  "data/images/game/tutorial/backdrop_crestv.png",
-                      "sha256":  "45e2b499b511ee0d389d69e90ac547fee5dc7cdf2ecb0c9bfd60186d0e07520a",
-                      "size":  4179
+                      "sha256":  "f6abe805c2e1b622f168b1cfed19e6e5679afec3d660bb95c53041328b234213",
+                      "size":  7546
                   },
                   {
                       "path":  "data/images/game/tutorial/backdrop_druid.png",
@@ -67510,13 +67510,13 @@
                   },
                   {
                       "path":  "mods/game_twitch/images/cena-breve.png",
-                      "sha256":  "abfea05d1ead61c048737b101ac73af89fece5dc9223aab173958e29baf2c68c",
-                      "size":  51940
+                      "sha256":  "0d53be0270c621f3d381d7ac97ea551505b92c4478843762b9083b60a33253c9",
+                      "size":  37003
                   },
                   {
                       "path":  "mods/game_twitch/images/cena-volto.png",
-                      "sha256":  "454c5902a10e213009769316490eb7e27e566eff4f5fde15799c907ff8f21cfe",
-                      "size":  46760
+                      "sha256":  "32b93e36fd018b96426984833dc5d64b719ca00e5d224dac4b31ccb27dd30c28",
+                      "size":  32000
                   },
                   {
                       "path":  "mods/game_twitch/images/chave-fora.png",
@@ -67545,13 +67545,13 @@
                   },
                   {
                       "path":  "mods/game_twitch/images/webcam_480.png",
-                      "sha256":  "6c49862bc1fc647c500a70006c5683e45caa55c03c1adf218ccebad4757ea80f",
-                      "size":  1833
+                      "sha256":  "3b5a337a45e3249316f6cfd9da19827a03cfc8109306abe4c599fbe29209c115",
+                      "size":  1630
                   },
                   {
                       "path":  "mods/game_twitch/images/webcam_moldura.png",
-                      "sha256":  "577ccaccadfe2ca83b91fa7c89b540f786de60d1ca6567e506070978910bab43",
-                      "size":  16722
+                      "sha256":  "ea638e06c19b04c9313377bb0e1ecd0cc9254f8ce9bbd0eefb0c38d704596edb",
+                      "size":  8886
                   },
                   {
                       "path":  "mods/game_twitch/twitch.lua",
@@ -68565,8 +68565,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/minibot.lua",
-                      "sha256":  "f0aaef9acfd8a6da9d93853fb410186ecb6a3e8da328974b96752fb992e9b8e9",
-                      "size":  129151
+                      "sha256":  "99df4e822c15e8f2b731ce6df32f20dedf5eca64f371b19b6727d8d26f537aaf",
+                      "size":  139009
                   },
                   {
                       "path":  "modules/game_minibot/minibot.otmod",
@@ -68750,13 +68750,13 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_general.lua",
-                      "sha256":  "357cc98bd755949fbcee59a148c97afee428f86c92ed3f48af60171685865855",
-                      "size":  50723
+                      "sha256":  "26896ee6bbe504faff3cd6f17f4df3ecdf7782003c8e67fea88c17fc4c60d67d",
+                      "size":  52570
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_general.otui",
-                      "sha256":  "1a0ec86e0b3096c669a61dbf3120a4c703a66df0c3698ac698680714f6e16495",
-                      "size":  18796
+                      "sha256":  "c5a930c2740f5730db1c905160c5a9553dd6433e4b383db538715a10ae8310b1",
+                      "size":  19754
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_manashield.lua",
@@ -69745,7 +69745,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "2c005b8b1e391ca0dc7e429cc6e412f571099dfc3031863862b4ecf87fb0c421",
+                      "sha256":  "0ed04cd07d77684ca5eb29bedfd7d9354fa0736a7e861091e47f8d714baaaca6",
                       "size":  9
                   },
                   {
