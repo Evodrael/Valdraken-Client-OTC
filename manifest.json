@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.110",
-    "generated":  "2026-12-22T14:00:07-03:00",
-    "count":  14004,
+    "version":  "15.30.111",
+    "generated":  "2026-12-22T15:10:43-03:00",
+    "count":  14010,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64160,8 +64160,8 @@
                   },
                   {
                       "path":  "mods/client_settings/settings.lua",
-                      "sha256":  "09bba8dc50bac86ac6ee536af049bacfcb6734b6274fd936b690aef5a02f3a59",
-                      "size":  92965
+                      "sha256":  "3041422a4b8881ebcd26d63dad090766b78c79ef08049011f052e0a5455789b5",
+                      "size":  93721
                   },
                   {
                       "path":  "mods/client_settings/settings.otmod",
@@ -66929,6 +66929,11 @@
                       "size":  3266
                   },
                   {
+                      "path":  "mods/game_mare/ambiente.lua",
+                      "sha256":  "61dfc42639659af49cd6375c55dad56981d448ba466a602404c5a695bed4188f",
+                      "size":  6278
+                  },
+                  {
                       "path":  "mods/game_mare/images/arauto.png",
                       "sha256":  "5a4473cf600b1bedce5b747e4fb9173c163613f427f2d0ed702884616a7b2076",
                       "size":  9635
@@ -66980,18 +66985,43 @@
                   },
                   {
                       "path":  "mods/game_mare/mare.lua",
-                      "sha256":  "e4ee3c7e12abc2f04f0a97698c31513ca4f3f75cc81f5dc603d43a47fad672c0",
-                      "size":  12956
+                      "sha256":  "446579b53ff26942a9200df177ccc789ddb212c4b97b68ea55be2413202f2781",
+                      "size":  13260
                   },
                   {
                       "path":  "mods/game_mare/mare.otmod",
-                      "sha256":  "d9328dc304252a4fb78553549be322937b67f96c70cf62dd90319eb295c5fa8c",
-                      "size":  235
+                      "sha256":  "e2e322e7f128b7a278d263d00f574697c3db4988de53519cdec64f788d115918",
+                      "size":  245
                   },
                   {
                       "path":  "mods/game_mare/mare.otui",
-                      "sha256":  "57654b9c541668b7efdf3dc41c5201dcd6b20ef0fd1bbc4f51ad024eb2222f35",
-                      "size":  11540
+                      "sha256":  "f3818a48f9f045cdc9477c61471e030921554645ee5ff9d8cc96bf31f8bc4b69",
+                      "size":  12503
+                  },
+                  {
+                      "path":  "mods/game_mare/sons/arauto.ogg",
+                      "sha256":  "b1143cb1289a81cd10c0e8de0b6f5a393cd12a6b1d6fa302a31a7a3d015c3a2b",
+                      "size":  901366
+                  },
+                  {
+                      "path":  "mods/game_mare/sons/calma.ogg",
+                      "sha256":  "e3765721d62d3e9fe6c1ab736ec07fd6af93e73d156b915ca533ebec80fbd84b",
+                      "size":  922283
+                  },
+                  {
+                      "path":  "mods/game_mare/sons/emboscada.ogg",
+                      "sha256":  "4b97628dc646242c2ebacb20702dbf5e9b12fe8700b4e5adecb1ccda6075eb3d",
+                      "size":  51173
+                  },
+                  {
+                      "path":  "mods/game_mare/sons/supressao.ogg",
+                      "sha256":  "f8584a2524a34fc91958d3f5dedc41f7289f74929c3b4f5a921ee635705f8c05",
+                      "size":  52139
+                  },
+                  {
+                      "path":  "mods/game_mare/sons/tensa.ogg",
+                      "sha256":  "4a184715b936600042e5e8edd76c478b34984fb8a1dc5064a16524f714a6feb9",
+                      "size":  898131
                   },
                   {
                       "path":  "mods/game_memlog/memlog.lua",
@@ -69990,13 +70020,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "9981d609b60c01332d794504e2dc633f0f2673ca5257ee01d77feaee13186114",
-                      "size":  44141568
+                      "sha256":  "e76e1eef3c2cd2cbfe7ce557cf4629d9f84f0cc037366de5e87c9244ca9a5846",
+                      "size":  44501504
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "d6e94617d88254db3cc09da5a67499b02dc1f0c860a27a9f83a8d952a3b34c67",
-                      "size":  36330496
+                      "sha256":  "5f0ed086f2f81467c00ad727c800e3cf213e47c628f281e883c3c89459c9b5e6",
+                      "size":  36690944
                   },
                   {
                       "path":  "resources/banner.png",
@@ -70005,7 +70035,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "9bd6d9fc338a93e979ea9b2bed3363442b0a5689a38833bc32394c1d96cdae8b",
+                      "sha256":  "460ba84970c3c031e0fd1a233869c0ad78bbc2b699110c48ad2ce18e1e34e69c",
                       "size":  9
                   },
                   {
