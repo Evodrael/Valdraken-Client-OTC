@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.104",
-    "generated":  "2026-12-21T21:40:42-03:00",
+    "version":  "15.30.105",
+    "generated":  "2026-12-22T01:37:39-03:00",
     "count":  13952,
     "files":  [
                   {
@@ -67420,8 +67420,8 @@
                   },
                   {
                       "path":  "mods/game_tibia_market/t_market.lua",
-                      "sha256":  "5b5492223696476ff64d74cc9bd3a25413814cadd6158d07efcf2d466bedf881",
-                      "size":  85454
+                      "sha256":  "11c0c14d893525a8c6ffd30d83b2d6c58d1ff6d513f234a2226c9b07923fef6d",
+                      "size":  91630
                   },
                   {
                       "path":  "mods/game_tibia_market/t_market.otmod",
@@ -68510,8 +68510,8 @@
                   },
                   {
                       "path":  "modules/game_inventory/inventory.lua",
-                      "sha256":  "c9026dcd09b1c8a52e330d97a7308e32d85c1fc5cfc79987a2b7a93ad53dad98",
-                      "size":  27554
+                      "sha256":  "14a0dec8c019e6f88d894e03f26b5bed7db44bf71ecefca5e93a8f84215e9e74",
+                      "size":  27663
                   },
                   {
                       "path":  "modules/game_inventory/inventory.otmod",
@@ -68565,8 +68565,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/minibot.lua",
-                      "sha256":  "99df4e822c15e8f2b731ce6df32f20dedf5eca64f371b19b6727d8d26f537aaf",
-                      "size":  139009
+                      "sha256":  "29516c9543e39ae2dd576897f1855e333151ff77d62e4d9542d23d43ed1e6499",
+                      "size":  139277
                   },
                   {
                       "path":  "modules/game_minibot/minibot.otmod",
@@ -68755,8 +68755,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_general.otui",
-                      "sha256":  "c5a930c2740f5730db1c905160c5a9553dd6433e4b383db538715a10ae8310b1",
-                      "size":  19754
+                      "sha256":  "df70309a40c482d0972cde086f49eed1455ada81945478e7f174b884dbbdfc68",
+                      "size":  19879
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_manashield.lua",
@@ -69745,7 +69745,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "0ed04cd07d77684ca5eb29bedfd7d9354fa0736a7e861091e47f8d714baaaca6",
+                      "sha256":  "db58490f8877bd6c474f15b3e54f1efe5cbc043e11a963a37009bcb4efe58b10",
                       "size":  9
                   },
                   {
