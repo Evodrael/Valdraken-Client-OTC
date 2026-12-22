@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.106",
-    "generated":  "2026-12-22T02:15:55-03:00",
-    "count":  13956,
+    "version":  "15.30.107",
+    "generated":  "2026-12-22T03:54:14-03:00",
+    "count":  13959,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -66579,6 +66579,21 @@
                       "size":  4849
                   },
                   {
+                      "path":  "mods/game_itemcard/itemcard.lua",
+                      "sha256":  "dd98f4ae073f6cfc0738e51a0ef9ce4d8341f41b8a6a3849e303cc171929a582",
+                      "size":  16588
+                  },
+                  {
+                      "path":  "mods/game_itemcard/itemcard.otmod",
+                      "sha256":  "fd7baf043924c8f70650b008c7c026374ef45580702494e6100cac61438f5a2d",
+                      "size":  266
+                  },
+                  {
+                      "path":  "mods/game_itemcard/itemcard.otui",
+                      "sha256":  "a674a4d952a16be9ab20dbd6b2410ace5576cf8220b6383fab1886ab7d869242",
+                      "size":  4366
+                  },
+                  {
                       "path":  "mods/game_legendary/images/button-grey-down.png",
                       "sha256":  "24463ae122127251539703fdc25ad25f0e0756f79b6fd1d36fb26e46095360e1",
                       "size":  5907
@@ -68380,8 +68395,8 @@
                   },
                   {
                       "path":  "modules/game_console/classes/Message.lua",
-                      "sha256":  "7db8b5b18e14b318c5b08e00dbeee78dcce0417539b2be39d3f0addd3311a798",
-                      "size":  13084
+                      "sha256":  "f86e227917f0c0073aa21da78da254a81df46d002e00e9710a6dace74fbd37b2",
+                      "size":  13469
                   },
                   {
                       "path":  "modules/game_console/classes/TabMessages.lua",
@@ -68395,8 +68410,8 @@
                   },
                   {
                       "path":  "modules/game_console/console.lua",
-                      "sha256":  "a5b6ef94eb1873ec7bf3eb2b97dcf74da9e04ecefee57c58382f45aae0c0b7af",
-                      "size":  16779
+                      "sha256":  "13dabe06a1d01bea4799ccd4015a7015de0863e2ba35e52fcbac6ed18e06473a",
+                      "size":  17125
                   },
                   {
                       "path":  "modules/game_console/console.otmod",
@@ -68515,8 +68530,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "e270afc7707341aabe8c3b23925f3d7448204818d49cc0951d8a4353522f4382",
-                      "size":  2127
+                      "sha256":  "1c34351a056eb8802cc1f7e865fdc04e120dd46f2de4f9e1681c0fb9e1c412ba",
+                      "size":  2148
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -69765,7 +69780,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "432c3ece1126145802c1957cd2bdc443c13207d928f1091187a0222cc773053a",
+                      "sha256":  "2d7c80398526d4363a93eb533352f4c24b2f3d3c0e1187b7c63f0c560e646dfe",
                       "size":  9
                   },
                   {
