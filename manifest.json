@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.107",
-    "generated":  "2026-12-22T03:54:14-03:00",
+    "version":  "15.30.108",
+    "generated":  "2026-12-22T04:41:36-03:00",
     "count":  13959,
     "files":  [
                   {
@@ -66580,8 +66580,8 @@
                   },
                   {
                       "path":  "mods/game_itemcard/itemcard.lua",
-                      "sha256":  "dd98f4ae073f6cfc0738e51a0ef9ce4d8341f41b8a6a3849e303cc171929a582",
-                      "size":  16588
+                      "sha256":  "0c63b2df36333f3ff65cddda266eafc609b7966f322b39564a43a17ee42ac81c",
+                      "size":  18968
                   },
                   {
                       "path":  "mods/game_itemcard/itemcard.otmod",
@@ -66590,8 +66590,8 @@
                   },
                   {
                       "path":  "mods/game_itemcard/itemcard.otui",
-                      "sha256":  "a674a4d952a16be9ab20dbd6b2410ace5576cf8220b6383fab1886ab7d869242",
-                      "size":  4366
+                      "sha256":  "848dca5079b4630e74077bf0cf541dcad528e64ba788adbaf60fb2d648d08229",
+                      "size":  4623
                   },
                   {
                       "path":  "mods/game_legendary/images/button-grey-down.png",
@@ -69780,7 +69780,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "2d7c80398526d4363a93eb533352f4c24b2f3d3c0e1187b7c63f0c560e646dfe",
+                      "sha256":  "698466ccebd713571547ab19b5325fc35d53d01b5d2b76ddd823e8ec850e2fb7",
                       "size":  9
                   },
                   {
