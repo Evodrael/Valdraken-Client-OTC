@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.111",
-    "generated":  "2026-12-22T15:10:43-03:00",
-    "count":  14010,
+    "version":  "15.30.112",
+    "generated":  "2026-12-22T16:32:02-03:00",
+    "count":  14069,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -67439,14 +67439,309 @@
                       "size":  10753
                   },
                   {
+                      "path":  "mods/game_ressonancia/images/trilha/fundo.png",
+                      "sha256":  "1ae47e9774fe4db430cc9885ec6b0edee88f0af9207fb45aebaeb2694eff2475",
+                      "size":  27065
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/icone-deathecho.png",
+                      "sha256":  "ea2fc5d5ade83be1b1ff6efeb9099aa8da5f0b13497c7fbe2adf6e8f3fe67a0b",
+                      "size":  4110
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/icone-divinebarrage.png",
+                      "sha256":  "7197d19449d25a62170fa24db2c03c9ff85115271b32ab4bb414b2f640c08c1e",
+                      "size":  3960
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/icone-forkedglacier.png",
+                      "sha256":  "5d4e1f76b0eae061a12c3ce76a53217b18e4ec88f085283706d4551b16f106b9",
+                      "size":  5012
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/icone-shieldslam.png",
+                      "sha256":  "5154ba932c8fe138737d53becd3424fdadb3ad0d80fe5e46d57286bfdee05056",
+                      "size":  4212
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/icone-thousandfistblows.png",
+                      "sha256":  "196d2691176ef69170cc0c868802f704f03fe6d05f8f63475c975eda9bb1742e",
+                      "size":  4825
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-g-B.png",
+                      "sha256":  "d07ebcea14a9facd3f6ae374f2ced329a88c4580838537cdc803ec1375ea5b7e",
+                      "size":  6767
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-g-E.png",
+                      "sha256":  "0983f4ce058a6701aeee8676e4aa9b45baab27cf40862689d9c04849b86abb5c",
+                      "size":  6936
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-g-F.png",
+                      "sha256":  "63e7d034e3d30d8b632c6bc7b52ef03cdc09083bae5bd7a425cb1dca52d1a29b",
+                      "size":  6258
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-g-off.png",
+                      "sha256":  "6e1d70845c6f95bcfb907040785587e01b33f5a5d03efa221dbbe232a47aa9ce",
+                      "size":  2755
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-g-ok.png",
+                      "sha256":  "dcfec38a0e1ac875fec024be1cf030a726d29ecfd3dfeda41dea8d6c6758ae3d",
+                      "size":  3138
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-g-P.png",
+                      "sha256":  "afc751d1e27dc31fd3956810ce0024fbcace03e128aa95bd93e5bd02a63f5faa",
+                      "size":  7039
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-k-B.png",
+                      "sha256":  "4bf3c508f6f26cb06adaec035cd7d437c00a4894a53b9f392b68fa0799fee00d",
+                      "size":  4363
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-k-E.png",
+                      "sha256":  "fba32c38f36fda9ec32fd34faf95a7e479756f4c9952a8a023b0ab7ca0fa77c3",
+                      "size":  4658
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-k-F.png",
+                      "sha256":  "184b8cfdbbd25eb09e359ff0bb6cc9ba1b27b4ce255dcacd9587d2da8e06af4c",
+                      "size":  4010
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-k-off.png",
+                      "sha256":  "02739674666426edce0ae1a261e39d77736080ad6b11f0139c58e26510870646",
+                      "size":  1432
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-k-ok.png",
+                      "sha256":  "deab29377c8cad49c99f90d17de0e9481f7fa9bd5a6e72facb6a4a20727ef553",
+                      "size":  1578
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-k-P.png",
+                      "sha256":  "a1c727f058969aa7be888ee58c1c91d9919217fcf75bf51eae395e61ee16d897",
+                      "size":  4470
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-p-B.png",
+                      "sha256":  "4ca17e9f0339062b081afff1889fd37b6ae3600cffa65a39e3c30529c846178e",
+                      "size":  5306
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-p-E.png",
+                      "sha256":  "26a0a93cc4685242721d17bfb0b3b60fd7d540c142b08d6151d3db1fe85dc0e2",
+                      "size":  5407
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-p-F.png",
+                      "sha256":  "c66a65b8dc2684144df30d42d3368acf43dd79268281c898d9d7a4fe00d453d8",
+                      "size":  4879
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-p-off.png",
+                      "sha256":  "a0b78de5de9d75e30b2fd0df8108dd4c2912db81d9e11b4364086b6d87bf67b6",
+                      "size":  2100
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-p-ok.png",
+                      "sha256":  "9043b8631716659180bdf1addd0472c488a721efda21d2ac829fc69086316d4c",
+                      "size":  2301
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/no-p-P.png",
+                      "sha256":  "9fabcf312cf134b6da5dd4dabf03ae6526c7f00d59b87597529e5e1a7c23452f",
+                      "size":  5471
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-B1-B2.png",
+                      "sha256":  "4fd1b28c12d705deac9531a6fc5d7059d47ffb238da02e9a489d4457efb9500c",
+                      "size":  468
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-B2-B3.png",
+                      "sha256":  "588bad8c0129126f3b0b64ca67e8d89b079aeaebc79d99fefae7a9b3c00f25bf",
+                      "size":  1926
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-B2-B4.png",
+                      "sha256":  "631f66601f5bf8b3f4dbb6872448091afd1fd8c885163452314a968fadcf5feb",
+                      "size":  1946
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-B3-B5.png",
+                      "sha256":  "631f66601f5bf8b3f4dbb6872448091afd1fd8c885163452314a968fadcf5feb",
+                      "size":  1946
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-B4-B5.png",
+                      "sha256":  "588bad8c0129126f3b0b64ca67e8d89b079aeaebc79d99fefae7a9b3c00f25bf",
+                      "size":  1926
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-B4-FB.png",
+                      "sha256":  "2550d5095b6a3a78b58c772dfb74fff8d4893c6b4b4163d75b4b1c8be62cf3bc",
+                      "size":  1349
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-B5-B6.png",
+                      "sha256":  "55849b9f0b13d8fb5f6188406ba59521884d3e7c6dc71b711104a0561b86d309",
+                      "size":  470
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-BE-B3.png",
+                      "sha256":  "73be17c1081fe55d4baac43a4400984bbb7166d09ed9209e2ac35505268e6668",
+                      "size":  1376
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-C-B1.png",
+                      "sha256":  "bbcced55f8145e18ae9e91938318b8f9ed9f92a6e7e68fb2fdffd43e4af75768",
+                      "size":  337
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-C-E1.png",
+                      "sha256":  "a5d5e8c00d26bf0751aee83b30cb273265f1f050d35d99922ec2c88675048ebf",
+                      "size":  2897
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-C-F1.png",
+                      "sha256":  "4d9bb13785efed7024547fc5b5521815959dc6b937d7889735e997e04fb59058",
+                      "size":  2370
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-E1-E2.png",
+                      "sha256":  "498734409860c5a88523dd0e13eb30d9decf91cb3d5c28a5d53b1b022ae86dc3",
+                      "size":  463
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-E2-E3.png",
+                      "sha256":  "a92b4d8a3987a04a0d81e8156ac458fba0f48ac1d102ba71d0bb5e40aee9fdb0",
+                      "size":  1931
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-E2-E4.png",
+                      "sha256":  "4eda7ee9974fdabd0181379c175a662b14f136389f3e9d38d5929eb1c0029a4d",
+                      "size":  2069
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-E3-E5.png",
+                      "sha256":  "4eda7ee9974fdabd0181379c175a662b14f136389f3e9d38d5929eb1c0029a4d",
+                      "size":  2069
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-E4-BE.png",
+                      "sha256":  "2550d5095b6a3a78b58c772dfb74fff8d4893c6b4b4163d75b4b1c8be62cf3bc",
+                      "size":  1349
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-E4-E5.png",
+                      "sha256":  "a92b4d8a3987a04a0d81e8156ac458fba0f48ac1d102ba71d0bb5e40aee9fdb0",
+                      "size":  1931
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-E5-E6.png",
+                      "sha256":  "d6b40c7d771401b5b1cad85e19ac1aa2424137f678c39baf1fde48b209ecbcb7",
+                      "size":  463
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-EF-E3.png",
+                      "sha256":  "386cc21104353ac5377d21199647da693b15e7b84e061818a26bce1d9343d416",
+                      "size":  1506
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-F1-F2.png",
+                      "sha256":  "b442f3b2b3b1a1501cee1c809f83d704109aaa8f71d65b125d7ca01d32438f5b",
+                      "size":  404
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-F2-F3.png",
+                      "sha256":  "fc4464603d777d2ec045a5384883b8de4b8fdd09369d9e1829bee23e63705717",
+                      "size":  1454
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-F2-F4.png",
+                      "sha256":  "1ada996d849257a0ab95475f318853e6f5ce64c23fee218ae8e0688d74caead3",
+                      "size":  1470
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-F3-F5.png",
+                      "sha256":  "1ada996d849257a0ab95475f318853e6f5ce64c23fee218ae8e0688d74caead3",
+                      "size":  1470
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-F4-EF.png",
+                      "sha256":  "49261e579387950948033ecff8d39e266b461d218bedf79a4814c60fac020a40",
+                      "size":  1520
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-F4-F5.png",
+                      "sha256":  "fc4464603d777d2ec045a5384883b8de4b8fdd09369d9e1829bee23e63705717",
+                      "size":  1454
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-F5-F6.png",
+                      "sha256":  "d1ce9c2606e2a43e206cd010e2c9e7d9263c84bb28429c34756630c0d83060f0",
+                      "size":  405
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/on-FB-F3.png",
+                      "sha256":  "73be17c1081fe55d4baac43a4400984bbb7166d09ed9209e2ac35505268e6668",
+                      "size":  1376
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/sel-g.png",
+                      "sha256":  "fb81c256821f4487fb8a311480b0b21ef978920d69211428d704ee5db982e7ad",
+                      "size":  1725
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/sel-k.png",
+                      "sha256":  "6c522c1b197ab9e2e9b42fba9f97c5cac12cd61befd3b22864c9457ecffa0c39",
+                      "size":  653
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/sel-p.png",
+                      "sha256":  "0cd13e02cbf2092b1665b814939b5c794543c01fa4bf353b772851e6382835bd",
+                      "size":  1424
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/sp-deathecho.png",
+                      "sha256":  "e4896a415125c31921878bcb2844f7eb67924a494ce263bbbf4c6650f039af02",
+                      "size":  7907
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/sp-divinebarrage.png",
+                      "sha256":  "64a55a50c3f2f91bf28e86f399816c97de1335172170198c1e6a9b90ac79d417",
+                      "size":  7749
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/sp-forkedglacier.png",
+                      "sha256":  "0fd3e03c1c2d80ee5d29732c75770865f972a3aa979cbc138e2aed40b682ad78",
+                      "size":  10006
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/sp-shieldslam.png",
+                      "sha256":  "e0890eb29319a9c1068cc9ffbf8fa7a634281ada4294c15c5c735fc7dc097f86",
+                      "size":  7884
+                  },
+                  {
+                      "path":  "mods/game_ressonancia/images/trilha/sp-thousandfistblows.png",
+                      "sha256":  "33117720f7d2e322126c54f8bb80be9e6a806e30272f795dac471e665cc378d1",
+                      "size":  9624
+                  },
+                  {
                       "path":  "mods/game_ressonancia/images/trocar.png",
                       "sha256":  "5214c1122871ccd92e4b347256bee078495ab00030969af0c4f2ddedb1d0f32c",
                       "size":  10580
                   },
                   {
                       "path":  "mods/game_ressonancia/ressonancia.lua",
-                      "sha256":  "0cc0b2fc8a1c14376dfa692997b84ea9f410921bd2d9fa233a82db980c146735",
-                      "size":  27445
+                      "sha256":  "97b1884b55c699e0774ce6a128d8f3e488d549edd31d8f387f4f0698e15c17d2",
+                      "size":  24805
                   },
                   {
                       "path":  "mods/game_ressonancia/ressonancia.otmod",
@@ -67455,8 +67750,8 @@
                   },
                   {
                       "path":  "mods/game_ressonancia/ressonancia.otui",
-                      "sha256":  "b4f7697626f8b9d29516c1bb8ea3ed35c1a24a78d8992b2d88a1bede154c5c24",
-                      "size":  13212
+                      "sha256":  "c440198b9f4c72527d6b803ee83aed7f32c9c8bdfb7af7d2b052c987273cf137",
+                      "size":  12313
                   },
                   {
                       "path":  "mods/game_rewardclean/rewardclean.lua",
@@ -70035,7 +70330,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "460ba84970c3c031e0fd1a233869c0ad78bbc2b699110c48ad2ce18e1e34e69c",
+                      "sha256":  "d6863e2e8ca278dccb82223665cd23623d9214014ba9c8ea6b28a517cb542184",
                       "size":  9
                   },
                   {
