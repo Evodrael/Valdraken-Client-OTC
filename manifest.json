@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.109",
-    "generated":  "2026-12-22T12:06:49-03:00",
-    "count":  13959,
+    "version":  "15.30.110",
+    "generated":  "2026-12-22T14:00:07-03:00",
+    "count":  14004,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -19244,11 +19244,6 @@
                       "size":  5862801
                   },
                   {
-                      "path":  "data/things/1530/appearances-77ffa9db00be074503301114e52cd62e6f13220142740513543e52a356b1891f.dat",
-                      "sha256":  "77ffa9db00be074503301114e52cd62e6f13220142740513543e52a356b1891f",
-                      "size":  5963565
-                  },
-                  {
                       "path":  "data/things/1530/appearances-7c8ff36790e10d4c863d9a413f7ac75798fce204878f032c8954b3408d2ee6bc.dat",
                       "sha256":  "7c8ff36790e10d4c863d9a413f7ac75798fce204878f032c8954b3408d2ee6bc",
                       "size":  5860921
@@ -19262,6 +19257,11 @@
                       "path":  "data/things/1530/appearances-95a423c8286436d082d71b9cf6696b6618708937872c51b5be4642776f21ea75.dat",
                       "sha256":  "95a423c8286436d082d71b9cf6696b6618708937872c51b5be4642776f21ea75",
                       "size":  5877643
+                  },
+                  {
+                      "path":  "data/things/1530/appearances-9f59b0593521c9d840c9dbadf9961a988b518b510735b69fd46a6e58e7e9c9e1.dat",
+                      "sha256":  "9f59b0593521c9d840c9dbadf9961a988b518b510735b69fd46a6e58e7e9c9e1",
+                      "size":  5963990
                   },
                   {
                       "path":  "data/things/1530/appearances-c372dd52165d68e0d8b6ac29c51256d3a77a03afcb2f9d964fb415e7158d2006.dat",
@@ -19300,8 +19300,8 @@
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "131a4d3fe3509082f5aea741eeba4db901ff686d6fa2c30ba2e1dd18b275b3ad",
-                      "size":  1529089
+                      "sha256":  "067ddf64c274508214978a141540791b2429a426645027bc3b652e78181c61b7",
+                      "size":  1529309
                   },
                   {
                       "path":  "data/things/1530/map-9659e863947ccbb026784b5f617c21ed97ab2e1493f7333c74f222f7c115b14c.dat",
@@ -26647,6 +26647,11 @@
                       "path":  "data/things/1530/sprites-12b9615b07a420e489bf1a6da0368b6504e5d65bf7600b2aa957ba2b64259752.bmp.lzma",
                       "sha256":  "63f477ff2c040b28e7bdf417e30764dbdc20e3609a46ec1e287694afde9973ad",
                       "size":  129712
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-12bdeb21a51a4c34753e43e4819581e34d3a9c6cda03263866ca0ae5e4857863.bmp.lzma",
+                      "sha256":  "5aeb3dc0f205abce5a7c33a9768b1badda0bae7bb753ea0cc613a3fd93ab30df",
+                      "size":  8857
                   },
                   {
                       "path":  "data/things/1530/sprites-12be67e70bb4a2d046072f4624d13b2407bf6aa789997a6c2dce600348871e2a.bmp.lzma",
@@ -64435,8 +64440,8 @@
                   },
                   {
                       "path":  "mods/game_bigorna/bigorna.lua",
-                      "sha256":  "a6302d5d0388798a6e7dd806788e64d0b33d2650e137bfd6b821daf29b3b27c3",
-                      "size":  14472
+                      "sha256":  "d3bc9e6b1b3d74b0642fb477c5a94ac789c795de9523caaef6086a48ef07fa96",
+                      "size":  18529
                   },
                   {
                       "path":  "mods/game_bigorna/bigorna.otmod",
@@ -64445,8 +64450,228 @@
                   },
                   {
                       "path":  "mods/game_bigorna/bigorna.otui",
-                      "sha256":  "c08f52fe8c7b1f41b8def0020601e018a41226e4e34ea01f6c02370216e52a4a",
-                      "size":  11963
+                      "sha256":  "c685355a53215bd763e26a4184b1a9dc11b594ae1e770b47009cd9477f100dcd",
+                      "size":  11293
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/botao-off.png",
+                      "sha256":  "341e1886c038538637074d278fa35b4b5f02f8744076340e4450a20a745b628e",
+                      "size":  7265
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/botao-on.png",
+                      "sha256":  "6245e6efc9f1c1238bad63cc60bac5d84d26507c331ed7f9e18b199a95dc5c09",
+                      "size":  5442
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/ceu-aurea.png",
+                      "sha256":  "01cd6db4651f625642db1e1b9d79eb747d916d51350b043638c8ea353aefe733",
+                      "size":  153699
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/ceu-umbral.png",
+                      "sha256":  "521ff4cbc41a58de732345bb27c4829864b11a8a1978856c99a86de65b303c11",
+                      "size":  154316
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/ceu-vazio.png",
+                      "sha256":  "231fbbd0a307f47bac3c99bea1a61ac7308497c13fc0ce91999f1d0d13cfe161",
+                      "size":  153121
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/confirma-aurea.png",
+                      "sha256":  "619169ac72bb41d42ced151c67dac680b4d7a247ceff76dd72fc1fcf6d5812c2",
+                      "size":  82042
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/confirma-umbral.png",
+                      "sha256":  "d06b3b3a27f77be6aa6ddfbb7df988ec50e852a8e10b0596946705c8fe161890",
+                      "size":  82222
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/confirma-vazio.png",
+                      "sha256":  "5b7b9024b2bdf5325fd7a464abb9cf5b617c6c85de4ef4bf32d2bd8346298190",
+                      "size":  81992
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/disco-aurea.png",
+                      "sha256":  "fd8af41c3b49abdda0819142b38549b6bd3b2f966ad9dd0f4b0dac2585638ad4",
+                      "size":  19202
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/disco-umbral.png",
+                      "sha256":  "14d2396d82baa10c75138fa5cac848e6b9530faf37d4c83bfd8a1dc6e70a4ccb",
+                      "size":  19639
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/disco-vazio.png",
+                      "sha256":  "574825f81d21f024749216b29fd2d41a9cc27e9822598f009f1f642b892ce343",
+                      "size":  19343
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/falta-3-1.png",
+                      "sha256":  "a80562d935d809751adeeef2fcd81be55b93d6d2731fb802f7a18f81bb5cb10a",
+                      "size":  1353
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/falta-3-2.png",
+                      "sha256":  "1601ae231153e58a405949f5d7ffa6fdec1d119169f4aa84d35621ff724718a8",
+                      "size":  2424
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/falta-3-3.png",
+                      "sha256":  "7c22273fe848d7c0030f8838da16e90f578f128d293833d91d4c749028f937d4",
+                      "size":  2477
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/falta-4-1.png",
+                      "sha256":  "1062935aa1bce767232e95d8e2eb636ea7c98ce02d7d1c14ea68e29065aff6ce",
+                      "size":  1881
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/falta-4-2.png",
+                      "sha256":  "76c891fe45b000ba1b312bedfe9426a59164672f9451898ea89d95720e2bdbc3",
+                      "size":  1878
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/falta-4-3.png",
+                      "sha256":  "bb328f7cba9d512165836fa2103f85602cfc586d998f45cdbc3564f7b9849723",
+                      "size":  1911
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/falta-4-4.png",
+                      "sha256":  "9a9acfadab71eadedb3545b6ab69714ddbf892ce33f48490d457759f6cea0b2d",
+                      "size":  1862
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/feita-aurea.png",
+                      "sha256":  "c91a9c185a6956c3a4e4b8bb75a8ddef916b5e3f89af474601a4f28d70c64cae",
+                      "size":  141588
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/feita-umbral.png",
+                      "sha256":  "e47622c3b8898fbf88ee020e8a118051543056d8112703bb6c70b4a9d4565efe",
+                      "size":  140358
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/feita-vazio.png",
+                      "sha256":  "3ab11515db59b11e384393499b3c8e02fd195e456e22dd88684565047e3bb2f0",
+                      "size":  140968
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-aurea-3-1.png",
+                      "sha256":  "9155e5f4f6a0f8b05c985c11d94642bee4294f981813e2524ba5f1d16c76cf95",
+                      "size":  4708
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-aurea-3-2.png",
+                      "sha256":  "22895a5a710eaddb98ab5528e5c12ab9ebfe815082890ffc6e5b19f1e60ef552",
+                      "size":  3492
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-aurea-3-3.png",
+                      "sha256":  "c4a23271c825c49a4aebcdab7138f3c056ae0dada878bc27f127e03ef5418bcf",
+                      "size":  6785
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-aurea-4-1.png",
+                      "sha256":  "6b3ba6011b951c9ff5db8bffbb13e176f45fae006c83f4139bafee4534125a11",
+                      "size":  1807
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-aurea-4-2.png",
+                      "sha256":  "7ab0c26fff9e304b5535b2210901d0ecc6c89b0d6eb49b8abb1e520621c494d7",
+                      "size":  1379
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-aurea-4-3.png",
+                      "sha256":  "787b2831fd6134a52d186166d44571c176093377fe3621b3d0250977be2beeb4",
+                      "size":  1804
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-aurea-4-4.png",
+                      "sha256":  "b1fe3fd28cf784422b9b6ca04572e372e8bb9731a9327f1f3dc0e29f000674be",
+                      "size":  1423
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-umbral-3-1.png",
+                      "sha256":  "4ab8c280187fa6bd278375868d0fcfa881087437538a8d171f5e15701debf2ec",
+                      "size":  4699
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-umbral-3-2.png",
+                      "sha256":  "b7fc302127c1ea6e960cc376bc6271c9bbbdc9152141f395d086a47be77ca355",
+                      "size":  3516
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-umbral-3-3.png",
+                      "sha256":  "74f9a497398d365c679c98ada6608a0ece8573b4124bdb8d7c2759a38fb529ff",
+                      "size":  6810
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-umbral-4-1.png",
+                      "sha256":  "6bc045cdad536287b2d90662971c1df385bd3a8ee7a830988143c1fb30cd7bf0",
+                      "size":  1795
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-umbral-4-2.png",
+                      "sha256":  "7ca3ddf9b944e8058165ed811f3364bf77a351ace8b0dd7aad1ca45c1ff5c3d3",
+                      "size":  1458
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-umbral-4-3.png",
+                      "sha256":  "b1fd769a5e13f9583a8c98ea694a46171f69fc5904badaaf792f14473005b7a3",
+                      "size":  1806
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-umbral-4-4.png",
+                      "sha256":  "17bec258c031143a39bb5932ad37b34ceb6875c70764d9ef643e4fb4c17304c8",
+                      "size":  1417
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-vazio-3-1.png",
+                      "sha256":  "2546fb3252a715ed0fd05e4e91c792618d1428c8b8e996d59348d93eb46c06db",
+                      "size":  4659
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-vazio-3-2.png",
+                      "sha256":  "afe2fd90aab32070353c5e5ce6d07410e276c134885bc3a1fe31b709afbbf7cd",
+                      "size":  3146
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-vazio-3-3.png",
+                      "sha256":  "956736b5ab55d4af0e67f56b0ebbaed76f033932687e521bcca9f0408fb29d06",
+                      "size":  6524
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-vazio-4-1.png",
+                      "sha256":  "06b205716e3a936e122263433361a1647f6aa0d3f5bf93b310e6cff87f00b700",
+                      "size":  1745
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-vazio-4-2.png",
+                      "sha256":  "c54fd2424bcac5606f9fc9e040cea5494ea2ce0a6b6950aa46115d14f74ee081",
+                      "size":  1502
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-vazio-4-3.png",
+                      "sha256":  "c7253fc6c9b4be9347a8a58f8998dee175eabdcc854c766acdd5629499ea876d",
+                      "size":  1726
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/linha-vazio-4-4.png",
+                      "sha256":  "5d0e2202d3c43a7d881dc8b108cd0194cab4b228c050345145ef36cbfc8d502f",
+                      "size":  1530
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/no-falta.png",
+                      "sha256":  "9d1fee74490e33fdc0bb8c6b8e7b221a16c91eb956983fd85dbc906b46970d4c",
+                      "size":  4791
+                  },
+                  {
+                      "path":  "mods/game_bigorna/images/no-ok.png",
+                      "sha256":  "36bfd912e4c0ea2493a4e809eb399ebbc2a5e59c9b5b5724b932fd435da08f63",
+                      "size":  4876
                   },
                   {
                       "path":  "mods/game_blessalerta/blessalerta.lua",
@@ -69780,7 +70005,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "47333f3082841331e580fbd4367c66926209c424e53e7acc85c2b8b5667dcf53",
+                      "sha256":  "9bd6d9fc338a93e979ea9b2bed3363442b0a5689a38833bc32394c1d96cdae8b",
                       "size":  9
                   },
                   {
