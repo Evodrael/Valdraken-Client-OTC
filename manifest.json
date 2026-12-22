@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.105",
-    "generated":  "2026-12-22T01:37:39-03:00",
-    "count":  13952,
+    "version":  "15.30.106",
+    "generated":  "2026-12-22T02:15:55-03:00",
+    "count":  13956,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64725,8 +64725,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "ff4509206d70c6ebb2188f8e992a082f7f96a2537e74f3546c1294bdd8ceb92b",
-                      "size":  49973
+                      "sha256":  "12aa922bd60556c54297760eaaeea81eb9cca9c346e1b239ef111e2521925956",
+                      "size":  51941
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -64735,8 +64735,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.otui",
-                      "sha256":  "af319d8e1117f2b83275729e905b3a788637f417ddbf9b90187dd40de40917f9",
-                      "size":  24104
+                      "sha256":  "9b10a85461c1c8acdde97040ba248e368e20ec1e5b5538f78a81301c0818e1cd",
+                      "size":  24725
                   },
                   {
                       "path":  "mods/game_central/images/botoes/agenda.png",
@@ -64807,6 +64807,26 @@
                       "path":  "mods/game_central/images/botoes/guild.png",
                       "sha256":  "af34b9f4b32edae4efd2808fbfd791c4145ce8931024cb13f5f8e2e2e3f2a0f7",
                       "size":  1133
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/info-casa.png",
+                      "sha256":  "4254dc22e0c52e0e03ef57169a1ac694e0c2d5c0c16db769d0a59d66f387f9a4",
+                      "size":  1115
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/info-conta.png",
+                      "sha256":  "e5144696e9cfe12e03078d84408aba882aaed87b6b2b987a2a161446d598d7f4",
+                      "size":  1090
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/info-online.png",
+                      "sha256":  "93b2733fc1d167cfafd5e4826cdd99945b54dfc85bcc1c222363eb3afc30b72f",
+                      "size":  1094
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/info-posicao.png",
+                      "sha256":  "121642e76399f75784912044733fa5868230ec8acd8ebfca34ad728a2015a7dc",
+                      "size":  1091
                   },
                   {
                       "path":  "mods/game_central/images/botoes/livecoins.png",
@@ -69745,7 +69765,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "db58490f8877bd6c474f15b3e54f1efe5cbc043e11a963a37009bcb4efe58b10",
+                      "sha256":  "432c3ece1126145802c1957cd2bdc443c13207d928f1091187a0222cc773053a",
                       "size":  9
                   },
                   {
