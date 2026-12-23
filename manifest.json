@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.118",
-    "generated":  "2026-12-23T18:01:17+00:00",
+    "version":  "15.30.119",
+    "generated":  "2026-12-23T22:45:07+00:00",
     "count":  14070,
     "files":  [
                   {
@@ -69280,8 +69280,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/hunting_recorder.lua",
-                      "sha256":  "dd3598e5ffb8b6e19b04009b3dda5709bf21975f3f73e663e5cd6a0943ae081b",
-                      "size":  157522
+                      "sha256":  "98804498482ecdea55d764135c421b10eb2d81ed61aa20b42a8bdb518e21fcc3",
+                      "size":  160020
                   },
                   {
                       "path":  "modules/game_minibot/pages/hunting_recorder.otui",
@@ -70335,7 +70335,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "e91466b2763bd69c1194a05de3ce8b4f767e373b4e2ccdbb41807e2048366971",
+                      "sha256":  "0c8f18688ca703747c9250fc0bba3d3ece72755460c9704fc0841cc2203dd6f3",
                       "size":  9
                   },
                   {
