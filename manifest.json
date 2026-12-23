@@ -1,6 +1,6 @@
 {
     "version":  "15.30.119",
-    "generated":  "2026-12-23T22:45:07+00:00",
+    "generated":  "2026-12-23T23:10:08+00:00",
     "count":  14070,
     "files":  [
                   {
@@ -64030,8 +64030,8 @@
                   },
                   {
                       "path":  "mods/client_settings/classes/dataset.lua",
-                      "sha256":  "66e5451f9aa511126b5a2bdb8982108e56e5604936c276a5d050344adc53845f",
-                      "size":  81937
+                      "sha256":  "38198979a6f4a85a7c1e19dd814cbae301b60b06f6683f56c1581817d2e7281a",
+                      "size":  82499
                   },
                   {
                       "path":  "mods/client_settings/classes/GameOptions.lua",
@@ -64055,8 +64055,8 @@
                   },
                   {
                       "path":  "mods/client_settings/classes/tooltips_ptbr.lua",
-                      "sha256":  "257abe2cb3e1ab9379046f31dca158d2d93a8cfb688e935c779461c0b0ba798d",
-                      "size":  31416
+                      "sha256":  "26e4d1a1b639980b9c53544bc2b6fdade112b9602d6fbf4f5b3d77c600d7eb00",
+                      "size":  31963
                   },
                   {
                       "path":  "mods/client_settings/options/actionsBars.otui",
@@ -64075,8 +64075,8 @@
                   },
                   {
                       "path":  "mods/client_settings/options/console.otui",
-                      "sha256":  "591979e1b2e72a5ed18f4247bdb6ecf38a252870c1dc6f02473f987cc09897c1",
-                      "size":  9437
+                      "sha256":  "a81d79d21b3180fa266ea5e7fb3aba9031835fb2ef37185ed4612a644432ec2d",
+                      "size":  14815
                   },
                   {
                       "path":  "mods/client_settings/options/controlButtons.otui",
@@ -64165,8 +64165,8 @@
                   },
                   {
                       "path":  "mods/client_settings/settings.lua",
-                      "sha256":  "ee4acfcd38876f2ed07f98c65c93f9e92518861842222c43fb4342a58fea5435",
-                      "size":  93882
+                      "sha256":  "cdde15b405af0c3cb344bc6b90fd58ed27b18ff7b0e99af6f7a2418542b33747",
+                      "size":  94438
                   },
                   {
                       "path":  "mods/client_settings/settings.otmod",
@@ -68935,13 +68935,13 @@
                   },
                   {
                       "path":  "modules/game_console/classes/Channel.lua",
-                      "sha256":  "ed54ab3b17e957d0af29f03aff31529c1dc08e70eebf36539d770c3b783bbe57",
-                      "size":  5973
+                      "sha256":  "d52e050069d3bc404c1dffd11a609d33e02f72190ddcf601b1aaec1b9c9a755f",
+                      "size":  6803
                   },
                   {
                       "path":  "modules/game_console/classes/Chat.lua",
-                      "sha256":  "150cd43c29aa2ec8121fe1986cb2112e14aaa4896e33ab468b0faf22ec2ec2b1",
-                      "size":  30650
+                      "sha256":  "f9551cf8f260218ccf790a10a4d731aa58d9b45dc4c7b98dc228453d6d950162",
+                      "size":  34040
                   },
                   {
                       "path":  "modules/game_console/classes/Communication.lua",
@@ -68955,8 +68955,8 @@
                   },
                   {
                       "path":  "modules/game_console/classes/TabMessages.lua",
-                      "sha256":  "6942fdcf296a7ad8a124212d3f3115275b6dfbd9b7530d21576b640662afdc50",
-                      "size":  15117
+                      "sha256":  "72b83100d54543f4ed88a29ce918884789f460e636a6e8363c88358babad0e5f",
+                      "size":  14811
                   },
                   {
                       "path":  "modules/game_console/communicationwindow.otui",
@@ -68965,8 +68965,8 @@
                   },
                   {
                       "path":  "modules/game_console/console.lua",
-                      "sha256":  "13dabe06a1d01bea4799ccd4015a7015de0863e2ba35e52fcbac6ed18e06473a",
-                      "size":  17125
+                      "sha256":  "38d2c3f00abb4fb33e0784af7b011e88db436b83f291d065f4752e81f503127a",
+                      "size":  18326
                   },
                   {
                       "path":  "modules/game_console/console.otmod",
@@ -70105,8 +70105,8 @@
                   },
                   {
                       "path":  "modules/game_zerobot_compat/zerobot_api.lua",
-                      "sha256":  "6cb8f7dc492ffc3c25bfa9d9e97c8a9d5a219103a15a8224f5a64f22c26386d2",
-                      "size":  117254
+                      "sha256":  "26a5627dc0f4549dd2ff481ebfef3b3085b6e091defebc9191d55bb0b82039d1",
+                      "size":  117271
                   },
                   {
                       "path":  "modules/game_zerobot_compat/zerobot_compat.lua",
