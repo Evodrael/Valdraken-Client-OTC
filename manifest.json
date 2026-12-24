@@ -1,6 +1,6 @@
 {
     "version":  "15.30.119",
-    "generated":  "2026-12-24T11:19:59+00:00",
+    "generated":  "2026-12-24T11:20:37+00:00",
     "count":  14070,
     "files":  [
                   {
@@ -69345,8 +69345,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_general.otui",
-                      "sha256":  "df70309a40c482d0972cde086f49eed1455ada81945478e7f174b884dbbdfc68",
-                      "size":  19879
+                      "sha256":  "8f6c5ba2c242d7ea1b9bd67daeb2befbc69e605e66f3d887d4291a68f3e3c4a2",
+                      "size":  19880
                   },
                   {
                       "path":  "modules/game_minibot/pages/support_manashield.lua",
