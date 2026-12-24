@@ -1,7 +1,7 @@
 {
     "version":  "15.30.119",
-    "generated":  "2026-12-24T11:20:37+00:00",
-    "count":  14070,
+    "generated":  "2026-12-24T11:58:33+00:00",
+    "count":  14076,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64955,8 +64955,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "4ae95da23f2dad0daa788b3b017064df4aa6e919eac484c2949e4a1e6eab6373",
-                      "size":  56631
+                      "sha256":  "82c78069214b5e378c32e09d99dc83663561c21e165f80a10585bf8e6a0a43e3",
+                      "size":  56925
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -65072,6 +65072,11 @@
                       "path":  "mods/game_central/images/botoes/mapfinder.png",
                       "sha256":  "61c35fad2868d5944319278cda2bf5deaef79eb4f8cd354473c7140fb11d6262",
                       "size":  1420
+                  },
+                  {
+                      "path":  "mods/game_central/images/botoes/covenant.png",
+                      "sha256":  "6985d6096fbeae64d1517911d80058be64a52aff01054e632d76898cc0719017",
+                      "size":  1744
                   },
                   {
                       "path":  "mods/game_central/images/botoes/mare.png",
@@ -66989,6 +66994,31 @@
                       "size":  167
                   },
                   {
+                      "path":  "mods/game_covenant/covenant.otmod",
+                      "sha256":  "ec4159fb0349a3cef7a11582973f99efc81707357bad1f0b0bdbdba455d1b183",
+                      "size":  240
+                  },
+                  {
+                      "path":  "mods/game_covenant/covenant.lua",
+                      "sha256":  "e3576a0016a2a0f4d4548de6b3954f16d24100f067f638844899bfced266c905",
+                      "size":  8139
+                  },
+                  {
+                      "path":  "mods/game_covenant/covenant.otui",
+                      "sha256":  "e5a0c567e84e050e6ae59a0d45fc78bffb2191d84be846ecea0829129b430356",
+                      "size":  5635
+                  },
+                  {
+                      "path":  "mods/game_covenant/images/button-grey-up.png",
+                      "sha256":  "417a56cc861c43c6e6f2dfbebd4b88790652aafa0cd347911348f973b5334393",
+                      "size":  6124
+                  },
+                  {
+                      "path":  "mods/game_covenant/images/button-grey-down.png",
+                      "sha256":  "24463ae122127251539703fdc25ad25f0e0756f79b6fd1d36fb26e46095360e1",
+                      "size":  5907
+                  },
+                  {
                       "path":  "mods/game_mare/mare.lua",
                       "sha256":  "446579b53ff26942a9200df177ccc789ddb212c4b97b68ea55be2413202f2781",
                       "size":  13260
@@ -68545,8 +68575,8 @@
                   },
                   {
                       "path":  "modules/corelib/keybinds.lua",
-                      "sha256":  "9b39d2fad9024c496013fa8003c28da9f09a59c42f9302d965c3f7e3967a8218",
-                      "size":  53235
+                      "sha256":  "555fbee456b14c0bf239deefd2227fd7e3019ae2d28ae4e40f726890e404bda2",
+                      "size":  53328
                   },
                   {
                       "path":  "modules/corelib/keyboard.lua",
@@ -69085,8 +69115,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "1c34351a056eb8802cc1f7e865fdc04e120dd46f2de4f9e1681c0fb9e1c412ba",
-                      "size":  2148
+                      "sha256":  "f6ac294c51d987df1beaea5c008e358b91763bc5d2efe28fc04eaf307e61c8f7",
+                      "size":  2157
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
