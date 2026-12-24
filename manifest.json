@@ -1,6 +1,6 @@
 {
     "version":  "15.30.119",
-    "generated":  "2026-12-24T11:58:33+00:00",
+    "generated":  "2026-12-24T18:53:45+00:00",
     "count":  14076,
     "files":  [
                   {
@@ -67195,8 +67195,8 @@
                   },
                   {
                       "path":  "mods/game_podium_monster/mpodium.lua",
-                      "sha256":  "2bdde134bb2295edb49ed02b8186b63c36c61fe6922b4bde7d96f8d2f87c2de6",
-                      "size":  8368
+                      "sha256":  "aca3385e6a85aec01c7d3ea5d4cc86a3680eb16bd1417564c90d1c7c4a2aced1",
+                      "size":  8513
                   },
                   {
                       "path":  "mods/game_podium_monster/mpodium.otmod",
@@ -70350,13 +70350,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "cc68a4f52b00f80327fe43f6f6b36193b48611d90c52c7ff3b2c3f08b07dbd5f",
-                      "size":  44503552
+                      "sha256":  "342dbb431234ac43e45290f77970ceaac1dd40f706f0c82e51f686f29883cfd0",
+                      "size":  44505600
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "b59a7788f3f6cc496ae77a211679d726e10b7d8df90a5053ba49bc072488f6d1",
-                      "size":  36693504
+                      "sha256":  "6c4ea8a431badc3c68bb0706bb76f772362a6efeb8421d77b71eb5cef84c8711",
+                      "size":  36695552
                   },
                   {
                       "path":  "resources/banner.png",
