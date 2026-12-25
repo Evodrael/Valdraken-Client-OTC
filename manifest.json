@@ -1,6 +1,6 @@
 {
     "version":  "15.30.120",
-    "generated":  "2026-12-25T02:42:24+00:00",
+    "generated":  "2026-12-25T03:44:22+00:00",
     "count":  14076,
     "files":  [
                   {
@@ -66515,13 +66515,13 @@
                   },
                   {
                       "path":  "mods/game_forge/classes/ForgeAuto.lua",
-                      "sha256":  "3fa44913e4d1730df1717baf88e328b7e37c11e8d78addd17acc3325075cd3ac",
-                      "size":  10740
+                      "sha256":  "06e5a28ca58a74eb687c6a2c6ecf7b78852ff3866c31b040892d9c8404688752",
+                      "size":  12176
                   },
                   {
                       "path":  "mods/game_forge/forge.lua",
-                      "sha256":  "2e1025b8d21c2fdf9580065c4d0321e5adbec5d42c84860ea4574f65080f365b",
-                      "size":  7443
+                      "sha256":  "a58c3248a5a17fdc862b3837d6c2da847a24c74840d22d1d76acd92127668af5",
+                      "size":  7466
                   },
                   {
                       "path":  "mods/game_forge/forge.otmod",
@@ -66610,8 +66610,8 @@
                   },
                   {
                       "path":  "mods/game_forge/styles/fusion.otui",
-                      "sha256":  "4291a27ab7313ea5a610a4bfef1ad2038ebf6e98bdf2c543711134d13701cdc2",
-                      "size":  21816
+                      "sha256":  "2f0a507b58afcbfaf999dd26f4ca91a569fd21ff9ada147a7c884f21ce71ba09",
+                      "size":  24139
                   },
                   {
                       "path":  "mods/game_forge/styles/history.otui",
