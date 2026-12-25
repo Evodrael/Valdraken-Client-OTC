@@ -1,6 +1,6 @@
 {
     "version":  "15.30.121",
-    "generated":  "2026-12-25T22:05:25+00:00",
+    "generated":  "2026-12-25T23:41:34+00:00",
     "count":  14076,
     "files":  [
                   {
@@ -70370,12 +70370,12 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "342dbb431234ac43e45290f77970ceaac1dd40f706f0c82e51f686f29883cfd0",
-                      "size":  44505600
+                      "sha256":  "70ba727ddca7a4db173749a400180efdc1729dd9d07600996c6eefdbbd0fd7e6",
+                      "size":  44505088
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "6c4ea8a431badc3c68bb0706bb76f772362a6efeb8421d77b71eb5cef84c8711",
+                      "sha256":  "d26b28ae9c35970d0825b77481ae845a1b8747c14ead3529b81d0f752a40ee14",
                       "size":  36695552
                   },
                   {
