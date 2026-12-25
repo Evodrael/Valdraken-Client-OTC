@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.119",
-    "generated":  "2026-12-24T18:53:45+00:00",
+    "version":  "15.30.120",
+    "generated":  "2026-12-25T02:42:24+00:00",
     "count":  14076,
     "files":  [
                   {
@@ -66510,18 +66510,23 @@
                   },
                   {
                       "path":  "mods/game_forge/classes/Forge.lua",
-                      "sha256":  "1d5ea8aa7c8e02725d737134e189f7f298e8048d78aa11a7b7dec19825ed559d",
-                      "size":  67982
+                      "sha256":  "7c91024597a0ee58d739ab201a6c536829f303ccdd6a4fa8f9cfc9a1f0572fb3",
+                      "size":  68647
+                  },
+                  {
+                      "path":  "mods/game_forge/classes/ForgeAuto.lua",
+                      "sha256":  "3fa44913e4d1730df1717baf88e328b7e37c11e8d78addd17acc3325075cd3ac",
+                      "size":  10740
                   },
                   {
                       "path":  "mods/game_forge/forge.lua",
-                      "sha256":  "05824db866412c64619131bc38355d52ac16c22c0bf1269bbf2f736a1e1b1b4e",
-                      "size":  7337
+                      "sha256":  "2e1025b8d21c2fdf9580065c4d0321e5adbec5d42c84860ea4574f65080f365b",
+                      "size":  7443
                   },
                   {
                       "path":  "mods/game_forge/forge.otmod",
-                      "sha256":  "ea6b5d1bfdf85cf369d30354ae67e736494d9ef970fd16b319a0c6c4246ac95c",
-                      "size":  200
+                      "sha256":  "7fe3ebc1ce340a43e691b0d7590378af7f4d287f7772d6e57be67101e8156fee",
+                      "size":  219
                   },
                   {
                       "path":  "mods/game_forge/forge.otui",
@@ -66605,8 +66610,8 @@
                   },
                   {
                       "path":  "mods/game_forge/styles/fusion.otui",
-                      "sha256":  "2a62901d9d2a56f45a25f4ace6ecfed3eefe0c0b03e9dcff19437f25652376b0",
-                      "size":  19700
+                      "sha256":  "4291a27ab7313ea5a610a4bfef1ad2038ebf6e98bdf2c543711134d13701cdc2",
+                      "size":  21816
                   },
                   {
                       "path":  "mods/game_forge/styles/history.otui",
@@ -68040,8 +68045,8 @@
                   },
                   {
                       "path":  "mods/game_tibia_market/t_market.lua",
-                      "sha256":  "b8d902257eb12b9732aa6432ca20d2f47bd80ccb4832c1bf4305c1b894a12586",
-                      "size":  86202
+                      "sha256":  "f15bb7267bb6cd0104a0c85ee92304bdfb065c227756ceaa529143eeaea25ae9",
+                      "size":  88140
                   },
                   {
                       "path":  "mods/game_tibia_market/t_market.otmod",
@@ -70365,7 +70370,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "0c8f18688ca703747c9250fc0bba3d3ece72755460c9704fc0841cc2203dd6f3",
+                      "sha256":  "09d76798bf963bb45025dd2d673d89904ea740ba381fcee74d18689d2d5ae982",
                       "size":  9
                   },
                   {
