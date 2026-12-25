@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.120",
-    "generated":  "2026-12-25T09:53:13+00:00",
+    "version":  "15.30.121",
+    "generated":  "2026-12-25T22:05:25+00:00",
     "count":  14076,
     "files":  [
                   {
@@ -64030,8 +64030,8 @@
                   },
                   {
                       "path":  "mods/client_settings/classes/dataset.lua",
-                      "sha256":  "38198979a6f4a85a7c1e19dd814cbae301b60b06f6683f56c1581817d2e7281a",
-                      "size":  82499
+                      "sha256":  "36acc0c829406ff7eb14f88c4efd9e7e73c9752706584d1cfd83ae51593f29e1",
+                      "size":  82619
                   },
                   {
                       "path":  "mods/client_settings/classes/GameOptions.lua",
@@ -64055,8 +64055,8 @@
                   },
                   {
                       "path":  "mods/client_settings/classes/tooltips_ptbr.lua",
-                      "sha256":  "26e4d1a1b639980b9c53544bc2b6fdade112b9602d6fbf4f5b3d77c600d7eb00",
-                      "size":  31963
+                      "sha256":  "afba7f2d4fe4099c1537ebd110df8198110fc5581500748752ab28eef56cabb2",
+                      "size":  32130
                   },
                   {
                       "path":  "mods/client_settings/options/actionsBars.otui",
@@ -64105,8 +64105,8 @@
                   },
                   {
                       "path":  "mods/client_settings/options/gameWindow.otui",
-                      "sha256":  "04760476d2e3097831a3a1b6cf7ede0bf24a2b0085390aa2bcefa043c7bc545c",
-                      "size":  16995
+                      "sha256":  "880a0667ab0b7c1d761e971e182bd9e7e6d05881f039f466a084db91faef3a46",
+                      "size":  17888
                   },
                   {
                       "path":  "mods/client_settings/options/generalHotkeys.otui",
@@ -64165,8 +64165,8 @@
                   },
                   {
                       "path":  "mods/client_settings/settings.lua",
-                      "sha256":  "cdde15b405af0c3cb344bc6b90fd58ed27b18ff7b0e99af6f7a2418542b33747",
-                      "size":  94438
+                      "sha256":  "43aab3849d24599687f31c98ed67d5467fc8a0fc6188fd4afab4a2593b0fc111",
+                      "size":  94484
                   },
                   {
                       "path":  "mods/client_settings/settings.otmod",
@@ -64955,8 +64955,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "82c78069214b5e378c32e09d99dc83663561c21e165f80a10585bf8e6a0a43e3",
-                      "size":  56925
+                      "sha256":  "f5dde9114a31e19b14aaf962603cb916e3342ae8d15e99d4bda649e50e3c22ed",
+                      "size":  57626
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -67029,6 +67029,21 @@
                       "size":  13260
                   },
                   {
+                      "path":  "mods/game_avisotask/sons/task.ogg",
+                      "sha256":  "2d0a7ec6990fea13d3e2edaaa9e29dc1ea2412499887768d0dcfbf8f1b71cf22",
+                      "size":  11346
+                  },
+                  {
+                      "path":  "mods/game_avisotask/avisotask.otmod",
+                      "sha256":  "9ae7c783ee7fd2cd0e7adaa1a8819b657068877746c2dd8a7e39e135e0c3421e",
+                      "size":  233
+                  },
+                  {
+                      "path":  "mods/game_avisotask/avisotask.lua",
+                      "sha256":  "041157904e3f4cd1f592fad799255428adabd58edb067513980c6cbf6030006e",
+                      "size":  2996
+                  },
+                  {
                       "path":  "mods/game_mare/mare.otmod",
                       "sha256":  "e2e322e7f128b7a278d263d00f574697c3db4988de53519cdec64f788d115918",
                       "size":  245
@@ -68580,8 +68595,8 @@
                   },
                   {
                       "path":  "modules/corelib/keybinds.lua",
-                      "sha256":  "555fbee456b14c0bf239deefd2227fd7e3019ae2d28ae4e40f726890e404bda2",
-                      "size":  53328
+                      "sha256":  "ca3f6e2d6446a34236afa67fa2e65681e261ccb08948b90113442c737d05aa82",
+                      "size":  53536
                   },
                   {
                       "path":  "modules/corelib/keyboard.lua",
@@ -69120,8 +69135,8 @@
                   },
                   {
                       "path":  "modules/game_interface/interface.otmod",
-                      "sha256":  "f6ac294c51d987df1beaea5c008e358b91763bc5d2efe28fc04eaf307e61c8f7",
-                      "size":  2157
+                      "sha256":  "41fc2f7fb303c642d618540a604d0cea33052dadbdae6aa299c5db4a9ff27134",
+                      "size":  2178
                   },
                   {
                       "path":  "modules/game_interface/styles/countwindow.otui",
@@ -70370,7 +70385,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "09d76798bf963bb45025dd2d673d89904ea740ba381fcee74d18689d2d5ae982",
+                      "sha256":  "4246a91f23f51e1db0a528c4f1337a830f5ddfcd183eccf12f1252cbe66e58b9",
                       "size":  9
                   },
                   {
