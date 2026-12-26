@@ -67025,8 +67025,8 @@
                   },
                   {
                       "path":  "mods/game_mare/mare.lua",
-                      "sha256":  "446579b53ff26942a9200df177ccc789ddb212c4b97b68ea55be2413202f2781",
-                      "size":  13260
+                      "sha256":  "8f6392328e38a0b038ff79b5973ee5a15e47e4a7c523e5f87ebb23eaf3361d6f",
+                      "size":  13688
                   },
                   {
                       "path":  "mods/game_avisotask/sons/task.ogg",
@@ -69205,8 +69205,8 @@
                   },
                   {
                       "path":  "modules/game_minibot/minibot.lua",
-                      "sha256":  "6397b1424919c323d4fc6a9f2584c5c4bc081dc1a47e58aa56dee6af91859bcc",
-                      "size":  140437
+                      "sha256":  "637d53931cb4ae38d132b3eed7058e56572d9692c105a25b4d3d2f174c6f3565",
+                      "size":  142933
                   },
                   {
                       "path":  "modules/game_minibot/minibot.otmod",
@@ -70155,8 +70155,8 @@
                   },
                   {
                       "path":  "modules/game_zerobot_compat/zerobot_api.lua",
-                      "sha256":  "26a5627dc0f4549dd2ff481ebfef3b3085b6e091defebc9191d55bb0b82039d1",
-                      "size":  117271
+                      "sha256":  "1ca97ee52aa782377ac16a3d911255ba216e25d2cab3d14ef392068faa27ac96",
+                      "size":  118835
                   },
                   {
                       "path":  "modules/game_zerobot_compat/zerobot_compat.lua",
@@ -70175,8 +70175,8 @@
                   },
                   {
                       "path":  "modules/game_zerobot_compat/zerobot_util.lua",
-                      "sha256":  "fbaab6986b64d5338d3cb13f615d06cd05a56b9f12266fecf36bf2703fc4ffb0",
-                      "size":  37984
+                      "sha256":  "ba951c5bb5e9fb17f1d55dd8fbedfc64f8b1aca4e82f5940dbd8990d7ab9c60c",
+                      "size":  38431
                   },
                   {
                       "path":  "modules/gamelib/const.lua",
