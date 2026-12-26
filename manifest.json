@@ -66510,13 +66510,13 @@
                   },
                   {
                       "path":  "mods/game_forge/classes/Forge.lua",
-                      "sha256":  "7c91024597a0ee58d739ab201a6c536829f303ccdd6a4fa8f9cfc9a1f0572fb3",
-                      "size":  68647
+                      "sha256":  "b96f2c0f04d076343862ed21b643aeccf6d289356e25df588c348f99968f0a73",
+                      "size":  68646
                   },
                   {
                       "path":  "mods/game_forge/classes/ForgeAuto.lua",
-                      "sha256":  "06e5a28ca58a74eb687c6a2c6ecf7b78852ff3866c31b040892d9c8404688752",
-                      "size":  12176
+                      "sha256":  "e518c42031539400dfc76a961a12943e27cf1a3ee14fad261190451d0c70b1d9",
+                      "size":  14947
                   },
                   {
                       "path":  "mods/game_forge/forge.lua",
@@ -66610,8 +66610,8 @@
                   },
                   {
                       "path":  "mods/game_forge/styles/fusion.otui",
-                      "sha256":  "2f0a507b58afcbfaf999dd26f4ca91a569fd21ff9ada147a7c884f21ce71ba09",
-                      "size":  24139
+                      "sha256":  "c655c40ff5a1e8b8e03635acb41b134ab826953cf3b619dd0cd86aaedcd3665b",
+                      "size":  23439
                   },
                   {
                       "path":  "mods/game_forge/styles/history.otui",
