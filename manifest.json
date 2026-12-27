@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.121",
-    "generated":  "2026-12-25T23:41:34+00:00",
+    "version":  "15.30.122",
+    "generated":  "2026-12-27T13:06:41+00:00",
     "count":  14076,
     "files":  [
                   {
@@ -68184,6 +68184,306 @@
                       "size":  451
                   },
                   {
+                      "path":  "mods/game_twitch/images/banners/5-165.png",
+                      "sha256":  "eb62276bb1ba86b7262ef0194bc1e8e4e5c615c8fb2bab4e1563f0c59eac7c34",
+                      "size":  17431
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-137.png",
+                      "sha256":  "f0c05280a091dc9e304ae508dc515f91f3972616e2257cbfbae00c1410ebcae6",
+                      "size":  21065
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-114.png",
+                      "sha256":  "17759cf59c6523e7f0b373531d7f862664af8428d772b3744fbf1b7c5b6685c2",
+                      "size":  25270
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-095.png",
+                      "sha256":  "9439a36f2ef3cb2070485f4555e4ab1aaa807b0f62ad40402981523fd7e6a482",
+                      "size":  29488
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-087.png",
+                      "sha256":  "623b54a6f32aed90efd8ac0ab1c2c9a39fe824b48dc416c6dc278d8f88d93439",
+                      "size":  32626
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-079.png",
+                      "sha256":  "bf1e45244e559aaea5b441ac1b09d8ece97a2158042f64c206a31f0c326f0ffe",
+                      "size":  26264
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-072.png",
+                      "sha256":  "06ad5f21a78cc901f5a9ac54a12141b608688eebff8b68063c747ad543105fab",
+                      "size":  28939
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-066.png",
+                      "sha256":  "9956e70ce5e49d1211a0803a58b29866f0a3c5ba361eaf96c8b11971bbb2f886",
+                      "size":  25715
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-055.png",
+                      "sha256":  "480eec386067b402ce6e06d267345ee3b94d2280115c429eec015142f26af66a",
+                      "size":  31279
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-046.png",
+                      "sha256":  "b80d4b1670dffb6247eda24b9bcf96b2fd28452931c54beb7dfc575f9f2d0f6e",
+                      "size":  37381
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-038.png",
+                      "sha256":  "64d8a62801fc13737c00918cbf4b9d68749546d78cf33c2cca58bdd941935c8d",
+                      "size":  39337
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/5-032.png",
+                      "sha256":  "c4417af3cc41ded1498e27fa4fd834bcca7c33bbbe223f80f5457cd3185230ac",
+                      "size":  17921
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-165.png",
+                      "sha256":  "489b24c9bf64c8cb946dfa1fa3401e17f728b88267f79f8b7f6aef2384413bc1",
+                      "size":  97032
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-137.png",
+                      "sha256":  "a6493c426ab01166a8c564d453452c16e5189d38b871195a805300dfbef2c8cd",
+                      "size":  132524
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-114.png",
+                      "sha256":  "f497fbbfebcec7d0a26c1c89b2b8d9ccadea67aa11048e61683442ff5bab4708",
+                      "size":  177212
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-095.png",
+                      "sha256":  "a5f7d8e58966612050851a4fe241b94c15e4615053039f55e7b2328e605dd5be",
+                      "size":  227829
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-087.png",
+                      "sha256":  "61728bbf6cc16b03195d168dc94bfdf2c445e95e12f5f976673153b5371fda71",
+                      "size":  260860
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-079.png",
+                      "sha256":  "95b0cac154f4db2954da734444da47559a906869c0835e23710fcbfd2c747649",
+                      "size":  170265
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-072.png",
+                      "sha256":  "cab30aa0069dd68ac2e7ec9d5927a694afa6ba9aca8465837f29244132b2e16f",
+                      "size":  195680
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-066.png",
+                      "sha256":  "d0df7064636d51848f7e44e3efb173987d661edff7cdf7069a341cb1c6a87201",
+                      "size":  212700
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-055.png",
+                      "sha256":  "ba8fc8060505636213c28a1267a794a7b88d503dda5b7e72010dd87e7c565073",
+                      "size":  261468
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-046.png",
+                      "sha256":  "47fcaae19cd09810452ea638f5045f1813c87da2c7a2440726c5895659ea74e0",
+                      "size":  303894
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-038.png",
+                      "sha256":  "d1b1dde6e00531a928d11c19ccd1a70cbba5f64e481ac3603b9a4725718d7912",
+                      "size":  361191
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/4-032.png",
+                      "sha256":  "0e770a708b01cb8870356a2b81d5bf9ce9309925869220e1f90f9fe3b02145f8",
+                      "size":  372044
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-165.png",
+                      "sha256":  "2f4d7560f89891eae6c08d31c1d8af589de3802782f38817fa785ab7e8b68a0f",
+                      "size":  74046
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-137.png",
+                      "sha256":  "7155b4087fc087924d20abfe5b49d70e7d176d335ece96f1a00528272ad58328",
+                      "size":  101537
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-114.png",
+                      "sha256":  "a7d09c2aa1d5d38915b911a8671be91e09c2b7a6dcace754036d869b47d1f775",
+                      "size":  138275
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-095.png",
+                      "sha256":  "989f26340be251da7fceb038ffd3d5c4b00a10b383d06136a9b8b6490cdfaa9b",
+                      "size":  178783
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-087.png",
+                      "sha256":  "545954e7ecea28fce14598922ea0c50e55942a08dbeb5f651e2769ed35ac26a9",
+                      "size":  206212
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-079.png",
+                      "sha256":  "51cc861e46aded09dfdd5a82b87450df05b839c317b814b24afa561c52dd3469",
+                      "size":  140563
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-072.png",
+                      "sha256":  "6b7c1c869fc30d5b08fb6d5070dafff3ae3834328694c71e16f07666c054d821",
+                      "size":  160645
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-066.png",
+                      "sha256":  "a283794126f53fd95732b30a0860c15c4717e5827e27c4f00847b13c7f50fe28",
+                      "size":  178721
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-055.png",
+                      "sha256":  "28e73a627fea8f9d379e32720ede47b79e34224584dbe14229b18babecde1970",
+                      "size":  217848
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-046.png",
+                      "sha256":  "45dade0775598158a456f8572caa70c6e2f8b412717265e2dbc72022d948e4eb",
+                      "size":  269503
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-038.png",
+                      "sha256":  "983f63b35f350c4252e2a9a0e7e5e411e57c257cbf606901e8ead448e8702354",
+                      "size":  311788
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/3-032.png",
+                      "sha256":  "21ff91bb663ece659c5407978ab9a319a2de8d0fd225483665b15015a4ed2daa",
+                      "size":  294807
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-165.png",
+                      "sha256":  "e8aeb166b7334066ad1d49c03e1800c38282001791d31878b289a7003dd7591c",
+                      "size":  58416
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-137.png",
+                      "sha256":  "6243322707227d8bf3d09b7ca99b0e95baab502148dcf95792c9b3423bb2362b",
+                      "size":  79329
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-114.png",
+                      "sha256":  "9b50fd11778359a59ec31093b54cec390d8d211872fb91bb4ea9491391ea5a51",
+                      "size":  107547
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-095.png",
+                      "sha256":  "da4debd03235c5907abf67a3eb2036a3361c2d0dfbdb86bd53afc0de70ebc168",
+                      "size":  138120
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-087.png",
+                      "sha256":  "0bb04d265a6c822fa2d889fcb4d01b8025c407ab0ace9c7b9151494d577080ee",
+                      "size":  160592
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-079.png",
+                      "sha256":  "6ffed4823bf7f3f7dd6f323ff4a4766207b297504f2bc609a353a5063e08d95e",
+                      "size":  115737
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-072.png",
+                      "sha256":  "6370ec45ea106aa47f82c1350d87bc6ae0eb29e0b613bf439b45568a0d64f772",
+                      "size":  133741
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-066.png",
+                      "sha256":  "8918ec065b622aad2fbd4c44514245b90c39453bfc27e690361a5b95fb0c4cc6",
+                      "size":  151721
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-055.png",
+                      "sha256":  "ad4c17cbffce89abb802ec57db390b4ee781fcd4e3f272f71bdd6893e103ddcc",
+                      "size":  182002
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-046.png",
+                      "sha256":  "5d5ef43f6ae2257722e2669ad0d53fa9d613dd5b738176fe539a2165b84af9df",
+                      "size":  211174
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-038.png",
+                      "sha256":  "6305679352e3c3ac99c4d459f2a6c5ac237a3efe50170475be7e9472cccdca03",
+                      "size":  272113
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/2-032.png",
+                      "sha256":  "ffc7f47cabce0ec1c36d1a66261074a66d8f03b1e542a1b0f2236774c9e94e87",
+                      "size":  264791
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-165.png",
+                      "sha256":  "f8cbef6f2b5792241c0fadbba6a3cca37776d5806c51119ba70d2042779fc4d7",
+                      "size":  76543
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-137.png",
+                      "sha256":  "5abd254a05cee2dcfff3de1baa4f43e1b1353e54fa429ddb8c6cab9336cdd474",
+                      "size":  103386
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-114.png",
+                      "sha256":  "4e4740203e475885468a5cd6e0baf19788085f1a486fc91b2fc08a00b75c7ed3",
+                      "size":  136772
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-095.png",
+                      "sha256":  "e7a1cb74a466ababfb409076ae101d2207d8a8600404ebf2d3147c3d45f43d16",
+                      "size":  186581
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-087.png",
+                      "sha256":  "b78b6af14d95ed982b4c6fb7e6a7dd8568b8e60d7ea9dfb14415e779ee3c85d8",
+                      "size":  220038
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-079.png",
+                      "sha256":  "0cd8d66b196a1b80d796f8c7b0dbf7694765ea09f6d303d218eee9733e020e03",
+                      "size":  149155
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-072.png",
+                      "sha256":  "e7ae6d3c17af9d4095801dd19c48a5696cdb399ff202e5a925864b5312f08946",
+                      "size":  163452
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-066.png",
+                      "sha256":  "1000b031e6f0b1bf0575db39152c82a5f286b545f9045731867f7dde09220e98",
+                      "size":  180477
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-055.png",
+                      "sha256":  "4c3f743543a45e72c6486ff4b208fa5aba72ba7f3d84bcf0714a92bd8700a161",
+                      "size":  194702
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-046.png",
+                      "sha256":  "019b8ff3ac0e72c07d8bd3d3b6e3f49a19ab7e6d4acd317edc9f6ea404f7d51c",
+                      "size":  222481
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-038.png",
+                      "sha256":  "2bb949afc16308d28c3ae6c078a25991b0ff640edd4e06f68a3d95660ed89c5c",
+                      "size":  266517
+                  },
+                  {
+                      "path":  "mods/game_twitch/images/banners/1-032.png",
+                      "sha256":  "c6a7fdab0aefeda635702718faa83698d7d88424f8481b1eb2ecf332fa97ea8e",
+                      "size":  239320
+                  },
+                  {
                       "path":  "mods/game_twitch/images/webcam_480.png",
                       "sha256":  "3b5a337a45e3249316f6cfd9da19827a03cfc8109306abe4c599fbe29209c115",
                       "size":  1630
@@ -68195,8 +68495,8 @@
                   },
                   {
                       "path":  "mods/game_twitch/twitch.lua",
-                      "sha256":  "b302df2593ff11476b02410670be789dfc544bb51362771a523a037f1ab61230",
-                      "size":  50001
+                      "sha256":  "5e31851e258f0e9aab92dbfa47f0ac0bdb16022cf28d1484bc9ad20b357f41b3",
+                      "size":  55289
                   },
                   {
                       "path":  "mods/game_twitch/twitch.otmod",
@@ -68205,8 +68505,8 @@
                   },
                   {
                       "path":  "mods/game_twitch/twitch.otui",
-                      "sha256":  "707cb2fd6804eace99998a9100f734fe96808933d8a5d418708b9fb9282028db",
-                      "size":  17557
+                      "sha256":  "2f9bc196ad01dd77f510be44051e910d67ff05dd25f61a71793eb1fbd9f39097",
+                      "size":  19101
                   },
                   {
                       "path":  "mods/game_voz/voz.lua",
@@ -70370,13 +70670,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "70ba727ddca7a4db173749a400180efdc1729dd9d07600996c6eefdbbd0fd7e6",
-                      "size":  44505088
+                      "sha256":  "18e3293abb13df7f1b627af9a9cba9aa3d8a803bd15a955f703ede03879d9257",
+                      "size":  44519424
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "d26b28ae9c35970d0825b77481ae845a1b8747c14ead3529b81d0f752a40ee14",
-                      "size":  36695552
+                      "sha256":  "214ed61163b3a667713048f5bdba9caab3766f95f9e681c6112f84547ea33719",
+                      "size":  36709376
                   },
                   {
                       "path":  "resources/banner.png",
@@ -70385,7 +70685,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "4246a91f23f51e1db0a528c4f1337a830f5ddfcd183eccf12f1252cbe66e58b9",
+                      "sha256":  "34ed93fcab81ad5283c52d10b111c3a05ad8764f9b2a5d16e9382874e2ff47ea",
                       "size":  9
                   },
                   {
