@@ -1,6 +1,6 @@
 {
-    "version":  "15.30.126",
-    "generated":  "2026-12-29T19:18:00+00:00",
+    "version":  "15.30.127",
+    "generated":  "2026-12-29T23:35:08+00:00",
     "count":  14188,
     "files":  [
                   {
@@ -65560,8 +65560,8 @@
                   },
                   {
                       "path":  "mods/game_cyclopedia/classes/items.lua",
-                      "sha256":  "5265cae5a32082463006cd05830b20407ca126c9e2bd58a3df1953ee6d8d2386",
-                      "size":  42209
+                      "sha256":  "d7b07b553988bc73f1adb5eff43c1915ef408ba1f0a95928e381e014396701b8",
+                      "size":  46630
                   },
                   {
                       "path":  "mods/game_cyclopedia/classes/magical_archive/magical_archive.lua",
@@ -65595,8 +65595,8 @@
                   },
                   {
                       "path":  "mods/game_cyclopedia/cyclopedia.lua",
-                      "sha256":  "d89389217afa84e6ebe0e45cae728f3308df01bef567479934b8d85cc83e1c51",
-                      "size":  27963
+                      "sha256":  "0d99681caca971b4501f81d801472b9f744c900737d33a0b9dd21d7e3f1317c5",
+                      "size":  28035
                   },
                   {
                       "path":  "mods/game_cyclopedia/cyclopedia.otmod",
@@ -66680,8 +66680,8 @@
                   },
                   {
                       "path":  "mods/game_cyclopedia/styles/items.otui",
-                      "sha256":  "44393c856e4a12801fa3f8fa80538e2f43985b4bacb80ca0645deba90d526d27",
-                      "size":  20965
+                      "sha256":  "935e6079be6ecf9fe54687f29e982987cb4dc7a1911c323173f16a13acc7b706",
+                      "size":  22365
                   },
                   {
                       "path":  "mods/game_cyclopedia/styles/magicalarchive.otui",
@@ -70925,7 +70925,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "d587d56067b43a3941621a7031df7a871176dd916d19f86e43a4e9827f5f8131",
+                      "sha256":  "e332853bfe800cf94b53aac2237046e7db8188f5c5f84d21dbb132acb6ec5ab8",
                       "size":  9
                   },
                   {
