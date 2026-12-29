@@ -1,7 +1,7 @@
 {
-    "version":  "15.30.125",
-    "generated":  "2026-12-28T12:38:59+00:00",
-    "count":  14162,
+    "version":  "15.30.126",
+    "generated":  "2026-12-29T19:18:00+00:00",
+    "count":  14188,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -19259,9 +19259,9 @@
                       "size":  5877643
                   },
                   {
-                      "path":  "data/things/1530/appearances-0dc8e93e72fa162fbdc364b65351bb5499100c1d98abe92b0cc07bac089b5f51.dat",
-                      "sha256":  "0dc8e93e72fa162fbdc364b65351bb5499100c1d98abe92b0cc07bac089b5f51",
-                      "size":  5973932
+                      "path":  "data/things/1530/appearances-0ae4d132a18e9f15021c53708e7fee58d877a563be652d58c4bcbd11f8cef301.dat",
+                      "sha256":  "0ae4d132a18e9f15021c53708e7fee58d877a563be652d58c4bcbd11f8cef301",
+                      "size":  6008763
                   },
                   {
                       "path":  "data/things/1530/appearances-c372dd52165d68e0d8b6ac29c51256d3a77a03afcb2f9d964fb415e7158d2006.dat",
@@ -19300,8 +19300,8 @@
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "ccef77ebb200089987e0741490e7efacdb0b08b7663f471a9a6970e31727cb62",
-                      "size":  1534149
+                      "sha256":  "aa6bb97acb37b7b1d31e9ec941ce9c7fa25b53f5593d815ce30f9d35ced5581f",
+                      "size":  1539869
                   },
                   {
                       "path":  "data/things/1530/map-9659e863947ccbb026784b5f617c21ed97ab2e1493f7333c74f222f7c115b14c.dat",
@@ -56644,6 +56644,136 @@
                       "size":  32013
                   },
                   {
+                      "path":  "data/things/1530/sprites-1ae48995cfd102692218b4f4afdc640abadea365d4497a1f818830658804c98a.bmp.lzma",
+                      "sha256":  "3eafdde2ffaa5a8e68b202b34379561639c315ef5ccc0412717adef8e9da7860",
+                      "size":  737
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-a49e865aeb1295a6dddf3997e103434eb4061c0ca819c509df7b9b7d808405f7.bmp.lzma",
+                      "sha256":  "2736966d6bd1287789247b13788d604fba97f3722cb87aea178afbf92eebdaad",
+                      "size":  4093
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-d0474096b1659af2e55a3c4957c3dd2ee23d7b898ceadb2f6fad2fa1f938bdd0.bmp.lzma",
+                      "sha256":  "48fc1640f35d3d5050df3c35ad7bba0bb3292405ef3880da4bc6c99e8734e70d",
+                      "size":  3148
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-32ed2eae2d03cab3b360e63c9f8cc11874ea522dfe290aa413375f64cdbaa154.bmp.lzma",
+                      "sha256":  "0105d55fb71fa119b4cd02b7724375850f995099a88228e1d90fe1f9af35af67",
+                      "size":  5431
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-c5ac1bb74f14a56e275876886dc24215e4530f1737d8127841fdcb23ac6af974.bmp.lzma",
+                      "sha256":  "0c2ee2d383d901874c43b453aceef23140e3c2902f13582faed9505d51a7ff5e",
+                      "size":  5547
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-7627eb77e24382810cdcaab0f32d1b06ffcfcea8028d4c0a34cf88a7d1ccfcd9.bmp.lzma",
+                      "sha256":  "d62898104d2ea36adc846fa8dbbadde1d8848dacad653f9df52dd7b608ffa21c",
+                      "size":  5532
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-3719234fa9660a16e3debfca01a9a72361082913b021f06b626b2d7f88d8965f.bmp.lzma",
+                      "sha256":  "f91689fd402b1459a7718962100b388bc5e733ccfae2e482518d1f4cefb38f75",
+                      "size":  5403
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-eb25e7199187ce174a46d172e9dcd8caa2f75e154de749f7acaa46b3dc753a7b.bmp.lzma",
+                      "sha256":  "2f656055710a7a50d147d56bf31ae54d1d50fd71efac3f0a1664808698058401",
+                      "size":  5475
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-a0d3db6d6e067f845a707f8928da65b6fb7deb4db99f9f0c25304f48bd49f6a7.bmp.lzma",
+                      "sha256":  "6770ad8a27e071c8500b12da3346df19c435575628e67d71ad2cce4e9ae60113",
+                      "size":  5425
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-9ca24c06df8b14b19717720ceb4dbd44f11e9c2a2698752dbf6af773e02f9435.bmp.lzma",
+                      "sha256":  "f49e3ca4f2c73df65621d0c1016ba0ee887f256e9fc54f25c4e2eb52d6e0a1b8",
+                      "size":  4935
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-7baad6a56ee110890f10463929dcce42cc0848a371310b9f94325cca673f5d7c.bmp.lzma",
+                      "sha256":  "e785d0b5d47d6b5785de202b270b242823c60b667f58b755bf5d35d76e4f476f",
+                      "size":  3693
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-b7c2da57a44eabf5e24890f835ff10b06b6c302031af58df36434e6d9cbc881d.bmp.lzma",
+                      "sha256":  "2c053ff1ddf094a3cb4205028f8ed95f8946a96ae0d641ff09482b3e6bc7aa2d",
+                      "size":  4144
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-6afd80f45e20e25668c417e5daea010f5b9162e170e75c2339650d82631100c8.bmp.lzma",
+                      "sha256":  "7873164c89c6c2c2b6c23d19bf40ed59701d172dbe8902dc3cc4fd7cafa894ad",
+                      "size":  3965
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-45a6adf8de9d9a6d96e8ec321f88f059a6b12d314b586cbfc95f66ddfd34b43d.bmp.lzma",
+                      "sha256":  "fe71852776470793a48a75e689e89dec1b5e14bcebef1ff9c9874406649f49fa",
+                      "size":  3965
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-c02c3faf8ce9bdb36e71fae7493c1ebdeb25e45fcab15e9ce5eefa2a7878a198.bmp.lzma",
+                      "sha256":  "273a2b53a1e52700a1ba4915b28445d68e5326851043397b86f16611829aec00",
+                      "size":  3867
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-062233ee14cb143bb8ee02970cd50c93d300c79b05f9d3803e891f2fbfaae801.bmp.lzma",
+                      "sha256":  "1b551340b4f4c34217f421b61350583ebd78822587387324402bf989f965c51f",
+                      "size":  6304
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-be7019a434b6cc40f0a2579135dac0ddb922f4fae00aff9031183fadfa69c24d.bmp.lzma",
+                      "sha256":  "49911267a86617e0df14692831dc55a96452f6697f42c1ed312a3d26e0f08d22",
+                      "size":  8886
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-5c500712928aa9a2f3260c627276d1593ebe224cf20afae9ecd5f1ba62df53d6.bmp.lzma",
+                      "sha256":  "21b699dd6423a7dc72cabc0c265bfb909b612faf0356ac6f17e7251c641383c5",
+                      "size":  5855
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-3c00e867716630080567b39b0ea892ee0168e696aea251b073ab50a04c2e56cb.bmp.lzma",
+                      "sha256":  "5035e260d0d39f09f73f02066aaf75dd91dd37b88524beff358055c94b921b39",
+                      "size":  7979
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-6a95535eae8a9079864aceea0970b4ac51e738fe48a2f0ed89b79d67217e15b2.bmp.lzma",
+                      "sha256":  "f2705bb1bdd2ad1bba550524e943609a5280c530410b8dfdda9b132d6eca4d06",
+                      "size":  6103
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-9701863fa93c1dc461c4973639ee27407b178b0f2b9c8b67a74036e4e7cdc41a.bmp.lzma",
+                      "sha256":  "2fcdd0f0e085cfd7e1230a3320c87967e54b64ec80b063239749792b50d42691",
+                      "size":  6187
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-0f746041172283bffa4bc4ade2b15a132b4b7b51289d3962e7b15cef2f1fdcdd.bmp.lzma",
+                      "sha256":  "e3c0bbac06c65f86823c7ea334ba27f38c4ec35e5e16b5b58a4942639c3bc428",
+                      "size":  3698
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-789a6f45c62ac7b7ad3be46520003d57c275858b5b447266f07e5871bd87d7cd.bmp.lzma",
+                      "sha256":  "a8d5930086e4630b488380f148f124377d4042709b385deab86696fc47341e8f",
+                      "size":  4201
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-fb364c802e100d1101e3d952a04ea000b1dd11a4adb2fa2cbd79208c4e0eaaa1.bmp.lzma",
+                      "sha256":  "0f9a741c9093e430cd0e0187d30be41c964266a217f18cf9accf96b496d7217b",
+                      "size":  7463
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-9b184e70c1112d986b709ba16ed77108d6188d4e2b312c4e66f988161d977ab0.bmp.lzma",
+                      "sha256":  "8906a247a70cc6d8ef51e82dd3c9a40d54b680d0ba6a63b5ae882421d1c3dca0",
+                      "size":  5016
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-a357311cc9f62726c499394ffe358cb059b4bbd811e8a23abb72060a1ca12767.bmp.lzma",
+                      "sha256":  "9f7992136f2bab396d883c23c12dcf0e11cf1cad9e55f04c225cc611452b3768",
+                      "size":  7532
+                  },
+                  {
                       "path":  "data/things/1530/sprites-89f5ae80ab6fe82225fdfd844f02ea5ddfec41885df82a15ee9902ab6e2317ce.bmp.lzma",
                       "sha256":  "7f2d3d6c0da43808a042af3ca74933bbfa8b0bcabff3ff6832b76217307e7a7e",
                       "size":  5956
@@ -70780,13 +70910,13 @@
                   },
                   {
                       "path":  "otclient_dx_x64.exe",
-                      "sha256":  "2392c9c690ea7266da305ef3ee9120b55dffceb9daccee1b2662da00cdb3a23f",
+                      "sha256":  "cd427943c809b22a732f7d7defd80f956d3875c905e77c3e377ed6efebed8f90",
                       "size":  44519936
                   },
                   {
                       "path":  "otclient_gl_x64.exe",
-                      "sha256":  "19339c1b37f41c676023d8563d0b9825e9c462243dd8f7c74fa01dddb3851784",
-                      "size":  36709376
+                      "sha256":  "e8c100c90b036fde23a891659d825cbbc806547915141835248d6559b490694d",
+                      "size":  36710400
                   },
                   {
                       "path":  "resources/banner.png",
@@ -70795,7 +70925,7 @@
                   },
                   {
                       "path":  "version.txt",
-                      "sha256":  "609375796ee2117e3f0855b651fa11acf0254026a10bfbcc930bb76fb5d21ed5",
+                      "sha256":  "d587d56067b43a3941621a7031df7a871176dd916d19f86e43a4e9827f5f8131",
                       "size":  9
                   },
                   {
