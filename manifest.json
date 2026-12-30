@@ -1,7 +1,7 @@
 {
     "version":  "15.30.127",
-    "generated":  "2026-12-30T10:54:01+00:00",
-    "count":  14195,
+    "generated":  "2026-12-30T11:16:13+00:00",
+    "count":  14196,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -14585,8 +14585,8 @@
                   },
                   {
                       "path":  "data/locales/pt.lua",
-                      "sha256":  "1cb93610bdc3acf68143e1f015381c81497d77e51f82e3dcf3ff01415e2ee1ac",
-                      "size":  28004
+                      "sha256":  "390f81cf587d5c1f5630f2171de948e049674ff263d9d645cf7137e7ef45dda3",
+                      "size":  28090
                   },
                   {
                       "path":  "data/locales/sv.lua",
@@ -69700,8 +69700,8 @@
                   },
                   {
                       "path":  "modules/game_interface/gameinterface.lua",
-                      "sha256":  "77428be11405c9d156c452ecb5ded449104026f3eda099b0dddd07403cfa11d0",
-                      "size":  110803
+                      "sha256":  "768d4c1d4a8a66ca234ebca7f01c180ebaae7c02e287e606535a9a4bf7362db4",
+                      "size":  110826
                   },
                   {
                       "path":  "modules/game_interface/gameinterface.otui",
@@ -70720,8 +70720,8 @@
                   },
                   {
                       "path":  "modules/game_walking/walking.lua",
-                      "sha256":  "b97c27a90ece61c92caf3990da64831a460178c644965c66c046a2dd9056a3f6",
-                      "size":  24522
+                      "sha256":  "1cf81996e249558a7cbaea9da4f086f7c7e5df31e911be33a92b2e76b51e4e33",
+                      "size":  24600
                   },
                   {
                       "path":  "modules/game_walking/walking.otmod",
@@ -70805,8 +70805,13 @@
                   },
                   {
                       "path":  "modules/gamelib/gamelib.otmod",
-                      "sha256":  "9031c67a725b0af081bb730937d21f4f2d3809c32d910163181e8a28f39d2e7c",
-                      "size":  688
+                      "sha256":  "1ae29fb712632a8e7c89f420725691d99e90633e4789ace266fefd5e12190e3b",
+                      "size":  711
+                  },
+                  {
+                      "path":  "modules/gamelib/forcewalk.lua",
+                      "sha256":  "7941894f71d471e1c0d2fe207f7ba1a4ae8fbde97f6f33d88ad50d15b43c40a6",
+                      "size":  8178
                   },
                   {
                       "path":  "modules/gamelib/item.lua",
@@ -70875,13 +70880,13 @@
                   },
                   {
                       "path":  "modules/gamelib/ui/uiminimap.lua",
-                      "sha256":  "90bc42494aac9cebde765884f4cd806ed4efbe9ed841f229c95c3cc165bfa116",
-                      "size":  16549
+                      "sha256":  "ad21a0fe8eb7c7331365b98cff0847f9ca070fb1eacc11c8d07788e1d0709722",
+                      "size":  16658
                   },
                   {
                       "path":  "modules/gamelib/ui/uirealminimap.lua",
-                      "sha256":  "02e062ddabec37f6ab2b62737f8770be36fc22d0e0d2eb4a22d41b45ea00bcc0",
-                      "size":  15017
+                      "sha256":  "5929cbf3e59ba22fbac99443919da698e7c60cf46bdbc2f4b8e9f8e35d1c7fc9",
+                      "size":  15053
                   },
                   {
                       "path":  "modules/gamelib/util.lua",
