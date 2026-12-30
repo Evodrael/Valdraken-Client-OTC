@@ -1,6 +1,6 @@
 {
     "version":  "15.30.127",
-    "generated":  "2026-12-29T23:35:08+00:00",
+    "generated":  "2026-12-30T00:01:28+00:00",
     "count":  14188,
     "files":  [
                   {
@@ -65020,8 +65020,8 @@
                   },
                   {
                       "path":  "mods/game_cartografo/cartografo.lua",
-                      "sha256":  "a98997d6b78babfdcfebf60417fc78066cc78be42fe4f87cbafc1371dc521816",
-                      "size":  36571
+                      "sha256":  "639da15c5243ee1fb0ffd836b60fa0a713e5aa208363e753c186024d44c38c36",
+                      "size":  36926
                   },
                   {
                       "path":  "mods/game_cartografo/cartografo.otmod",
@@ -65195,8 +65195,8 @@
                   },
                   {
                       "path":  "mods/game_central/central.lua",
-                      "sha256":  "f5dde9114a31e19b14aaf962603cb916e3342ae8d15e99d4bda649e50e3c22ed",
-                      "size":  57626
+                      "sha256":  "1089dd1e5341440a92adad4f3e67f095a9d36c3fae5e3d8a93b9a5c92713381c",
+                      "size":  60326
                   },
                   {
                       "path":  "mods/game_central/central.otmod",
@@ -67365,8 +67365,8 @@
                   },
                   {
                       "path":  "mods/game_novidades1530/makebelieve.lua",
-                      "sha256":  "c925390031bc0b9bfd65419a1992a23a81e98efd7f9691ea1d8a0de6e9cc9107",
-                      "size":  7535
+                      "sha256":  "e97ea90f4cdc46801e4f2a0019427b5bce46eeaa2933a8358a34ecefc970313d",
+                      "size":  8678
                   },
                   {
                       "path":  "mods/game_novidades1530/makebelieve.otui",
