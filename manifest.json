@@ -1,7 +1,7 @@
 {
     "version":  "15.30.127",
-    "generated":  "2026-12-30T13:36:54+00:00",
-    "count":  14204,
+    "generated":  "2026-12-30T13:42:17+00:00",
+    "count":  14208,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64305,8 +64305,8 @@
                   },
                   {
                       "path":  "mods/client_settings/classes/dataset.lua",
-                      "sha256":  "36acc0c829406ff7eb14f88c4efd9e7e73c9752706584d1cfd83ae51593f29e1",
-                      "size":  82619
+                      "sha256":  "f7285f3e568d23e6b71254295f1fd9d90dcdbc739900e4cc9bb813b0132a6f78",
+                      "size":  82974
                   },
                   {
                       "path":  "mods/client_settings/classes/GameOptions.lua",
@@ -64330,8 +64330,8 @@
                   },
                   {
                       "path":  "mods/client_settings/classes/tooltips_ptbr.lua",
-                      "sha256":  "afba7f2d4fe4099c1537ebd110df8198110fc5581500748752ab28eef56cabb2",
-                      "size":  32130
+                      "sha256":  "3778553f46129d752cd8a74978f489b22aeee8a681d1a26810b1c00566487632",
+                      "size":  32354
                   },
                   {
                       "path":  "mods/client_settings/options/actionsBars.otui",
@@ -64410,8 +64410,8 @@
                   },
                   {
                       "path":  "mods/client_settings/options/interface.otui",
-                      "sha256":  "6ca337d221fbd01c63079e48912eeeb2b80cd9b397c4fc3e82b83074f2e349eb",
-                      "size":  13136
+                      "sha256":  "c9f19d871129513c4db8783dd737fdbf5b069bbd7d979785aa3af3ad0d47bcdb",
+                      "size":  14172
                   },
                   {
                       "path":  "mods/client_settings/options/misc.otui",
@@ -64440,8 +64440,8 @@
                   },
                   {
                       "path":  "mods/client_settings/settings.lua",
-                      "sha256":  "43aab3849d24599687f31c98ed67d5467fc8a0fc6188fd4afab4a2593b0fc111",
-                      "size":  94484
+                      "sha256":  "504aa628266335e842e7b3dc97d30c2ac1a7f81181b147f20120b516d7054cc0",
+                      "size":  94526
                   },
                   {
                       "path":  "mods/client_settings/settings.otmod",
@@ -67135,13 +67135,33 @@
                   },
                   {
                       "path":  "mods/game_itemcard/itemcard.lua",
-                      "sha256":  "b862108e97a1f41c251c05bd2cf51d7140528d4456f9e2188c8ace21e8418b75",
-                      "size":  27690
+                      "sha256":  "bc08e0259b90a177706aa5d103b7b3f2f98eeedccc53491a8cafc921b32f03a0",
+                      "size":  28946
                   },
                   {
                       "path":  "mods/game_itemcard/itemcard.otmod",
-                      "sha256":  "fd7baf043924c8f70650b008c7c026374ef45580702494e6100cac61438f5a2d",
-                      "size":  266
+                      "sha256":  "4b3332614b29850a338b2053f117ac8157b55ad35bd786f538e44844724b6eae",
+                      "size":  279
+                  },
+                  {
+                      "path":  "mods/game_itemcard/images/demons.png",
+                      "sha256":  "348659927cc7f96f49cd060a8f8b4654f381bf374b9ee5d42bf574077af2657b",
+                      "size":  4564
+                  },
+                  {
+                      "path":  "mods/game_itemcard/images/angels.png",
+                      "sha256":  "a41277869551116450d2d8adfd30cce339672e18eb807202a1df07a8e10b60af",
+                      "size":  4806
+                  },
+                  {
+                      "path":  "mods/game_itemcard/lookjogador.otui",
+                      "sha256":  "a815e5178fa957916ebf1984daba0ab7352e8b4937a7d027d9b0f2e4b2bd34c4",
+                      "size":  2855
+                  },
+                  {
+                      "path":  "mods/game_itemcard/lookjogador.lua",
+                      "sha256":  "94d2ab1797964711c6e36858e91172a67d85c5e7053b40848270b5287345a250",
+                      "size":  7833
                   },
                   {
                       "path":  "mods/game_itemcard/itemcard.otui",
