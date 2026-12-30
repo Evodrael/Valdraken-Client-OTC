@@ -1,7 +1,7 @@
 {
     "version":  "15.30.127",
-    "generated":  "2026-12-30T11:16:13+00:00",
-    "count":  14196,
+    "generated":  "2026-12-30T13:36:54+00:00",
+    "count":  14204,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64675,8 +64675,48 @@
                   },
                   {
                       "path":  "mods/game_attachedeffects/attachedeffects.otmod",
-                      "sha256":  "a06802cf2328c9c4167887a134009de539c69c379a85ce03f716a5dc2ede97d4",
-                      "size":  276
+                      "sha256":  "a417f7d5a4fabb96540c69a5ba4a9010160b1ae205c004d3e7874c409237d1a6",
+                      "size":  284
+                  },
+                  {
+                      "path":  "data/images/game/auras/legado40_t.png",
+                      "sha256":  "ce093cdad00813301a32bd2d6166a095a3f815886320a5fa956423e6ec83e8a3",
+                      "size":  59038
+                  },
+                  {
+                      "path":  "data/images/game/auras/legado40_c.png",
+                      "sha256":  "04167d21c5376987ecc09eb3cf15f616ad00eb4378106ceadda433cb07ac7fab",
+                      "size":  57001
+                  },
+                  {
+                      "path":  "data/images/game/auras/legado36_t.png",
+                      "sha256":  "d83adba1a57143ac22040be26d53bc2c8a7a4d50aa3dbd83510b90dea09fb050",
+                      "size":  11481
+                  },
+                  {
+                      "path":  "data/images/game/auras/legado36_c.png",
+                      "sha256":  "76945a12748943e0a89f365bd443eabb7d72583aaa3d80ded852a56f97f58ab4",
+                      "size":  11359
+                  },
+                  {
+                      "path":  "data/images/game/auras/legado32_c.png",
+                      "sha256":  "ace8e890a528db16b3cfcdc56a28a2d5cdbee448f892fe810bbea138c3dff02c",
+                      "size":  34611
+                  },
+                  {
+                      "path":  "data/images/game/auras/legado28_t.png",
+                      "sha256":  "18d8b81fc9aeb7d99105f4fa64bcba34b3fb703e164f7e6548bc329a76c66461",
+                      "size":  4868
+                  },
+                  {
+                      "path":  "data/images/game/auras/legado28_c.png",
+                      "sha256":  "e54febddd1799f4156071b4306aa5a19e26c89d116a40e5aeca5be75d3310318",
+                      "size":  4694
+                  },
+                  {
+                      "path":  "mods/game_attachedeffects/legado.lua",
+                      "sha256":  "ad61a9fe9aaa276858f9b1c3e80dd8d82543610d9da46ec57531248e9f262de4",
+                      "size":  1774
                   },
                   {
                       "path":  "mods/game_attachedeffects/configs/outfit_618.lua",
@@ -70310,8 +70350,8 @@
                   },
                   {
                       "path":  "modules/game_outfit/outfit.lua",
-                      "sha256":  "f0a98087c5e5cc16d6ee682b140c294b87e5f2c14e7ca2bad50f8efd0d6d74c2",
-                      "size":  44529
+                      "sha256":  "1fc35e073c723e732d486b8da8571883e47669f15a7d98ca7d99cdc8f69dacea",
+                      "size":  44834
                   },
                   {
                       "path":  "modules/game_outfit/outfit.otmod",
