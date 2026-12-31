@@ -1,7 +1,7 @@
 {
     "version":  "15.30.129",
-    "generated":  "2026-12-31T21:42:00+00:00",
-    "count":  15926,
+    "generated":  "2026-12-31T22:00:32+00:00",
+    "count":  15930,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -19259,9 +19259,9 @@
                       "size":  5877643
                   },
                   {
-                      "path":  "data/things/1530/appearances-eb4732742bce77f4d5ef1c12938279f31887d103a42e3d41ec52975b3b7a137b.dat",
-                      "sha256":  "eb4732742bce77f4d5ef1c12938279f31887d103a42e3d41ec52975b3b7a137b",
-                      "size":  6436353
+                      "path":  "data/things/1530/appearances-51e86d3d9729b9fab10bd40ebe5ad84f3815fb14ec5aacacf0d15535ec337d9f.dat",
+                      "sha256":  "51e86d3d9729b9fab10bd40ebe5ad84f3815fb14ec5aacacf0d15535ec337d9f",
+                      "size":  6437963
                   },
                   {
                       "path":  "data/things/1530/appearances-c372dd52165d68e0d8b6ac29c51256d3a77a03afcb2f9d964fb415e7158d2006.dat",
@@ -19300,8 +19300,8 @@
                   },
                   {
                       "path":  "data/things/1530/catalog-content.json",
-                      "sha256":  "e1ab541e2effa7bba000b000696378ed10cd20300475017a4fe0e79b62221a7a",
-                      "size":  1559449
+                      "sha256":  "84ae236fb875e8e974b223a933e2d50ca2d5076ac62c4b218259deb17cc42920",
+                      "size":  1560329
                   },
                   {
                       "path":  "data/things/1530/map-9659e863947ccbb026784b5f617c21ed97ab2e1493f7333c74f222f7c115b14c.dat",
@@ -56644,6 +56644,26 @@
                       "size":  32013
                   },
                   {
+                      "path":  "data/things/1530/sprites-6130b843fdbcfac938d3ec4170528d0ece13b944ba7da63706fbc8614a9b47d4.bmp.lzma",
+                      "sha256":  "eb0677b2e50c3f4d5b54f2c6ecf0e4552b61d3ac419daf8cfd189838b504c852",
+                      "size":  838
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-ad0c2a57cf62a36761cc8ff43fa48d23426a8dcab1ad37686c2225b6074f1ea8.bmp.lzma",
+                      "sha256":  "6d3b6929fb215e17377507b1e3bba24582532765e34ecf4094f481bc9d6f168d",
+                      "size":  6331
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-ca451af8396f7d77e633d958a1642b54263395cb4710c7a239ed04eadcde7a03.bmp.lzma",
+                      "sha256":  "4ed9ae46c2af9d1263e7adcc150bd6bb98354bf0b771c0caf4534b23d778074c",
+                      "size":  6600
+                  },
+                  {
+                      "path":  "data/things/1530/sprites-2b8d1b7b2c84e4271325d3732622503cac79cb07701f8b5e20aadf1331507748.bmp.lzma",
+                      "sha256":  "a5fef8bc72bd643bf712047a2ac6f6f60fc7aeb352f36860460bbf08ea527cc8",
+                      "size":  3636
+                  },
+                  {
                       "path":  "data/things/1530/sprites-d9c1e06f65d85806fc8c2f60e322e69b458dc538a146a0a906f287f986416d38.bmp.lzma",
                       "sha256":  "463cc85c113f3f5331556dd6ccf57ad660dbe664d7d53366db997218c81dd7dc",
                       "size":  1240
@@ -75390,8 +75410,8 @@
                   },
                   {
                       "path":  "mods/game_dano64/dano64.lua",
-                      "sha256":  "e9342ac27e2d54be2af35d3b885a000ff3651202e657f693264c1b355ef43e8c",
-                      "size":  1217
+                      "sha256":  "35c6825e19306795e72f74a98fb822a16b53f3c67b03b8a15741a4f304a62b06",
+                      "size":  1726
                   },
                   {
                       "path":  "mods/game_dano64/dano64.otmod",
