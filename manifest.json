@@ -1,7 +1,7 @@
 {
     "version":  "15.30.128",
-    "generated":  "2026-12-31T18:43:32+00:00",
-    "count":  14221,
+    "generated":  "2026-12-31T18:48:19+00:00",
+    "count":  14222,
     "files":  [
                   {
                       "path":  "cacert.pem",
@@ -64740,8 +64740,13 @@
                   },
                   {
                       "path":  "mods/game_attachedeffects/attachedeffects.otmod",
-                      "sha256":  "a417f7d5a4fabb96540c69a5ba4a9010160b1ae205c004d3e7874c409237d1a6",
-                      "size":  284
+                      "sha256":  "5f3478341e4f430c714457ba38a3d6e05e4f608786903c982be16b81ea23e756",
+                      "size":  294
+                  },
+                  {
+                      "path":  "mods/game_attachedeffects/silhueta.lua",
+                      "sha256":  "be09c1d45c1bb7edce173317510c4445017920501c74d8a319998b14f30541fd",
+                      "size":  635
                   },
                   {
                       "path":  "data/images/game/auras/legado40_t.png",
