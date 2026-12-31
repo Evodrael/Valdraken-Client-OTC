@@ -1,6 +1,6 @@
 {
     "version":  "15.30.129",
-    "generated":  "2026-12-31T21:04:38+00:00",
+    "generated":  "2026-12-31T21:42:00+00:00",
     "count":  15926,
     "files":  [
                   {
@@ -14540,8 +14540,8 @@
                   },
                   {
                       "path":  "data/json/proficiencies.json",
-                      "sha256":  "52470fddd6b6e1ef0b53592bd4e9302b8642375313ddd4fd6e718dd0b9d7d169",
-                      "size":  205135
+                      "sha256":  "3d13bc1d47d7802ac1f79e07ee75e91800c9f3556918fa1c5faea3ef9633fe45",
+                      "size":  205133
                   },
                   {
                       "path":  "data/json/report-bot.json",
